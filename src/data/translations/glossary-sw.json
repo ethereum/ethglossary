@@ -4349,9 +4349,9 @@
     "notes": "Client is translated as 'mteja', which normally means a person (animate), hence noun class 1/2 morphology."
   },
   "layer 2 (l2)": {
-    "term": "tabaka la 2 (l2)",
+    "term": "tabaka la 2 (L2)",
     "aliases": [
-      "l2",
+      "L2",
       "tabaka la pili"
     ],
     "transliteration": null,
@@ -4367,17 +4367,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "tabaka la 2 (l2)",
-        "example": "Mitandao ya tabaka la 2 (l2) husaidia kupunguza gharama za miamala kwenye Ethereum."
+        "term": "tabaka la 2 (L2)",
+        "example": "Mitandao ya tabaka la 2 (L2) husaidia kupunguza gharama za miamala kwenye Ethereum."
       },
       "heading": {
-        "term": "tabaka la 2 (l2)"
+        "term": "tabaka la 2 (L2)"
       },
       "tag": {
-        "term": "l2"
+        "term": "L2"
       },
       "ui": {
-        "term": "tabaka la 2 (l2)"
+        "term": "tabaka la 2 (L2)"
       }
     },
     "grammar": {
@@ -4387,15 +4387,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "tabaka la 2 (l2)",
+      "one": "tabaka la 2 (L2)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "matabaka ya 2 (l2)"
+      "other": "matabaka ya 2 (L2)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept strictly lowercase as specified in the rules."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4541,9 +4540,9 @@
     "notes": "Adapted phonetically as 'kripto' reflecting common conversational use for crypto."
   },
   "layer 1 (l1)": {
-    "term": "tabaka la 1 (l1)",
+    "term": "tabaka la 1 (L1)",
     "aliases": [
-      "l1",
+      "L1",
       "tabaka la kwanza"
     ],
     "transliteration": null,
@@ -4559,17 +4558,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "tabaka la 1 (l1)",
-        "example": "Ethereum mainnet ndio msingi na mfano wa tabaka la 1 (l1)."
+        "term": "tabaka la 1 (L1)",
+        "example": "Ethereum mainnet ndio msingi na mfano wa tabaka la 1 (L1)."
       },
       "heading": {
-        "term": "tabaka la 1 (l1)"
+        "term": "tabaka la 1 (L1)"
       },
       "tag": {
-        "term": "l1"
+        "term": "L1"
       },
       "ui": {
-        "term": "tabaka la 1 (l1)"
+        "term": "tabaka la 1 (L1)"
       }
     },
     "grammar": {
@@ -4579,15 +4578,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "tabaka la 1 (l1)",
+      "one": "tabaka la 1 (L1)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "matabaka ya 1 (l1)"
+      "other": "matabaka ya 1 (L1)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept strictly lowercase as specified in the rules."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "Thamani ya Juu Inayoweza Kutolewa (MEV)",

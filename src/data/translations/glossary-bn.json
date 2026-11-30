@@ -4173,14 +4173,14 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "লেয়ার ২ (l2)",
+    "term": "লেয়ার ২ (L2)",
     "aliases": [
-      "স্তর ২ (l2)"
+      "স্তর ২ (L2)"
     ],
-    "transliteration": "Lēẏār 2 (l2)",
+    "transliteration": "Lēẏār 2 (L2)",
     "morphology": {
       "noun": {
-        "singular": "লেয়ার ২ (l2)"
+        "singular": "লেয়ার ২ (L2)"
       },
       "verb": null,
       "adjective": null,
@@ -4192,17 +4192,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "লেয়ার ২ (l2)",
-        "example": "ইথেরিয়াম স্কেল করার জন্য লেয়ার ২ (l2) সমাধানগুলো ব্যবহার করা হয়।"
+        "term": "লেয়ার ২ (L2)",
+        "example": "ইথেরিয়াম স্কেল করার জন্য লেয়ার ২ (L2) সমাধানগুলো ব্যবহার করা হয়।"
       },
       "heading": {
-        "term": "লেয়ার ২ (l2)"
+        "term": "লেয়ার ২ (L2)"
       },
       "tag": {
-        "term": "লেয়ার ২ (l2)"
+        "term": "লেয়ার ২ (L2)"
       },
       "ui": {
-        "term": "লেয়ার ২ (l2)"
+        "term": "লেয়ার ২ (L2)"
       }
     },
     "grammar": {
@@ -4212,15 +4212,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "লেয়ার ২ (l2)",
+      "one": "লেয়ার ২ (L2)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "লেয়ার ২ (l2) গুলো"
+      "other": "লেয়ার ২ (L2) গুলো"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Maintains lowercase l2 requirement."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4372,14 +4371,14 @@
     "notes": null
   },
   "layer 1 (l1)": {
-    "term": "লেয়ার ১ (l1)",
+    "term": "লেয়ার ১ (L1)",
     "aliases": [
-      "স্তর ১ (l1)"
+      "স্তর ১ (L1)"
     ],
-    "transliteration": "Lēẏār 1 (l1)",
+    "transliteration": "Lēẏār 1 (L1)",
     "morphology": {
       "noun": {
-        "singular": "লেয়ার ১ (l1)"
+        "singular": "লেয়ার ১ (L1)"
       },
       "verb": null,
       "adjective": null,
@@ -4389,17 +4388,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "লেয়ার ১ (l1)",
-        "example": "ইথেরিয়াম মেইননেট হলো একটি লেয়ার ১ (l1) নেটওয়ার্ক।"
+        "term": "লেয়ার ১ (L1)",
+        "example": "ইথেরিয়াম মেইননেট হলো একটি লেয়ার ১ (L1) নেটওয়ার্ক।"
       },
       "heading": {
-        "term": "লেয়ার ১ (l1)"
+        "term": "লেয়ার ১ (L1)"
       },
       "tag": {
-        "term": "লেয়ার ১ (l1)"
+        "term": "লেয়ার ১ (L1)"
       },
       "ui": {
-        "term": "লেয়ার ১ (l1)"
+        "term": "লেয়ার ১ (L1)"
       }
     },
     "grammar": {
@@ -4409,15 +4408,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "লেয়ার ১ (l1)",
+      "one": "লেয়ার ১ (L1)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "লেয়ার ১ (l1) গুলো"
+      "other": "লেয়ার ১ (L1) গুলো"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Maintains lowercase l1 requirement."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "সর্বাধিক নিষ্কাশনযোগ্য মান (MEV)",

@@ -3922,15 +3922,15 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "二层网络 (l2)",
+    "term": "二层网络 (L2)",
     "aliases": [
       "第2层",
-      "l2"
+      "L2"
     ],
-    "transliteration": "èr céng wǎng luò (l2)",
+    "transliteration": "èr céng wǎng luò (L2)",
     "morphology": {
       "noun": {
-        "singular": "二层网络 (l2)"
+        "singular": "二层网络 (L2)"
       },
       "verb": null,
       "adjective": null,
@@ -3942,17 +3942,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "二层网络 (l2)",
-        "example": "通过将交易转移到二层网络 (l2)，用户可以节省大量的燃料费。"
+        "term": "二层网络 (L2)",
+        "example": "通过将交易转移到二层网络 (L2)，用户可以节省大量的燃料费。"
       },
       "heading": {
-        "term": "二层网络 (l2)"
+        "term": "二层网络 (L2)"
       },
       "tag": {
         "term": "二层网络"
       },
       "ui": {
-        "term": "二层网络 (l2)"
+        "term": "二层网络 (L2)"
       }
     },
     "grammar": {
@@ -3963,8 +3963,7 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "high",
-    "notes": "Acronym formatted in lowercase to adhere strictly to the rule provided."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4098,15 +4097,15 @@
     "notes": "Depending on context, it can translate to '加密货币' (cryptocurrency) or '加密技术' (cryptography). '加密货币' is the default for general usage in Web3."
   },
   "layer 1 (l1)": {
-    "term": "一层网络 (l1)",
+    "term": "一层网络 (L1)",
     "aliases": [
       "第1层",
-      "l1"
+      "L1"
     ],
-    "transliteration": "yī céng wǎng luò (l1)",
+    "transliteration": "yī céng wǎng luò (L1)",
     "morphology": {
       "noun": {
-        "singular": "一层网络 (l1)"
+        "singular": "一层网络 (L1)"
       },
       "verb": null,
       "adjective": null,
@@ -4118,17 +4117,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "一层网络 (l1)",
-        "example": "以太坊主网是为二层解决方案提供安全保障的一层网络 (l1)。"
+        "term": "一层网络 (L1)",
+        "example": "以太坊主网是为二层解决方案提供安全保障的一层网络 (L1)。"
       },
       "heading": {
-        "term": "一层网络 (l1)"
+        "term": "一层网络 (L1)"
       },
       "tag": {
         "term": "一层网络"
       },
       "ui": {
-        "term": "一层网络 (l1)"
+        "term": "一层网络 (L1)"
       }
     },
     "grammar": {
@@ -4139,8 +4138,7 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "high",
-    "notes": "Acronym formatted in lowercase to adhere strictly to the rule provided."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "最大可提取价值 (MEV)",

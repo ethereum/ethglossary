@@ -4357,10 +4357,10 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "layer 2 (l2)",
+    "term": "layer 2 (L2)",
     "aliases": [
       "livello 2",
-      "l2"
+      "L2"
     ],
     "transliteration": null,
     "morphology": {
@@ -4375,11 +4375,11 @@
     },
     "contexts": {
       "prose": {
-        "term": "layer 2 (l2)",
-        "example": "Le reti layer 2 (l2) riducono i costi elaborando le transazioni fuori dalla rete principale."
+        "term": "layer 2 (L2)",
+        "example": "Le reti layer 2 (L2) riducono i costi elaborando le transazioni fuori dalla rete principale."
       },
       "heading": {
-        "term": "Layer 2 (l2)"
+        "term": "Layer 2 (L2)"
       },
       "tag": {
         "term": "layer 2"
@@ -4395,11 +4395,11 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "layer 2 (l2)",
-      "two": "layer 2 (l2)",
-      "few": "layer 2 (l2)",
-      "many": "layer 2 (l2)",
-      "other": "layer 2 (l2)"
+      "one": "layer 2 (L2)",
+      "two": "layer 2 (L2)",
+      "few": "layer 2 (L2)",
+      "many": "layer 2 (L2)",
+      "other": "layer 2 (L2)"
     },
     "source": "llm",
     "confidence": "high",
@@ -4551,10 +4551,10 @@
     "notes": "Often used as short for 'criptovaluta' (feminine) or a prefix. Both 'cripto' and 'crypto' are widely used in Italian."
   },
   "layer 1 (l1)": {
-    "term": "layer 1 (l1)",
+    "term": "layer 1 (L1)",
     "aliases": [
       "livello 1",
-      "l1"
+      "L1"
     ],
     "transliteration": null,
     "morphology": {
@@ -4569,11 +4569,11 @@
     },
     "contexts": {
       "prose": {
-        "term": "layer 1 (l1)",
-        "example": "La mainnet di Ethereum è considerata una blockchain di layer 1 (l1)."
+        "term": "layer 1 (L1)",
+        "example": "La mainnet di Ethereum è considerata una blockchain di layer 1 (L1)."
       },
       "heading": {
-        "term": "Layer 1 (l1)"
+        "term": "Layer 1 (L1)"
       },
       "tag": {
         "term": "layer 1"
@@ -4589,11 +4589,11 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "layer 1 (l1)",
-      "two": "layer 1 (l1)",
-      "few": "layer 1 (l1)",
-      "many": "layer 1 (l1)",
-      "other": "layer 1 (l1)"
+      "one": "layer 1 (L1)",
+      "two": "layer 1 (L1)",
+      "few": "layer 1 (L1)",
+      "many": "layer 1 (L1)",
+      "other": "layer 1 (L1)"
     },
     "source": "llm",
     "confidence": "high",

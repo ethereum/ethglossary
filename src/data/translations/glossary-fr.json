@@ -4383,9 +4383,9 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "couche 2 (l2)",
+    "term": "couche 2 (L2)",
     "aliases": [
-      "l2",
+      "L2",
       "layer 2"
     ],
     "transliteration": null,
@@ -4403,17 +4403,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "couche 2 (l2)",
-        "example": "Les solutions de couche 2 (l2) permettent de traiter les transactions hors de la chaîne principale pour réduire les frais."
+        "term": "couche 2 (L2)",
+        "example": "Les solutions de couche 2 (L2) permettent de traiter les transactions hors de la chaîne principale pour réduire les frais."
       },
       "heading": {
-        "term": "couche 2 (l2)"
+        "term": "couche 2 (L2)"
       },
       "tag": {
         "term": "couche 2"
       },
       "ui": {
-        "term": "Réseaux l2"
+        "term": "Réseaux L2"
       }
     },
     "grammar": {
@@ -4423,15 +4423,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "couche 2 (l2)",
+      "one": "couche 2 (L2)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "couches 2 (l2)"
+      "other": "couches 2 (L2)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Minuscules privilégiées tel que demandé par la directive de la source."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4587,9 +4586,9 @@
     "notes": "Féminin par contraction de 'cryptomonnaie' ou de 'cryptographie'. Peut s'utiliser au pluriel ou de manière invariable en fonction de l'usage adjectival."
   },
   "layer 1 (l1)": {
-    "term": "couche 1 (l1)",
+    "term": "couche 1 (L1)",
     "aliases": [
-      "l1",
+      "L1",
       "layer 1"
     ],
     "transliteration": null,
@@ -4607,17 +4606,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "couche 1 (l1)",
-        "example": "Le réseau principal d'Ethereum agit en tant que couche 1 (l1) offrant sécurité et décentralisation."
+        "term": "couche 1 (L1)",
+        "example": "Le réseau principal d'Ethereum agit en tant que couche 1 (L1) offrant sécurité et décentralisation."
       },
       "heading": {
-        "term": "couche 1 (l1)"
+        "term": "couche 1 (L1)"
       },
       "tag": {
         "term": "couche 1"
       },
       "ui": {
-        "term": "Réseaux l1"
+        "term": "Réseaux L1"
       }
     },
     "grammar": {
@@ -4627,15 +4626,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "couche 1 (l1)",
+      "one": "couche 1 (L1)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "couches 1 (l1)"
+      "other": "couches 1 (L1)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Minuscules privilégiées tel que demandé par la directive de la source."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "valeur extractible maximale (MEV)",

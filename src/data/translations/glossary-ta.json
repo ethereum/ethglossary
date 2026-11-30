@@ -4418,9 +4418,9 @@
     "notes": "Client is commonly transliterated in Tamil tech contexts to distinguish software clients from human customers."
   },
   "layer 2 (l2)": {
-    "term": "அடுக்கு 2 (l2)",
+    "term": "அடுக்கு 2 (L2)",
     "aliases": [],
-    "transliteration": "Aṭukku 2 (l2)",
+    "transliteration": "Aṭukku 2 (L2)",
     "morphology": {
       "noun": {
         "singular": "அடுக்கு 2"
@@ -4434,16 +4434,16 @@
     "contexts": {
       "prose": {
         "term": "அடுக்கு 2",
-        "example": "பரிவர்த்தனை கட்டணங்களைக் குறைக்க அடுக்கு 2 (l2) தீர்வுகளைப் பயன்படுத்தலாம்."
+        "example": "பரிவர்த்தனை கட்டணங்களைக் குறைக்க அடுக்கு 2 (L2) தீர்வுகளைப் பயன்படுத்தலாம்."
       },
       "heading": {
-        "term": "அடுக்கு 2 (l2)"
+        "term": "அடுக்கு 2 (L2)"
       },
       "tag": {
         "term": "அடுக்கு 2"
       },
       "ui": {
-        "term": "அடுக்கு 2 (l2)"
+        "term": "அடுக்கு 2 (L2)"
       }
     },
     "grammar": {
@@ -4597,9 +4597,9 @@
     "notes": "Transliterated 'crypto' is widely accepted as shorthand in Tamil for cryptocurrency contexts."
   },
   "layer 1 (l1)": {
-    "term": "அடுக்கு 1 (l1)",
+    "term": "அடுக்கு 1 (L1)",
     "aliases": [],
-    "transliteration": "Aṭukku 1 (l1)",
+    "transliteration": "Aṭukku 1 (L1)",
     "morphology": {
       "noun": {
         "singular": "அடுக்கு 1"
@@ -4613,16 +4613,16 @@
     "contexts": {
       "prose": {
         "term": "அடுக்கு 1",
-        "example": "எத்தேரியம் ஒரு பிரபலமான அடுக்கு 1 (l1) பிளாக்செயின் வலையமைப்பு ஆகும்."
+        "example": "எத்தேரியம் ஒரு பிரபலமான அடுக்கு 1 (L1) பிளாக்செயின் வலையமைப்பு ஆகும்."
       },
       "heading": {
-        "term": "அடுக்கு 1 (l1)"
+        "term": "அடுக்கு 1 (L1)"
       },
       "tag": {
         "term": "அடுக்கு 1"
       },
       "ui": {
-        "term": "அடுக்கு 1 (l1)"
+        "term": "அடுக்கு 1 (L1)"
       }
     },
     "grammar": {

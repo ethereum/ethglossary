@@ -4374,15 +4374,15 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "camada 2 (l2)",
+    "term": "camada 2 (L2)",
     "aliases": [
       "layer 2",
-      "l2"
+      "L2"
     ],
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "camada 2 (l2)"
+        "singular": "camada 2 (L2)"
       },
       "verb": null,
       "adjective": null,
@@ -4392,14 +4392,14 @@
     },
     "contexts": {
       "prose": {
-        "term": "camada 2 (l2)",
-        "example": "Mover transações para uma camada 2 (l2) reduz significativamente as taxas de gás."
+        "term": "camada 2 (L2)",
+        "example": "Mover transações para uma camada 2 (L2) reduz significativamente as taxas de gás."
       },
       "heading": {
-        "term": "Camada 2 (l2)"
+        "term": "Camada 2 (L2)"
       },
       "tag": {
-        "term": "l2"
+        "term": "L2"
       },
       "ui": {
         "term": "Camada 2"
@@ -4412,15 +4412,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "camada 2 (l2)",
-      "two": "camadas 2 (l2)",
-      "few": "camadas 2 (l2)",
-      "many": "camadas 2 (l2)",
-      "other": "camadas 2 (l2)"
+      "one": "camada 2 (L2)",
+      "two": "camadas 2 (L2)",
+      "few": "camadas 2 (L2)",
+      "many": "camadas 2 (L2)",
+      "other": "camadas 2 (L2)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept strictly lowercase in the abbreviated acronym as per the source text constraints."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4571,15 +4570,15 @@
     "notes": "Takes the feminine gender generally when short for 'criptomoeda' (cryptocurrency). Can function as an invariable prefix/adjective as well."
   },
   "layer 1 (l1)": {
-    "term": "camada 1 (l1)",
+    "term": "camada 1 (L1)",
     "aliases": [
       "layer 1",
-      "l1"
+      "L1"
     ],
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "camada 1 (l1)"
+        "singular": "camada 1 (L1)"
       },
       "verb": null,
       "adjective": null,
@@ -4589,14 +4588,14 @@
     },
     "contexts": {
       "prose": {
-        "term": "camada 1 (l1)",
-        "example": "O Ethereum atua como a rede base ou camada 1 (l1) do ecossistema."
+        "term": "camada 1 (L1)",
+        "example": "O Ethereum atua como a rede base ou camada 1 (L1) do ecossistema."
       },
       "heading": {
-        "term": "Camada 1 (l1)"
+        "term": "Camada 1 (L1)"
       },
       "tag": {
-        "term": "l1"
+        "term": "L1"
       },
       "ui": {
         "term": "Camada 1"
@@ -4609,15 +4608,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "camada 1 (l1)",
-      "two": "camadas 1 (l1)",
-      "few": "camadas 1 (l1)",
-      "many": "camadas 1 (l1)",
-      "other": "camadas 1 (l1)"
+      "one": "camada 1 (L1)",
+      "two": "camadas 1 (L1)",
+      "few": "camadas 1 (L1)",
+      "many": "camadas 1 (L1)",
+      "other": "camadas 1 (L1)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept strictly lowercase in the abbreviated acronym as per the source text constraints."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "Valor Máximo Extraível (MEV)",
@@ -12777,7 +12775,7 @@
         "term": "APR"
       },
       "tag": {
-        "term": "apr"
+        "term": "APR"
       },
       "ui": {
         "term": "APR"

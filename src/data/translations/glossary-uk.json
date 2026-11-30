@@ -4477,12 +4477,12 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "рівень 2 (l2)",
+    "term": "рівень 2 (L2)",
     "aliases": [
       "шар 2",
-      "l2"
+      "L2"
     ],
-    "transliteration": "riven 2 (l2)",
+    "transliteration": "riven 2 (L2)",
     "morphology": {
       "noun": {
         "singular": "рівень 2"
@@ -4497,14 +4497,14 @@
     },
     "contexts": {
       "prose": {
-        "term": "рівні 2 (l2)",
-        "example": "Транзакції на рівні 2 (l2) значно дешевші та швидші."
+        "term": "рівні 2 (L2)",
+        "example": "Транзакції на рівні 2 (L2) значно дешевші та швидші."
       },
       "heading": {
-        "term": "Рівень 2 (l2)"
+        "term": "Рівень 2 (L2)"
       },
       "tag": {
-        "term": "l2"
+        "term": "L2"
       },
       "ui": {
         "term": "Мережі рівня 2"
@@ -4517,15 +4517,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "рівень 2 (l2)",
-      "two": "рівні 2 (l2)",
-      "few": "рівні 2 (l2)",
-      "many": "рівнів 2 (l2)",
-      "other": "рівня 2 (l2)"
+      "one": "рівень 2 (L2)",
+      "two": "рівні 2 (L2)",
+      "few": "рівні 2 (L2)",
+      "many": "рівнів 2 (L2)",
+      "other": "рівня 2 (L2)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Lowercase 'l2' preserved as requested."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4680,12 +4679,12 @@
     "notes": "Translated as the indeclinable short form 'крипто', which encapsulates both cryptocurrency and cryptography depending on context. 'Криптовалюта' is fully declinable if specifically referring to currency."
   },
   "layer 1 (l1)": {
-    "term": "рівень 1 (l1)",
+    "term": "рівень 1 (L1)",
     "aliases": [
       "шар 1",
-      "l1"
+      "L1"
     ],
-    "transliteration": "riven 1 (l1)",
+    "transliteration": "riven 1 (L1)",
     "morphology": {
       "noun": {
         "singular": "рівень 1"
@@ -4700,14 +4699,14 @@
     },
     "contexts": {
       "prose": {
-        "term": "рівня 1 (l1)",
-        "example": "Ethereum є основною мережею і працює як блокчейн рівня 1 (l1)."
+        "term": "рівня 1 (L1)",
+        "example": "Ethereum є основною мережею і працює як блокчейн рівня 1 (L1)."
       },
       "heading": {
-        "term": "Рівень 1 (l1)"
+        "term": "Рівень 1 (L1)"
       },
       "tag": {
-        "term": "l1"
+        "term": "L1"
       },
       "ui": {
         "term": "Мережі рівня 1"
@@ -4720,15 +4719,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "рівень 1 (l1)",
-      "two": "рівні 1 (l1)",
-      "few": "рівні 1 (l1)",
-      "many": "рівнів 1 (l1)",
-      "other": "рівня 1 (l1)"
+      "one": "рівень 1 (L1)",
+      "two": "рівні 1 (L1)",
+      "few": "рівні 1 (L1)",
+      "many": "рівнів 1 (L1)",
+      "other": "рівня 1 (L1)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Lowercase 'l1' preserved as requested."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "максимально видобувана цінність (MEV)",

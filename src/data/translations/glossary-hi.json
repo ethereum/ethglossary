@@ -4441,11 +4441,11 @@
     "notes": "Consensus translates to सर्वसम्मति (sarvasammati), client is typically transliterated."
   },
   "layer 2 (l2)": {
-    "term": "लेयर 2 (l2)",
+    "term": "लेयर 2 (L2)",
     "aliases": [
-      "स्तर 2 (l2)"
+      "स्तर 2 (L2)"
     ],
-    "transliteration": "leyar 2 (l2)",
+    "transliteration": "leyar 2 (L2)",
     "morphology": {
       "noun": {
         "singular": "लेयर 2"
@@ -4458,17 +4458,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "लेयर 2 (l2)",
-        "example": "ट्रांज़ैक्शन को तेज़ और सस्ता बनाने के लिए लेयर 2 (l2) समाधानों का उपयोग किया जाता है।"
+        "term": "लेयर 2 (L2)",
+        "example": "ट्रांज़ैक्शन को तेज़ और सस्ता बनाने के लिए लेयर 2 (L2) समाधानों का उपयोग किया जाता है।"
       },
       "heading": {
-        "term": "लेयर 2 (l2)"
+        "term": "लेयर 2 (L2)"
       },
       "tag": {
         "term": "लेयर 2"
       },
       "ui": {
-        "term": "लेयर 2 (l2)"
+        "term": "लेयर 2 (L2)"
       }
     },
     "grammar": {
@@ -4629,11 +4629,11 @@
     "notes": "Widely used colloquial term."
   },
   "layer 1 (l1)": {
-    "term": "लेयर 1 (l1)",
+    "term": "लेयर 1 (L1)",
     "aliases": [
-      "स्तर 1 (l1)"
+      "स्तर 1 (L1)"
     ],
-    "transliteration": "leyar 1 (l1)",
+    "transliteration": "leyar 1 (L1)",
     "morphology": {
       "noun": {
         "singular": "लेयर 1"
@@ -4646,17 +4646,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "लेयर 1 (l1)",
-        "example": "इथेरियम मेननेट एक प्रसिद्ध लेयर 1 (l1) ब्लॉकचेन है।"
+        "term": "लेयर 1 (L1)",
+        "example": "इथेरियम मेननेट एक प्रसिद्ध लेयर 1 (L1) ब्लॉकचेन है।"
       },
       "heading": {
-        "term": "लेयर 1 (l1)"
+        "term": "लेयर 1 (L1)"
       },
       "tag": {
         "term": "लेयर 1"
       },
       "ui": {
-        "term": "लेयर 1 (l1)"
+        "term": "लेयर 1 (L1)"
       }
     },
     "grammar": {

@@ -4296,11 +4296,11 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "లేయర్ 2 (l2)",
+    "term": "లేయర్ 2 (L2)",
     "aliases": [
-      "స్థాయి 2 (l2)"
+      "స్థాయి 2 (L2)"
     ],
-    "transliteration": "lēyar 2 (l2)",
+    "transliteration": "lēyar 2 (L2)",
     "morphology": {
       "noun": {
         "singular": "లేయర్ 2"
@@ -4313,17 +4313,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "లేయర్ 2 (l2)",
-        "example": "లేయర్ 2 (l2) లావాదేవీల వేగాన్ని గణనీయంగా పెంచుతుంది."
+        "term": "లేయర్ 2 (L2)",
+        "example": "లేయర్ 2 (L2) లావాదేవీల వేగాన్ని గణనీయంగా పెంచుతుంది."
       },
       "heading": {
-        "term": "లేయర్ 2 (l2)"
+        "term": "లేయర్ 2 (L2)"
       },
       "tag": {
         "term": "లేయర్ 2"
       },
       "ui": {
-        "term": "లేయర్ 2 (l2)"
+        "term": "లేయర్ 2 (L2)"
       }
     },
     "grammar": {
@@ -4340,8 +4340,7 @@
       "other": "లేయర్లు"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept in lowercase as requested by prompt."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4489,11 +4488,11 @@
     "notes": null
   },
   "layer 1 (l1)": {
-    "term": "లేయర్ 1 (l1)",
+    "term": "లేయర్ 1 (L1)",
     "aliases": [
-      "స్థాయి 1 (l1)"
+      "స్థాయి 1 (L1)"
     ],
-    "transliteration": "lēyar 1 (l1)",
+    "transliteration": "lēyar 1 (L1)",
     "morphology": {
       "noun": {
         "singular": "లేయర్ 1"
@@ -4506,17 +4505,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "లేయర్ 1 (l1)",
-        "example": "ఎథీరియం ప్రధాన నెట్‌వర్క్ ఒక లేయర్ 1 (l1) బ్లాక్‌చైన్."
+        "term": "లేయర్ 1 (L1)",
+        "example": "ఎథీరియం ప్రధాన నెట్‌వర్క్ ఒక లేయర్ 1 (L1) బ్లాక్‌చైన్."
       },
       "heading": {
-        "term": "లేయర్ 1 (l1)"
+        "term": "లేయర్ 1 (L1)"
       },
       "tag": {
         "term": "లేయర్ 1"
       },
       "ui": {
-        "term": "లేయర్ 1 (l1)"
+        "term": "లేయర్ 1 (L1)"
       }
     },
     "grammar": {
@@ -4533,8 +4532,7 @@
       "other": "లేయర్లు"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept in lowercase as requested."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "గరిష్ట వెలికితీత విలువ (MEV)",

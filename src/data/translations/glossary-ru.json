@@ -4523,12 +4523,12 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "уровень 2 (l2)",
+    "term": "уровень 2 (L2)",
     "aliases": [
-      "l2",
+      "L2",
       "второй уровень"
     ],
-    "transliteration": "uroven' 2 (l2)",
+    "transliteration": "uroven' 2 (L2)",
     "morphology": {
       "noun": {
         "singular": "уровень 2"
@@ -4543,14 +4543,14 @@
     },
     "contexts": {
       "prose": {
-        "term": "уровне 2 (l2)",
-        "example": "Выполнение транзакций на уровне 2 (l2) значительно снижает комиссии."
+        "term": "уровне 2 (L2)",
+        "example": "Выполнение транзакций на уровне 2 (L2) значительно снижает комиссии."
       },
       "heading": {
-        "term": "уровень 2 (l2)"
+        "term": "уровень 2 (L2)"
       },
       "tag": {
-        "term": "l2"
+        "term": "L2"
       },
       "ui": {
         "term": "Сеть уровня 2"
@@ -4570,8 +4570,7 @@
       "other": "уровней 2"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept entirely lowercased as strictly requested."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4727,13 +4726,13 @@
     "notes": "Translated as the full word 'криптовалюта' for formal neutrality. For casual usage, 'крипта' is widely accepted."
   },
   "layer 1 (l1)": {
-    "term": "уровень 1 (l1)",
+    "term": "уровень 1 (L1)",
     "aliases": [
-      "l1",
+      "L1",
       "первый уровень",
       "базовый уровень"
     ],
-    "transliteration": "uroven' 1 (l1)",
+    "transliteration": "uroven' 1 (L1)",
     "morphology": {
       "noun": {
         "singular": "уровень 1"
@@ -4748,14 +4747,14 @@
     },
     "contexts": {
       "prose": {
-        "term": "уровне 1 (l1)",
-        "example": "Безопасность роллапов гарантируется смарт-контрактами на базовом уровне 1 (l1)."
+        "term": "уровне 1 (L1)",
+        "example": "Безопасность роллапов гарантируется смарт-контрактами на базовом уровне 1 (L1)."
       },
       "heading": {
-        "term": "уровень 1 (l1)"
+        "term": "уровень 1 (L1)"
       },
       "tag": {
-        "term": "l1"
+        "term": "L1"
       },
       "ui": {
         "term": "Сеть уровня 1"
@@ -4775,8 +4774,7 @@
       "other": "уровней 1"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept entirely lowercased as strictly requested."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "максимальная извлекаемая ценность (MEV)",
