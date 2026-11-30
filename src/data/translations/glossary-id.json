@@ -3911,7 +3911,7 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "lapisan 2 (l2)",
+    "term": "lapisan 2 (L2)",
     "aliases": [
       "layer 2",
       "L2"
@@ -3929,17 +3929,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "lapisan 2 (l2)",
-        "example": "Banyak pengguna memindahkan aset mereka ke jaringan lapisan 2 (l2) untuk menghindari biaya transaksi yang tinggi."
+        "term": "lapisan 2 (L2)",
+        "example": "Banyak pengguna memindahkan aset mereka ke jaringan lapisan 2 (L2) untuk menghindari biaya transaksi yang tinggi."
       },
       "heading": {
-        "term": "Lapisan 2 (l2)"
+        "term": "Lapisan 2 (L2)"
       },
       "tag": {
         "term": "lapisan 2"
       },
       "ui": {
-        "term": "Lapisan 2 (l2)"
+        "term": "Lapisan 2 (L2)"
       }
     },
     "grammar": {
@@ -4082,7 +4082,7 @@
     "notes": null
   },
   "layer 1 (l1)": {
-    "term": "lapisan 1 (l1)",
+    "term": "lapisan 1 (L1)",
     "aliases": [
       "layer 1",
       "L1"
@@ -4100,17 +4100,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "lapisan 1 (l1)",
-        "example": "Ethereum mainnet adalah contoh dari jaringan blockchain lapisan 1 (l1)."
+        "term": "lapisan 1 (L1)",
+        "example": "Ethereum mainnet adalah contoh dari jaringan blockchain lapisan 1 (L1)."
       },
       "heading": {
-        "term": "Lapisan 1 (l1)"
+        "term": "Lapisan 1 (L1)"
       },
       "tag": {
         "term": "lapisan 1"
       },
       "ui": {
-        "term": "Lapisan 1 (l1)"
+        "term": "Lapisan 1 (L1)"
       }
     },
     "grammar": {

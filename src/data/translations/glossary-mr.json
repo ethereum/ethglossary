@@ -4377,14 +4377,14 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "स्तर २ (l2)",
+    "term": "स्तर २ (L2)",
     "aliases": [
-      "लेयर २ (l2)"
+      "लेयर २ (L2)"
     ],
-    "transliteration": "star 2 (l2)",
+    "transliteration": "star 2 (L2)",
     "morphology": {
       "noun": {
-        "singular": "स्तर २ (l2)"
+        "singular": "स्तर २ (L2)"
       },
       "verb": null,
       "adjective": null,
@@ -4394,17 +4394,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "स्तर २ (l2)",
-        "example": "व्यवहार जलद आणि स्वस्त करण्यासाठी स्तर २ (l2) चा वापर होतो."
+        "term": "स्तर २ (L2)",
+        "example": "व्यवहार जलद आणि स्वस्त करण्यासाठी स्तर २ (L2) चा वापर होतो."
       },
       "heading": {
-        "term": "स्तर २ (l2)"
+        "term": "स्तर २ (L2)"
       },
       "tag": {
-        "term": "स्तर २ (l2)"
+        "term": "स्तर २ (L2)"
       },
       "ui": {
-        "term": "स्तर २ (l2)"
+        "term": "स्तर २ (L2)"
       }
     },
     "grammar": {
@@ -4414,11 +4414,11 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "स्तर २ (l2)",
+      "one": "स्तर २ (L2)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "स्तर २ (l2)"
+      "other": "स्तर २ (L2)"
     },
     "source": "llm",
     "confidence": "high",
@@ -4568,14 +4568,14 @@
     "notes": null
   },
   "layer 1 (l1)": {
-    "term": "स्तर १ (l1)",
+    "term": "स्तर १ (L1)",
     "aliases": [
-      "लेयर १ (l1)"
+      "लेयर १ (L1)"
     ],
-    "transliteration": "star 1 (l1)",
+    "transliteration": "star 1 (L1)",
     "morphology": {
       "noun": {
-        "singular": "स्तर १ (l1)"
+        "singular": "स्तर १ (L1)"
       },
       "verb": null,
       "adjective": null,
@@ -4585,17 +4585,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "स्तर १ (l1)",
-        "example": "इथेरियम मेननेट हे एक स्तर १ (l1) नेटवर्क आहे."
+        "term": "स्तर १ (L1)",
+        "example": "इथेरियम मेननेट हे एक स्तर १ (L1) नेटवर्क आहे."
       },
       "heading": {
-        "term": "स्तर १ (l1)"
+        "term": "स्तर १ (L1)"
       },
       "tag": {
-        "term": "स्तर १ (l1)"
+        "term": "स्तर १ (L1)"
       },
       "ui": {
-        "term": "स्तर १ (l1)"
+        "term": "स्तर १ (L1)"
       }
     },
     "grammar": {
@@ -4605,11 +4605,11 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "स्तर १ (l1)",
+      "one": "स्तर १ (L1)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "स्तर १ (l1)"
+      "other": "स्तर १ (L1)"
     },
     "source": "llm",
     "confidence": "high",

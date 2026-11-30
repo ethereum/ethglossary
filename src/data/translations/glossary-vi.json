@@ -4017,7 +4017,7 @@
     "notes": "'Ứng dụng khách' is the standardized translation for software clients in Ethereum Vietnam localization."
   },
   "layer 2 (l2)": {
-    "term": "lớp 2 (l2)",
+    "term": "lớp 2 (L2)",
     "aliases": [
       "layer 2",
       "mạng lớp 2"
@@ -4025,7 +4025,7 @@
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "lớp 2 (l2)"
+        "singular": "lớp 2 (L2)"
       },
       "verb": null,
       "adjective": null,
@@ -4037,17 +4037,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "lớp 2 (l2)",
-        "example": "Sử dụng các giải pháp lớp 2 (l2) sẽ giúp bạn giảm đáng kể phí giao dịch."
+        "term": "lớp 2 (L2)",
+        "example": "Sử dụng các giải pháp lớp 2 (L2) sẽ giúp bạn giảm đáng kể phí giao dịch."
       },
       "heading": {
-        "term": "Lớp 2 (l2)"
+        "term": "Lớp 2 (L2)"
       },
       "tag": {
         "term": "lớp-2"
       },
       "ui": {
-        "term": "Lớp 2 (l2)"
+        "term": "Lớp 2 (L2)"
       }
     },
     "grammar": {
@@ -4058,8 +4058,7 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "high",
-    "notes": "Lowercase maintained per instructions."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4194,7 +4193,7 @@
     "notes": "Primarily translated as 'tiền mã hóa' (cryptocurrency) in Ethereum general contexts."
   },
   "layer 1 (l1)": {
-    "term": "lớp 1 (l1)",
+    "term": "lớp 1 (L1)",
     "aliases": [
       "layer 1",
       "mạng lớp 1"
@@ -4202,7 +4201,7 @@
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "lớp 1 (l1)"
+        "singular": "lớp 1 (L1)"
       },
       "verb": null,
       "adjective": null,
@@ -4214,17 +4213,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "lớp 1 (l1)",
-        "example": "Mạng chính của Ethereum đóng vai trò là một chuỗi khối lớp 1 (l1)."
+        "term": "lớp 1 (L1)",
+        "example": "Mạng chính của Ethereum đóng vai trò là một chuỗi khối lớp 1 (L1)."
       },
       "heading": {
-        "term": "Lớp 1 (l1)"
+        "term": "Lớp 1 (L1)"
       },
       "tag": {
         "term": "lớp-1"
       },
       "ui": {
-        "term": "Lớp 1 (l1)"
+        "term": "Lớp 1 (L1)"
       }
     },
     "grammar": {
@@ -4235,8 +4234,7 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "high",
-    "notes": "Lowercase maintained per instructions."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "Giá trị có thể trích xuất tối đa (MEV)",

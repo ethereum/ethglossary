@@ -4365,11 +4365,11 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "لیئر ۲ (l2)",
+    "term": "لیئر ۲ (L2)",
     "aliases": [
-      "تہہ ۲ (l2)"
+      "تہہ ۲ (L2)"
     ],
-    "transliteration": "layer 2 (l2)",
+    "transliteration": "layer 2 (L2)",
     "morphology": {
       "noun": {
         "singular": "لیئر ۲"
@@ -4382,17 +4382,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "لیئر ۲ (l2)",
-        "example": "لیئر ۲ (l2) سلوشنز ایتھریم نیٹ ورک کی رفتار بڑھاتے ہیں۔"
+        "term": "لیئر ۲ (L2)",
+        "example": "لیئر ۲ (L2) سلوشنز ایتھریم نیٹ ورک کی رفتار بڑھاتے ہیں۔"
       },
       "heading": {
-        "term": "لیئر ۲ (l2)"
+        "term": "لیئر ۲ (L2)"
       },
       "tag": {
         "term": "لیئر ۲"
       },
       "ui": {
-        "term": "لیئر ۲ (l2)"
+        "term": "لیئر ۲ (L2)"
       }
     },
     "grammar": {
@@ -4410,7 +4410,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Native Urdu numerals used for the number, while keeping l2 lowercase in Latin."
+    "notes": "Native Urdu numerals used for the number."
   },
   "zk": {
     "term": "ZK",
@@ -4547,11 +4547,11 @@
     "notes": "Widely adopted loanword in Urdu."
   },
   "layer 1 (l1)": {
-    "term": "لیئر ۱ (l1)",
+    "term": "لیئر ۱ (L1)",
     "aliases": [
-      "تہہ ۱ (l1)"
+      "تہہ ۱ (L1)"
     ],
-    "transliteration": "layer 1 (l1)",
+    "transliteration": "layer 1 (L1)",
     "morphology": {
       "noun": {
         "singular": "لیئر ۱"
@@ -4564,17 +4564,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "لیئر ۱ (l1)",
-        "example": "ایتھریم مین نیٹ خود ایک لیئر ۱ (l1) بلاک چین ہے۔"
+        "term": "لیئر ۱ (L1)",
+        "example": "ایتھریم مین نیٹ خود ایک لیئر ۱ (L1) بلاک چین ہے۔"
       },
       "heading": {
-        "term": "لیئر ۱ (l1)"
+        "term": "لیئر ۱ (L1)"
       },
       "tag": {
         "term": "لیئر ۱"
       },
       "ui": {
-        "term": "لیئر ۱ (l1)"
+        "term": "لیئر ۱ (L1)"
       }
     },
     "grammar": {
@@ -4592,7 +4592,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Native Urdu numerals used for the number, while keeping l1 lowercase in Latin."
+    "notes": "Native Urdu numerals used for the number."
   },
   "maximal extractable value (mev)": {
     "term": "زیادہ سے زیادہ قابل اخراج قدر (MEV)",

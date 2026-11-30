@@ -4333,15 +4333,15 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "katman 2 (l2)",
+    "term": "katman 2 (L2)",
     "aliases": [
       "ikinci katman",
-      "l2"
+      "L2"
     ],
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "katman 2 (l2)"
+        "singular": "katman 2 (L2)"
       },
       "verb": null,
       "adjective": null,
@@ -4355,7 +4355,7 @@
         "example": "Kullanıcılar işlem ücretlerinden tasarruf etmek için varlıklarını katman 2'de tutabilirler."
       },
       "heading": {
-        "term": "Katman 2 (l2)"
+        "term": "Katman 2 (L2)"
       },
       "tag": {
         "term": "katman 2"
@@ -4371,15 +4371,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "katman 2 (l2)",
+      "one": "katman 2 (L2)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "katman 2'ler (l2'ler)"
+      "other": "katman 2'ler (L2'ler)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Lowercase maintained per instructions, but Turkish capitalization rules may apply in sentence beginnings."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4528,15 +4527,15 @@
     "notes": null
   },
   "layer 1 (l1)": {
-    "term": "katman 1 (l1)",
+    "term": "katman 1 (L1)",
     "aliases": [
       "birinci katman",
-      "l1"
+      "L1"
     ],
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "katman 1 (l1)"
+        "singular": "katman 1 (L1)"
       },
       "verb": null,
       "adjective": null,
@@ -4550,7 +4549,7 @@
         "example": "Ethereum ağı, merkeziyetsiz uygulamalar için katman 1'in temelini oluşturur."
       },
       "heading": {
-        "term": "Katman 1 (l1)"
+        "term": "Katman 1 (L1)"
       },
       "tag": {
         "term": "katman 1"
@@ -4566,15 +4565,14 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "katman 1 (l1)",
+      "one": "katman 1 (L1)",
       "two": null,
       "few": null,
       "many": null,
-      "other": "katman 1'ler (l1'ler)"
+      "other": "katman 1'ler (L1'ler)"
     },
     "source": "llm",
-    "confidence": "high",
-    "notes": "Lowercase maintained per instructions, but Turkish capitalization rules may apply in sentence beginnings."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "Maksimal Çıkarılabilir Değer (MEV)",

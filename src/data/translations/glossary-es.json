@@ -4381,7 +4381,7 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "capa 2 (l2)",
+    "term": "capa 2 (L2)",
     "aliases": [
       "layer 2",
       "L2",
@@ -4390,7 +4390,7 @@
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "capa 2 (l2)"
+        "singular": "capa 2 (L2)"
       },
       "verb": null,
       "adjective": null,
@@ -4400,17 +4400,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "capa 2 (l2)",
-        "example": "Las soluciones de capa 2 (l2) ayudan a escalar Ethereum procesando transacciones fuera de la cadena principal."
+        "term": "capa 2 (L2)",
+        "example": "Las soluciones de capa 2 (L2) ayudan a escalar Ethereum procesando transacciones fuera de la cadena principal."
       },
       "heading": {
-        "term": "Capa 2 (l2)"
+        "term": "Capa 2 (L2)"
       },
       "tag": {
         "term": "Capa 2"
       },
       "ui": {
-        "term": "Capa 2 (l2)"
+        "term": "Capa 2 (L2)"
       }
     },
     "grammar": {
@@ -4421,8 +4421,7 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "high",
-    "notes": "Se mantiene en minúsculas en el cuerpo del texto según la regla general, salvo al inicio de oraciones."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4552,7 +4551,7 @@
     "notes": "Puede funcionar como adjetivo invariable ('tecnología cripto') o como sustantivo ('las cripto')."
   },
   "layer 1 (l1)": {
-    "term": "capa 1 (l1)",
+    "term": "capa 1 (L1)",
     "aliases": [
       "layer 1",
       "L1",
@@ -4561,7 +4560,7 @@
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "capa 1 (l1)"
+        "singular": "capa 1 (L1)"
       },
       "verb": null,
       "adjective": null,
@@ -4571,17 +4570,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "capa 1 (l1)",
-        "example": "La red principal de Ethereum es una cadena de bloques de capa 1 (l1) que proporciona el consenso base."
+        "term": "capa 1 (L1)",
+        "example": "La red principal de Ethereum es una cadena de bloques de capa 1 (L1) que proporciona el consenso base."
       },
       "heading": {
-        "term": "Capa 1 (l1)"
+        "term": "Capa 1 (L1)"
       },
       "tag": {
         "term": "Capa 1"
       },
       "ui": {
-        "term": "Capa 1 (l1)"
+        "term": "Capa 1 (L1)"
       }
     },
     "grammar": {
@@ -4592,8 +4591,7 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "high",
-    "notes": "Se mantiene en minúsculas en el cuerpo del texto según la regla general, salvo al inicio de oraciones."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "valor máximo extraíble (MEV)",

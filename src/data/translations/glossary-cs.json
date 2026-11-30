@@ -4447,9 +4447,9 @@
     "notes": "Software clients are traditionally treated as grammatically animate in Czech IT terminology."
   },
   "layer 2 (l2)": {
-    "term": "vrstva 2 (l2)",
+    "term": "vrstva 2 (L2)",
     "aliases": [
-      "l2",
+      "L2",
       "druhá vrstva"
     ],
     "transliteration": null,
@@ -4469,13 +4469,13 @@
         "example": "Poplatky za transakce na vrstvě 2 jsou výrazně nižší než na hlavní síti."
       },
       "heading": {
-        "term": "Vrstva 2 (l2)"
+        "term": "Vrstva 2 (L2)"
       },
       "tag": {
-        "term": "l2"
+        "term": "L2"
       },
       "ui": {
-        "term": "Přemostit na l2"
+        "term": "Přemostit na L2"
       }
     },
     "grammar": {
@@ -4645,9 +4645,9 @@
     "notes": "Colloquial umbrella term for cryptocurrencies or cryptography, fully declinable as a regular neuter noun (vzór město)."
   },
   "layer 1 (l1)": {
-    "term": "vrstva 1 (l1)",
+    "term": "vrstva 1 (L1)",
     "aliases": [
-      "l1",
+      "L1",
       "první vrstva"
     ],
     "transliteration": null,
@@ -4667,13 +4667,13 @@
         "example": "Ethereum mainnet funguje jako základní vrstva 1."
       },
       "heading": {
-        "term": "Vrstva 1 (l1)"
+        "term": "Vrstva 1 (L1)"
       },
       "tag": {
-        "term": "l1"
+        "term": "L1"
       },
       "ui": {
-        "term": "Zpět na l1"
+        "term": "Zpět na L1"
       }
     },
     "grammar": {

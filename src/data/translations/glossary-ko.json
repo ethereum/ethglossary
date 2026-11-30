@@ -3953,33 +3953,33 @@
     "notes": null
   },
   "layer 2 (l2)": {
-    "term": "레이어 2 (l2)",
+    "term": "레이어 2 (L2)",
     "aliases": [
-      "l2"
+      "L2"
     ],
-    "transliteration": "reieo 2 (l2)",
+    "transliteration": "reieo 2 (L2)",
     "morphology": {
       "noun": {
-        "singular": "레이어 2 (l2)"
+        "singular": "레이어 2 (L2)"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "l2_rollup": "l2 롤업"
+        "l2_rollup": "L2 롤업"
       }
     },
     "contexts": {
       "prose": {
-        "term": "레이어 2 (l2)를",
-        "example": "사용자들은 높은 가스비를 피하기 위해 레이어 2 (l2)를 널리 채택하고 있습니다."
+        "term": "레이어 2 (L2)를",
+        "example": "사용자들은 높은 가스비를 피하기 위해 레이어 2 (L2)를 널리 채택하고 있습니다."
       },
       "heading": {
-        "term": "레이어 2 (l2)"
+        "term": "레이어 2 (L2)"
       },
       "tag": {
-        "term": "l2"
+        "term": "L2"
       },
       "ui": {
         "term": "l2로 브릿지"
@@ -3993,8 +3993,7 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept lowercased for l2 as instructed."
+    "confidence": "high"
   },
   "zk": {
     "term": "ZK",
@@ -4130,36 +4129,36 @@
     "notes": "Translated generally as cryptocurrency (암호화폐). Depending on context it may also refer to cryptography (암호학)."
   },
   "layer 1 (l1)": {
-    "term": "레이어 1 (l1)",
+    "term": "레이어 1 (L1)",
     "aliases": [
-      "l1"
+      "L1"
     ],
-    "transliteration": "reieo 1 (l1)",
+    "transliteration": "reieo 1 (L1)",
     "morphology": {
       "noun": {
-        "singular": "레이어 1 (l1)"
+        "singular": "레이어 1 (L1)"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "l1_network": "l1 네트워크"
+        "l1_network": "L1 네트워크"
       }
     },
     "contexts": {
       "prose": {
-        "term": "레이어 1 (l1)은",
-        "example": "이더리움 메인넷과 같은 레이어 1 (l1)은 전체 블록체인 생태계의 기반 역할을 합니다."
+        "term": "레이어 1 (L1)은",
+        "example": "이더리움 메인넷과 같은 레이어 1 (L1)은 전체 블록체인 생태계의 기반 역할을 합니다."
       },
       "heading": {
-        "term": "레이어 1 (l1)"
+        "term": "레이어 1 (L1)"
       },
       "tag": {
-        "term": "l1"
+        "term": "L1"
       },
       "ui": {
-        "term": "l1 정보"
+        "term": "L1 정보"
       }
     },
     "grammar": {
@@ -4170,8 +4169,7 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "high",
-    "notes": "Kept lowercased for l1 as instructed."
+    "confidence": "high"
   },
   "maximal extractable value (mev)": {
     "term": "최대 추출 가능 가치 (MEV)",
