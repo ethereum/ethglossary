@@ -3325,7 +3325,8 @@
     "term": "Web3",
     "aliases": [
       "Web 3",
-      "web3"
+      "web3",
+      "Web 3.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -14598,54 +14599,6 @@
       "few": null,
       "many": null,
       "other": "expirations de l'historique"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "web 3.0": {
-    "term": "Web 3.0",
-    "aliases": [
-      "Web3"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Web 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "Web 3.0",
-        "example": "Le Web 3.0 favorise un internet décentralisé reposant sur la technologie blockchain."
-      },
-      "heading": {
-        "term": "Web 3.0"
-      },
-      "tag": {
-        "term": "web-3-0"
-      },
-      "ui": {
-        "term": "Web 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": null,
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "Web 3.0",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "Web 3.0"
     },
     "source": "llm",
     "confidence": "high",

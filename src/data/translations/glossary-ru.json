@@ -3417,37 +3417,38 @@
     "notes": "Kept 'require' in Latin as it refers to a specific Solidity keyword, combined with the Russian noun 'оператор'."
   },
   "web3": {
-    "term": "Web3",
+    "term": "Веб3",
     "aliases": [
-      "Веб3",
-      "Web 3.0"
+      "Web3",
+      "Web 3.0",
+      "Веб 3.0"
     ],
-    "transliteration": null,
+    "transliteration": "Veb3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "Веб3"
       },
       "verb": null,
-      "adjective": "Web3",
-      "agent": "Web3-разработчик",
+      "adjective": "Веб3",
+      "agent": "Веб3-разработчик",
       "negation": null,
       "compounds": {
-        "web3-ecosystem": "экосистема Web3"
+        "web3-ecosystem": "экосистема Веб3"
       }
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "Развитие Web3 приведет к созданию более децентрализованного интернета."
+        "term": "Веб3",
+        "example": "Развитие Веб3 приведет к созданию более децентрализованного интернета."
       },
       "heading": {
-        "term": "Web3"
+        "term": "Веб3"
       },
       "tag": {
-        "term": "Web3"
+        "term": "веб3"
       },
       "ui": {
-        "term": "Web3"
+        "term": "Веб3"
       }
     },
     "grammar": {
@@ -3457,15 +3458,15 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "Web3",
-      "two": "Web3",
-      "few": "Web3",
-      "many": "Web3",
-      "other": "Web3"
+      "one": "Веб3",
+      "two": "Веб3",
+      "few": "Веб3",
+      "many": "Веб3",
+      "other": "Веб3"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Indeclinable proper noun in Russian."
+    "notes": "Indeclinable proper noun in Russian. Often left in Latin script as 'Web3', but 'Веб3' is the accepted translated format, matching Веб1 and Веб2. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -14951,55 +14952,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Distinct from 'state expiry' (экспирация состояния)."
-  },
-  "web 3.0": {
-    "term": "Веб 3.0",
-    "aliases": [
-      "Web3",
-      "Web 3.0"
-    ],
-    "transliteration": "Veb 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "Веб 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "Веб 3.0",
-        "example": "Децентрализация является ключевым принципом архитектуры Веб 3.0."
-      },
-      "heading": {
-        "term": "Веб 3.0"
-      },
-      "tag": {
-        "term": "Веб 3.0"
-      },
-      "ui": {
-        "term": "Подключиться к Веб 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "Веб 3.0",
-      "two": "Веб 3.0",
-      "few": "Веб 3.0",
-      "many": "Веб 3.0",
-      "other": "Веб 3.0"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Interchangeable with Web3; translated literally per strict rule but Web3 is equally common."
   },
   "constantinople": {
     "term": "Константинополь",

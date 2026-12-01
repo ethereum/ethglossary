@@ -3282,12 +3282,16 @@
     "notes": "In Solidity code, use 'require'."
   },
   "web3": {
-    "term": "Web3",
-    "aliases": [],
-    "transliteration": null,
+    "term": "వెబ్3",
+    "aliases": [
+      "Web3",
+      "వెబ్ 3.0",
+      "వెబ్ 3"
+    ],
+    "transliteration": "veb3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "వెబ్3"
       },
       "verb": null,
       "adjective": null,
@@ -3297,17 +3301,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "Web3 వికేంద్రీకృత ఇంటర్నెట్‌ను సూచిస్తుంది."
+        "term": "వెబ్3",
+        "example": "వెబ్3 వికేంద్రీకృత ఇంటర్నెట్‌ను సూచిస్తుంది."
       },
       "heading": {
-        "term": "Web3"
+        "term": "వెబ్3"
       },
       "tag": {
-        "term": "Web3"
+        "term": "వెబ్3"
       },
       "ui": {
-        "term": "Web3"
+        "term": "వెబ్3"
       }
     },
     "grammar": {
@@ -3319,7 +3323,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Kept as Latin."
+    "notes": "Uses the Telugu script for 'web' and the Western Arabic numeral '3', matching web1 and web2. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -14276,48 +14280,6 @@
       "many": null,
       "other": "చరిత్ర గడువు ముగింపులు"
     },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "web 3.0": {
-    "term": "వెబ్ 3.0",
-    "aliases": [
-      "వెబ్ 3"
-    ],
-    "transliteration": "veb 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "వెబ్ 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "వెబ్ 3.0",
-        "example": "వెబ్ 3.0 వికేంద్రీకృత ఇంటర్నెట్‌ను సూచిస్తుంది."
-      },
-      "heading": {
-        "term": "వెబ్ 3.0"
-      },
-      "tag": {
-        "term": "వెబ్ 3.0"
-      },
-      "ui": {
-        "term": "వెబ్ 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
     "source": "llm",
     "confidence": "high",
     "notes": null

@@ -3360,7 +3360,9 @@
   },
   "web3": {
     "term": "Web3",
-    "aliases": [],
+    "aliases": [
+      "Web 3.0"
+    ],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -14486,48 +14488,6 @@
       "many": null,
       "other": "expiraciones del historial"
     },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "web 3.0": {
-    "term": "Web 3.0",
-    "aliases": [
-      "Web3"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Web 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "Web 3.0",
-        "example": "La Web 3.0 promete una internet más descentralizada enfocada en la propiedad del usuario."
-      },
-      "heading": {
-        "term": "Web 3.0"
-      },
-      "tag": {
-        "term": "Web 3.0"
-      },
-      "ui": {
-        "term": "Web 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
     "source": "llm",
     "confidence": "high",
     "notes": null

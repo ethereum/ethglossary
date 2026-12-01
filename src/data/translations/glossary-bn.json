@@ -3200,14 +3200,15 @@
     "notes": "Transliterated Solidity keyword. Maintained in Latin script for code contexts."
   },
   "web3": {
-    "term": "Web3",
+    "term": "ওয়েব৩",
     "aliases": [
-      "ওয়েব৩"
+      "Web3",
+      "ওয়েব ৩.০"
     ],
-    "transliteration": null,
+    "transliteration": "oẏeba3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "ওয়েব৩"
       },
       "verb": null,
       "adjective": null,
@@ -3217,17 +3218,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "Web3 হলো ব্লকচেইনের উপর নির্মিত একটি বিকেন্দ্রীকৃত ইন্টারনেট ব্যবস্থা।"
+        "term": "ওয়েব৩",
+        "example": "ওয়েব৩ হলো ব্লকচেইনের উপর নির্মিত একটি বিকেন্দ্রীকৃত ইন্টারনেট ব্যবস্থা।"
       },
       "heading": {
-        "term": "Web3"
+        "term": "ওয়েব৩"
       },
       "tag": {
-        "term": "Web3"
+        "term": "ওয়েব৩"
       },
       "ui": {
-        "term": "Web3"
+        "term": "ওয়েব3"
       }
     },
     "grammar": {
@@ -3239,7 +3240,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Always kept in Latin script per script_rule."
+    "notes": "Uses native Bengali numeral in prose/heading/tag, and Western numeral in UI per policy. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -13927,48 +13928,6 @@
     "confidence": "high",
     "notes": null
   },
-  "web 3.0": {
-    "term": "ওয়েব ৩.০",
-    "aliases": [
-      "ওয়েব৩"
-    ],
-    "transliteration": "oyeb 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "ওয়েব ৩.০"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "ওয়েব ৩.০",
-        "example": "ওয়েব ৩.০ ইন্টারনেটের একটি বিকেন্দ্রীকৃত সংস্করণ তৈরি করে।"
-      },
-      "heading": {
-        "term": "ওয়েব ৩.০"
-      },
-      "tag": {
-        "term": "ওয়েব ৩.০"
-      },
-      "ui": {
-        "term": "ওয়েব ৩.০"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "constantinople": {
     "term": "কনস্ট্যান্টিনোপল",
     "aliases": [],
@@ -21179,7 +21138,7 @@
         "term": "ওয়েব২"
       },
       "ui": {
-        "term": "ওয়েব২"
+        "term": "ওয়েব2"
       }
     },
     "grammar": {
@@ -21197,7 +21156,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Uses native Bengali numeral in prose/heading/tag, and Western numeral in UI per policy."
   },
   "sandwich attack": {
     "term": "স্যান্ডউইচ আক্রমণ",

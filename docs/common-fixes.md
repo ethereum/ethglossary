@@ -13,7 +13,9 @@ When two master keys describe the same underlying concept (e.g., `byzantium` and
 3. **Before deleting anything**, inspect the per-language translation files for both keys (`jq '.["<key>"]' src/data/translations/glossary-<lang>.json` for a handful of languages). If the translations are **semantically distinct** (e.g., "Byzantium" -> "Bizancio" vs "Byzantium fork" -> "bifurcación Bizancio"), STOP. These are not duplicates; they are similar surface forms with different meanings. Document the distinction in the entries' `note` fields instead of merging.
 4. If the translations are genuinely duplicate or one is clearly superior: merge per-language data into the canonical entry's translation, delete the duplicate from all 24 translation files, and add the duplicate's English form as an `alias` (status: `accepted` or `deprecated` depending on intent) on the canonical master entry.
 5. Update `metadata.total_confirmed` in the master data file.
-6. Validate (see bottom). Commit with `refactor:` prefix.
+6. Keep the duplicate's URLs working: add `["<its id>", "<canonical id>"]` to `RETIRED_IDS` in `src/lib/glossary-data.ts`. The API resolves it and the viewer 301s to the canonical page. Skip this when the old `id` is itself one of the canonical entry's surface forms (an alias that slugs identically), because that already resolves.
+7. Hand the maintainer a `term_redirects` row so feedback on the duplicate's `uid` exports as feedback on the canonical one: `INSERT INTO term_redirects (from_uid, to_uid, note) VALUES ('<old uid>', '<canonical uid>', '<why>') ON CONFLICT (from_uid) DO NOTHING;`. Never run it from the PR.
+8. Validate (see bottom). Commit with `refactor:` prefix.
 
 ## Update a translation
 

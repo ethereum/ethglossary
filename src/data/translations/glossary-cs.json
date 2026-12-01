@@ -3406,7 +3406,9 @@
   },
   "web3": {
     "term": "Web3",
-    "aliases": [],
+    "aliases": [
+      "Web 3.0"
+    ],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -14718,54 +14720,6 @@
       "few": "exspirace historie",
       "many": "exspirací historie",
       "other": "exspirace historie"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "web 3.0": {
-    "term": "Web 3.0",
-    "aliases": [
-      "Web3"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Web 3.0"
-      },
-      "verb": null,
-      "adjective": "webový",
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "Webu 3.0",
-        "example": "Cílem Webu 3.0 je vytvořit decentralizovaný internet, nad kterým mají plnou kontrolu samotní uživatelé."
-      },
-      "heading": {
-        "term": "Web 3.0"
-      },
-      "tag": {
-        "term": "Web 3.0"
-      },
-      "ui": {
-        "term": "Propojit s Webem 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "Web 3.0",
-      "two": "Weby 3.0",
-      "few": "Weby 3.0",
-      "many": "Webů 3.0",
-      "other": "Weby 3.0"
     },
     "source": "llm",
     "confidence": "high",

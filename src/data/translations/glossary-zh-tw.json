@@ -2977,7 +2977,8 @@
     "term": "Web3",
     "aliases": [
       "Web 3.0",
-      "第三代互聯網"
+      "第三代互聯網",
+      "第三代網際網路"
     ],
     "transliteration": null,
     "morphology": {
@@ -13135,49 +13136,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Translates directly to the EIP-4444 concept of expiring old history to reduce node storage requirements."
-  },
-  "web 3.0": {
-    "term": "Web 3.0",
-    "aliases": [
-      "Web3",
-      "第三代網際網路"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Web 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "Web 3.0",
-        "example": "以太坊為去中心化的 Web 3.0 應用提供了強大的智慧合約基礎設施。"
-      },
-      "heading": {
-        "term": "Web 3.0"
-      },
-      "tag": {
-        "term": "Web 3.0"
-      },
-      "ui": {
-        "term": "Web 3.0"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Universally retained as 'Web 3.0' or 'Web3' in the Traditional Chinese blockchain community."
   },
   "constantinople": {
     "term": "君士坦丁堡",

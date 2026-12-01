@@ -3345,34 +3345,39 @@
     "notes": "In Solidity context, it is kept as 'require' in code, but conceptually translated as 'tēvai' (requirement/need) in prose."
   },
   "web3": {
-    "term": "Web3",
-    "aliases": [],
-    "transliteration": null,
+    "term": "வெப்3",
+    "aliases": [
+      "Web3",
+      "வலை 3.0",
+      "வெப் 3.0",
+      "வலை3"
+    ],
+    "transliteration": "vep3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "வெப்3"
       },
       "verb": null,
       "adjective": null,
-      "agent": "Web3-உருவாக்குநர்",
+      "agent": "வெப்3-உருவாக்குநர்",
       "negation": null,
       "compounds": {
-        "web3-ecosystem": "Web3-சூழல்"
+        "web3-ecosystem": "வெப்3-சூழல்"
       }
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "Web3 ஆனது பரவலாக்கப்பட்ட இணையத்தைக் குறிக்கிறது."
+        "term": "வெப்3",
+        "example": "வெப்3 ஆனது பரவலாக்கப்பட்ட இணையத்தைக் குறிக்கிறது."
       },
       "heading": {
-        "term": "Web3"
+        "term": "வெப்3"
       },
       "tag": {
-        "term": "Web3"
+        "term": "வெப்3"
       },
       "ui": {
-        "term": "Web3"
+        "term": "வெப்3"
       }
     },
     "grammar": {
@@ -3384,7 +3389,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Kept in Latin script as per rules."
+    "notes": "Follows the established pattern for web1 and web2. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -14578,56 +14583,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Distinct from state expiry (நிலை காலாவதி)"
-  },
-  "web 3.0": {
-    "term": "வலை 3.0",
-    "aliases": [
-      "வெப் 3.0"
-    ],
-    "transliteration": "Valai 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "வலை 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "web-technology": "வலைத் தொழில்நுட்பம்"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "வலை 3.0",
-        "example": "வலை 3.0 பயனர்களுக்கு தங்கள் தரவு மீதான கட்டுப்பாட்டை வழங்குகிறது."
-      },
-      "heading": {
-        "term": "வலை 3.0"
-      },
-      "tag": {
-        "term": "வலை 3.0"
-      },
-      "ui": {
-        "term": "வலை 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "வலை 3.0",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "வலை 3.0"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "constantinople": {
     "term": "கான்ஸ்டான்டினோபிள்",

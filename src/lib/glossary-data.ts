@@ -211,8 +211,20 @@ export function getTermById(id: string): GlossaryTerm | undefined {
   return confirmedTerms[id]
 }
 
+/**
+ * The `id` of an entry merged into another -> the survivor's `id`. Keeps the
+ * deleted entry's URLs and API paths resolving. Consulted only on a miss, and
+ * deliberately not part of the surface-form index, so /filter never sees it.
+ */
+export const RETIRED_IDS = new Map<string, string>([["web-3-0", "web3"]])
+
+for (const [from, to] of RETIRED_IDS) {
+  if (!surfaceFormIndex.has(to)) throw new Error(`retired id ${from} points at missing id ${to}`)
+}
+
 export function resolveTerm(query: string): GlossaryTerm | undefined {
-  const key = surfaceFormIndex.get(query.toLowerCase())
+  const q = query.toLowerCase()
+  const key = surfaceFormIndex.get(q) ?? surfaceFormIndex.get(RETIRED_IDS.get(q) ?? "")
   if (key) return confirmedTerms[key]
   return undefined
 }

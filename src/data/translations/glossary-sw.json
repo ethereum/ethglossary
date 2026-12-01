@@ -3333,7 +3333,10 @@
   },
   "web3": {
     "term": "Web3",
-    "aliases": [],
+    "aliases": [
+      "Wavuti 3.0",
+      "Web 3.0"
+    ],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -14465,48 +14468,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Noun class 11 (u-)."
-  },
-  "web 3.0": {
-    "term": "Wavuti 3.0",
-    "aliases": [
-      "Web 3.0"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Wavuti 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "Wavuti 3.0",
-        "example": "Teknolojia za blockchain ni msingi mkuu wa Wavuti 3.0."
-      },
-      "heading": {
-        "term": "Wavuti 3.0"
-      },
-      "tag": {
-        "term": "Wavuti 3.0"
-      },
-      "ui": {
-        "term": "Programu ya Wavuti 3.0"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Web translates to Wavuti."
   },
   "constantinople": {
     "term": "Konstantinopoli",

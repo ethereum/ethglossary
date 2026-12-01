@@ -14382,48 +14382,6 @@
     "confidence": "high",
     "notes": "Distinct from 'durum sonlanması' (state expiry)."
   },
-  "web 3.0": {
-    "term": "Web 3.0",
-    "aliases": [
-      "Web3"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Web 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "Web 3.0'ın",
-        "example": "Web 3.0'ın temel prensibi, verilerin kullanıcıların kontrolünde olduğu merkeziyetsiz bir internet yaratmaktır."
-      },
-      "heading": {
-        "term": "Web 3.0"
-      },
-      "tag": {
-        "term": "Web 3.0"
-      },
-      "ui": {
-        "term": "Web 3.0"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "constantinople": {
     "term": "Konstantinopolis",
     "aliases": [],

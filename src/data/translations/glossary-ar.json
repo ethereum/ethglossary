@@ -3423,15 +3423,17 @@
     "notes": "Used as a Solidity keyword translated conceptually in prose, but strictly kept as 'require' in code."
   },
   "web3": {
-    "term": "Web3",
+    "term": "ويب 3",
     "aliases": [
+      "Web3",
       "ويب3",
-      "ويب 3"
+      "الويب 3.0",
+      "ويب 3.0"
     ],
-    "transliteration": null,
+    "transliteration": "wib 3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "ويب 3"
       },
       "verb": null,
       "adjective": "ويب3",
@@ -3441,17 +3443,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "يمثل Web3 الجيل القادم من الإنترنت اللامركزي."
+        "term": "ويب 3",
+        "example": "يمثل ويب 3 الجيل القادم من الإنترنت اللامركزي."
       },
       "heading": {
-        "term": "Web3"
+        "term": "ويب 3"
       },
       "tag": {
-        "term": "Web3"
+        "term": "ويب 3"
       },
       "ui": {
-        "term": "Web3"
+        "term": "ويب 3"
       }
     },
     "grammar": {
@@ -3463,7 +3465,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Kept in Latin script per script_rule. Capitalization 'Web3' is standard."
+    "notes": "Proper noun, remains invariable in plurals. Western Arabic numeral '3' is preferred in tech contexts, matching web1 and web2. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -14714,48 +14716,6 @@
       "animacy": "inanimate",
       "part_of_speech": "noun",
       "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "web 3.0": {
-    "term": "الويب 3.0",
-    "aliases": [
-      "ويب 3.0"
-    ],
-    "transliteration": "al-wīb 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "الويب 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "الويب 3.0",
-        "example": "يهدف الويب 3.0 إلى إنشاء إنترنت لامركزي يعتمد على تقنية البلوكتشين."
-      },
-      "heading": {
-        "term": "الويب 3.0"
-      },
-      "tag": {
-        "term": "الويب 3.0"
-      },
-      "ui": {
-        "term": "الويب 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
     },
     "plurals": null,
     "source": "llm",

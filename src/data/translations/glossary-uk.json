@@ -3404,36 +3404,39 @@
     "notes": "Translated conceptually as a noun, but the code keyword strictly remains 'require'."
   },
   "web3": {
-    "term": "Web3",
+    "term": "Веб3",
     "aliases": [
-      "веб3"
+      "Web3",
+      "веб3",
+      "Веб 3.0",
+      "Web 3.0"
     ],
-    "transliteration": null,
+    "transliteration": "Veb3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "Веб3"
       },
       "verb": null,
-      "adjective": "Web3-орієнтований",
+      "adjective": "Веб3-орієнтований",
       "agent": null,
       "negation": null,
       "compounds": {
-        "web3-wallet": "Web3-гаманець"
+        "web3-wallet": "Веб3-гаманець"
       }
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "Web3 пропонує нове бачення децентралізованого інтернету на базі блокчейну."
+        "term": "Веб3",
+        "example": "Веб3 пропонує нове бачення децентралізованого інтернету на базі блокчейну."
       },
       "heading": {
-        "term": "Web3"
+        "term": "Веб3"
       },
       "tag": {
-        "term": "Web3"
+        "term": "Веб3"
       },
       "ui": {
-        "term": "Web3"
+        "term": "Веб3"
       }
     },
     "grammar": {
@@ -3445,7 +3448,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Generally undeclined in Ukrainian, treated as an indeclinable noun."
+    "notes": "Generally undeclined in Ukrainian, treated as an indeclinable noun, matching Веб1 and Веб2. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -14698,55 +14701,6 @@
     "confidence": "high",
     "notes": null
   },
-  "web 3.0": {
-    "term": "Веб 3.0",
-    "aliases": [
-      "Web 3.0",
-      "Web3"
-    ],
-    "transliteration": "Veb 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "Веб 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "Веб 3.0",
-        "example": "Концепція Веб 3.0 передбачає створення децентралізованого інтернету на базі блокчейну."
-      },
-      "heading": {
-        "term": "Веб 3.0"
-      },
-      "tag": {
-        "term": "Веб 3.0"
-      },
-      "ui": {
-        "term": "Веб 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "Веб 3.0",
-      "two": "Веб 3.0",
-      "few": "Веб 3.0",
-      "many": "Веб 3.0",
-      "other": "Веб 3.0"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "constantinople": {
     "term": "Константинополь",
     "aliases": [],
@@ -22495,7 +22449,7 @@
     "plurals": null,
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
-    "notes": "Follows the established pattern for Web2 (translated as Веб2) while Web3 remains Latin per policy."
+    "notes": "Follows the established pattern for Веб2 and Веб3."
   },
   "web2": {
     "term": "Веб2",
