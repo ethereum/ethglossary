@@ -10160,7 +10160,7 @@
         "singular": "可組合性"
       },
       "verb": null,
-      "adjective": null,
+      "adjective": "可組合的",
       "agent": null,
       "negation": "不可組合性",
       "compounds": {
@@ -11883,46 +11883,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Phonetic transliteration of Shapella (Shanghai + Capella)."
-  },
-  "composable": {
-    "term": "可組合的",
-    "aliases": [
-      "可組合"
-    ],
-    "transliteration": "kězǔhé de",
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "可組合的",
-      "agent": null,
-      "negation": "不可組合的",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "可組合的",
-        "example": "去中心化金融的優勢在於其智能合約是高度可組合的。"
-      },
-      "heading": {
-        "term": "可組合性"
-      },
-      "tag": {
-        "term": "可組合"
-      },
-      "ui": {
-        "term": "可組合的"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "state-trie": {
     "term": "狀態樹",

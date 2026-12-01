@@ -11361,7 +11361,7 @@
         "singular": "skládatelnost"
       },
       "verb": null,
-      "adjective": "skládatelný",
+      "adjective": "komponovatelný",
       "agent": null,
       "negation": "neskládatelnost",
       "compounds": {}
@@ -13307,55 +13307,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Proper noun representing a specific network upgrade."
-  },
-  "composable": {
-    "term": "komponovatelný",
-    "aliases": [
-      "složitelný",
-      "kombinovatelný"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "komponovatelnost"
-      },
-      "verb": null,
-      "adjective": "komponovatelný",
-      "agent": null,
-      "negation": "nekomponovatelný",
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "komponovatelné",
-        "example": "Chytré kontrakty na Ethereu jsou vzájemně komponovatelné, což usnadňuje vývoj DeFi."
-      },
-      "heading": {
-        "term": "Komponovatelný"
-      },
-      "tag": {
-        "term": "komponovatelné"
-      },
-      "ui": {
-        "term": "Komponovatelný"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "komponovatelný",
-      "two": "komponovatelné",
-      "few": "komponovatelné",
-      "many": "komponovatelných",
-      "other": "komponovatelné"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "state-trie": {
     "term": "stavová trie",

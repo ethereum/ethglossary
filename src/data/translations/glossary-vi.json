@@ -10155,7 +10155,7 @@
         "singular": "khả năng kết hợp"
       },
       "verb": null,
-      "adjective": null,
+      "adjective": "có khả năng kết hợp",
       "agent": null,
       "negation": null,
       "compounds": null
@@ -11867,49 +11867,6 @@
       "gender": null,
       "animacy": "inanimate",
       "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "composable": {
-    "term": "có khả năng kết hợp",
-    "aliases": [
-      "có thể kết hợp",
-      "tính kết hợp"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "có khả năng kết hợp",
-      "agent": null,
-      "negation": "không có khả năng kết hợp",
-      "compounds": {
-        "highly-composable": "có khả năng kết hợp cao"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "có khả năng kết hợp",
-        "example": "Hệ sinh thái tài chính phi tập trung rất có khả năng kết hợp, cho phép các giao thức tương tác liền mạch với nhau."
-      },
-      "heading": {
-        "term": "Có Khả Năng Kết Hợp"
-      },
-      "tag": {
-        "term": "Có khả năng kết hợp"
-      },
-      "ui": {
-        "term": "Có Khả Năng Kết Hợp"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
       "formality": "neutral"
     },
     "plurals": null,

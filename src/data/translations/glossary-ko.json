@@ -11871,48 +11871,6 @@
     "confidence": "high",
     "notes": null
   },
-  "composable": {
-    "term": "조합 가능한",
-    "aliases": [
-      "결합 가능한"
-    ],
-    "transliteration": "johap ganeunghan",
-    "morphology": {
-      "noun": {
-        "singular": "조합성"
-      },
-      "verb": null,
-      "adjective": "조합 가능한",
-      "agent": null,
-      "negation": "조합 불가능한",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "조합 가능한",
-        "example": "스마트 컨트랙트는 서로 조합 가능한 특성을 가지고 있어 다양한 애플리케이션을 구축할 수 있습니다."
-      },
-      "heading": {
-        "term": "조합 가능성"
-      },
-      "tag": {
-        "term": "조합 가능"
-      },
-      "ui": {
-        "term": "조합 가능"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "state-trie": {
     "term": "상태 트라이",
     "aliases": [

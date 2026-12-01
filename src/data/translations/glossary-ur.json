@@ -11039,7 +11039,7 @@
         "singular": "ترکیب پذیری"
       },
       "verb": null,
-      "adjective": "ترکیب پذیر",
+      "adjective": "قابلِ ترکیب",
       "agent": null,
       "negation": "غیر ترکیب پذیر",
       "compounds": {
@@ -12871,52 +12871,6 @@
       "few": null,
       "many": null,
       "other": "شپیلا"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "composable": {
-    "term": "قابلِ ترکیب",
-    "aliases": [
-      "جوڑنے کے قابل"
-    ],
-    "transliteration": "qabil-e-tarkeeb",
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "قابلِ ترکیب",
-      "agent": null,
-      "negation": "ناقابلِ ترکیب",
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "قابلِ ترکیب",
-        "example": "اسمارٹ معاہدات قابلِ ترکیب ہوتے ہیں، جس کا مطلب ہے کہ انہیں ملا کر استعمال کیا جا سکتا ہے۔"
-      },
-      "heading": {
-        "term": "قابلِ ترکیب"
-      },
-      "tag": {
-        "term": "قابلِ ترکیب"
-      },
-      "ui": {
-        "term": "قابلِ ترکیب"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "قابلِ ترکیب",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "قابلِ ترکیب"
     },
     "source": "llm",
     "confidence": "high",

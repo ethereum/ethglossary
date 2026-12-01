@@ -13386,54 +13386,6 @@
     "confidence": "high",
     "notes": "Portmanteau of Shanghai and Capella upgrades."
   },
-  "composable": {
-    "term": "قابل للتركيب",
-    "aliases": [
-      "قابل للتجميع"
-    ],
-    "transliteration": "qabil lit-tarkeeb",
-    "morphology": {
-      "noun": {
-        "singular": "قابلية التركيب"
-      },
-      "verb": null,
-      "adjective": "قابل للتركيب",
-      "agent": null,
-      "negation": "غير قابل للتركيب",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "قابلة للتركيب",
-        "example": "تتميز العقود الذكية في إيثيريوم بأنها قابلة للتركيب، مما يتيح بناء تطبيقات معقدة ومتصلة."
-      },
-      "heading": {
-        "term": "قابل للتركيب"
-      },
-      "tag": {
-        "term": "قابل-للتركيب"
-      },
-      "ui": {
-        "term": "قابل للتركيب"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "قابل للتركيب",
-      "two": "قابلان للتركيب",
-      "few": "قابلون للتركيب",
-      "many": "قابلا للتركيب",
-      "other": "قابلين للتركيب"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "state-trie": {
     "term": "شجرة الحالة",
     "aliases": [

@@ -11108,7 +11108,7 @@
         "singular": "composabilidade"
       },
       "verb": null,
-      "adjective": "composível",
+      "adjective": "compunível",
       "agent": null,
       "negation": "incomposabilidade",
       "compounds": null
@@ -13025,54 +13025,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Generally used as a feminine proper noun (referring to 'a atualização')."
-  },
-  "composable": {
-    "term": "compunível",
-    "aliases": [
-      "combinável"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "compunibilidade"
-      },
-      "verb": null,
-      "adjective": "compunível",
-      "agent": null,
-      "negation": "incompunível",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "compuníveis",
-        "example": "Os contratos inteligentes do Ethereum são compuníveis, permitindo criar protocolos financeiros complexos."
-      },
-      "heading": {
-        "term": "Compunível"
-      },
-      "tag": {
-        "term": "compunivel"
-      },
-      "ui": {
-        "term": "Compunível"
-      }
-    },
-    "grammar": {
-      "gender": "masculine/feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "compunível",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "compuníveis"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "state-trie": {
     "term": "trie de estado",

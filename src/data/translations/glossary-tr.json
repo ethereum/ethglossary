@@ -12986,57 +12986,6 @@
     "confidence": "high",
     "notes": "Phonetically adapted to Turkish orthography."
   },
-  "composable": {
-    "term": "birleştirilebilir",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "birleştirilebilirlik"
-      },
-      "verb": {
-        "infinitive": "birleştirmek",
-        "participle": "birleştirilen"
-      },
-      "adjective": "birleştirilebilir",
-      "agent": null,
-      "negation": "birleştirilemez",
-      "compounds": {
-        "composable-architecture": "birleştirilebilir mimari"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "birleştirilebilir",
-        "example": "DeFi protokolleri birleştirilebilir doğaları sayesinde birbiriyle entegre çalışır."
-      },
-      "heading": {
-        "term": "Birleştirilebilir"
-      },
-      "tag": {
-        "term": "birleştirilebilir"
-      },
-      "ui": {
-        "term": "Birleştirilebilir"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "birleştirilebilir",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "birleştirilebilir"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "state-trie": {
     "term": "durum ağacı",
     "aliases": [

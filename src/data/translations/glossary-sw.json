@@ -11149,7 +11149,7 @@
         "singular": "utangamano"
       },
       "verb": null,
-      "adjective": null,
+      "adjective": "inayoweza kuunganishwa",
       "agent": null,
       "negation": null,
       "compounds": {
@@ -13076,46 +13076,6 @@
       "gender": null,
       "animacy": null,
       "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "composable": {
-    "term": "inayoweza kuunganishwa",
-    "aliases": [
-      "-a kuunganishika"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "inayoweza kuunganishwa",
-      "agent": null,
-      "negation": "isiyoweza kuunganishwa",
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "inayoweza kuunganishwa",
-        "example": "Mikataba mahiri katika Ethereum inafanya mfumo kuwa inayoweza kuunganishwa ili kujenga programu mpya."
-      },
-      "heading": {
-        "term": "Inayoweza Kuunganishwa"
-      },
-      "tag": {
-        "term": "Inayoweza Kuunganishwa"
-      },
-      "ui": {
-        "term": "Inayoweza Kuunganishwa"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
       "formality": "neutral"
     },
     "plurals": null,

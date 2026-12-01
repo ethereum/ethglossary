@@ -12611,54 +12611,6 @@
     "confidence": "high",
     "notes": "Portmanteau of Shanghai and Capella upgrades."
   },
-  "composable": {
-    "term": "সংযোজনযোগ্য",
-    "aliases": [
-      "কম্পোজেবল"
-    ],
-    "transliteration": "songjojonjogyo",
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "সংযোজনযোগ্য",
-      "agent": null,
-      "negation": "অসংযোজনযোগ্য",
-      "compounds": {
-        "composability": "সংযোজনযোগ্যতা"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "সংযোজনযোগ্য",
-        "example": "ইথেরিয়ামের স্মার্ট কন্ট্রাক্টগুলো অত্যন্ত সংযোজনযোগ্য হয়, যা ডিফাই (DeFi) ইকোসিস্টেমকে শক্তিশালী করে।"
-      },
-      "heading": {
-        "term": "সংযোজনযোগ্যতা"
-      },
-      "tag": {
-        "term": "সংযোজনযোগ্য"
-      },
-      "ui": {
-        "term": "সংযোজনযোগ্য"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "সংযোজনযোগ্য",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "সংযোজনযোগ্য"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "state-trie": {
     "term": "স্টেট ট্রাই",
     "aliases": [],

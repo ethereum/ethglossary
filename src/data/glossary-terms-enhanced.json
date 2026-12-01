@@ -1,7 +1,7 @@
 {
   "metadata": {
     "generated": "2026-03-26",
-    "total_confirmed": 524,
+    "total_confirmed": 523,
     "total_with_script_rule": 34,
     "total_with_morph_family": 36,
     "total_with_translation_note": 38,
@@ -4501,7 +4501,7 @@
       "uid": "mel9cuwziz",
       "term": "web3",
       "category": "development",
-      "definition": "Web3 is the new internet with blockchain, where users control their data and transactions, not companies. No need to share any personal information.",
+      "definition": "The model of web applications built on public blockchains, where users control their own keys, assets, and identity instead of leaving them with the platforms they use.",
       "references": [
         {
           "label": "web3",
@@ -9992,40 +9992,26 @@
       "has_tooltip": false,
       "in_glossary": false,
       "content_occurrences": 22,
-      "content_files": 4,
-      "intl_keys": 1,
-      "sources": [
-        "seed"
-      ],
-      "forms": {
-        "base": "composability"
-      },
-      "script_rule": "translate",
-      "casing": "standard",
-      "aliases": [],
-      "term_role": "concept"
-    },
-    "composable": {
-      "id": "composable",
-      "uid": "bbzps6hhld",
-      "term": "composable",
-      "category": "smart-contracts",
-      "definition": "Describes a contract or protocol designed so that others can build on top of it and combine it with further components. Standard interfaces such as ERC-20 are what make composability practical.",
-      "has_tooltip": false,
-      "in_glossary": false,
-      "content_occurrences": 12,
       "content_files": 9,
       "intl_keys": 2,
       "sources": [
         "seed"
       ],
       "forms": {
-        "base": "composable"
+        "base": "composability",
+        "adjective": "composable"
       },
       "script_rule": "translate",
       "casing": "standard",
-      "aliases": [],
-      "term_role": "concept"
+      "aliases": [
+        {
+          "term": "composable",
+          "status": "accepted",
+          "note": "Adjective form."
+        }
+      ],
+      "term_role": "concept",
+      "note": "The adjective \"composable\" (a composable protocol) shares this entry; translations carry it as the adjective form."
     },
     "constructor": {
       "id": "constructor",

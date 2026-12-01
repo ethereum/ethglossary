@@ -13181,50 +13181,6 @@
     "confidence": "high",
     "notes": "Portmanteau of Shanghai and Capella."
   },
-  "composable": {
-    "term": "संयोज्य",
-    "aliases": [
-      "कम्पोज़ेबल"
-    ],
-    "transliteration": "sanyojya",
-    "morphology": {
-      "noun": {
-        "singular": "संयोज्यता"
-      },
-      "verb": null,
-      "adjective": "संयोज्य",
-      "agent": null,
-      "negation": "असंयोज्य",
-      "compounds": {
-        "composable-architecture": "संयोज्य वास्तुकला"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "संयोज्य",
-        "example": "डेफी प्रोटोकॉल एक दूसरे के साथ पूरी तरह से संयोज्य हैं।"
-      },
-      "heading": {
-        "term": "संयोज्य"
-      },
-      "tag": {
-        "term": "संयोज्य"
-      },
-      "ui": {
-        "term": "संयोज्य"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "state-trie": {
     "term": "स्टेट ट्राई",
     "aliases": [

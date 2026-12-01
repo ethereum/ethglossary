@@ -42,7 +42,7 @@ TypeScript shape from `src/lib/glossary-data.ts`:
   has_tooltip: boolean,
   in_glossary: boolean,
   content_occurrences: number,
-  forms: { base: string },
+  forms: { base: string, plural?: string, adjective?: string },
   script_rule: string,             // see "script_rule" below
   casing: string,                  // "standard" | "proper" | "uppercase" | "fixed"
   aliases?: Array<string | { term: string, status: string, note?: string }>,
@@ -193,6 +193,8 @@ Lowercase or otherwise-incorrect forms that users should not use in new content 
 ## `forms.base`
 
 Lowercase, hyphen-free, no-affix base form used for surface-form matching. Example: term `"proof-of-stake"`, `forms.base = "proof of stake"`. This is what the content-filter regex matches against, so getting it right matters for the `/filter` endpoint.
+
+`forms.plural` and `forms.adjective` are indexed as surface forms too. An adjective match is answered by `/filter` as its own row, `english` = the adjective and `translation` = that language's `morphology.adjective`, so `composable` reaches a translation prompt as `componible`, never as the noun `composabilidad`. An optional `morphology.adjective_note` is appended to that row's note. Set it when an adjective is folded into its noun entry, and fill `morphology.adjective` in all 24 translation files; a language without one falls back to the noun. The other `forms` keys (`gerund`, `nominalization`, `agent`, `verb_base`) are not indexed.
 
 ## JSON Schema (`src/data/glossary-schema.json`)
 

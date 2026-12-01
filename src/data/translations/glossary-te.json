@@ -11013,7 +11013,7 @@
         "singular": "కూర్పు సామర్థ్యం"
       },
       "verb": null,
-      "adjective": null,
+      "adjective": "కూర్చదగిన",
       "agent": null,
       "negation": null,
       "compounds": null
@@ -12924,48 +12924,6 @@
       "gender": "neuter",
       "animacy": "inanimate",
       "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "composable": {
-    "term": "కూర్చదగిన",
-    "aliases": [
-      "అనుసంధానించదగిన"
-    ],
-    "transliteration": "kūrcadagina",
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "కూర్చదగిన",
-      "agent": null,
-      "negation": "కూర్చలేని",
-      "compounds": {
-        "composable-infrastructure": "కూర్చదగిన మౌలిక సదుపాయాలు"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "కూర్చదగిన",
-        "example": "డీఫై యాప్‌లు సులభంగా అనుసంధానించబడేలా కూర్చదగిన లక్షణాలను కలిగి ఉంటాయి."
-      },
-      "heading": {
-        "term": "కూర్చదగిన"
-      },
-      "tag": {
-        "term": "కూర్చదగిన"
-      },
-      "ui": {
-        "term": "కూర్చదగిన"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
       "formality": "neutral"
     },
     "plurals": null,
