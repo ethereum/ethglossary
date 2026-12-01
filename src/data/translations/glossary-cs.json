@@ -2802,6 +2802,52 @@
     "confidence": "high",
     "notes": "'Žeton' is heavily discouraged in modern crypto terminology; 'token' is universally understood and used."
   },
+  "tokenomics": {
+    "term": "tokenomika",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tokenomika"
+      },
+      "verb": null,
+      "adjective": "tokenomický",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tokenomika",
+        "example": "Udržitelná tokenomika je základem pro dlouhodobě fungující decentralizovaný ekosystém."
+      },
+      "heading": {
+        "term": "Tokenomika"
+      },
+      "tag": {
+        "term": "tokenomika"
+      },
+      "ui": {
+        "term": "Zobrazit tokenomiku"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": null,
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "tokenomika",
+      "two": "tokenomiky",
+      "few": "tokenomiky",
+      "many": "tokenomik",
+      "other": "tokenomik"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely adopted Czech adaptation of the English term tokenomics."
+  },
   "address": {
     "term": "adresa",
     "aliases": [],
@@ -8042,6 +8088,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau proper noun. Left untranslated."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Plánovaná aktualizace Hegotá kombinuje vylepšení z vrstev exekuce a konsensu."
+      },
+      "heading": {
+        "term": "Aktualizace Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": null,
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Hegotá",
+      "two": "Hegoty",
+      "few": "Hegoty",
+      "many": "Hegot",
+      "other": "Hegot"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau proper noun. Used unchanged in Czech."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -22459,6 +22551,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": "web1",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "V éře Web1 uživatelé obsah převážně jen konzumovali."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "Web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Web1",
+      "two": "Web1",
+      "few": "Web1",
+      "many": "Web1",
+      "other": "Web1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Generally treated as an indeclinable proper noun in Czech, matching Web2 and Web3."
   },
   "web2": {
     "term": "Web2",

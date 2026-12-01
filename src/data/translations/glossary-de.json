@@ -2839,6 +2839,56 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "Tokenomics",
+    "aliases": [
+      "Tokenökonomie"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Tokenomics"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "tokenomics-design": "Tokenomics-Design"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Tokenomics",
+        "example": "Gute Tokenomics sind entscheidend für den langfristigen Erfolg eines Krypto-Projekts."
+      },
+      "heading": {
+        "term": "Tokenomics"
+      },
+      "tag": {
+        "term": "Tokenomics"
+      },
+      "ui": {
+        "term": "Tokenomics"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Tokenomics",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Tokenomics"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely adopted loanword in the German crypto community. Often used as a plural or feminine singular noun."
+  },
   "address": {
     "term": "Adresse",
     "aliases": [
@@ -8180,6 +8230,56 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau proper noun representing an upgrade, treated similarly to a city name."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [
+      "Hegotá-Upgrade"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "hegotá-upgrade": "Hegotá-Upgrade"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Das Hegotá-Upgrade kombiniert Bogotá auf der Ausführungsebene mit Heze auf der Konsensebene."
+      },
+      "heading": {
+        "term": "Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Hegotá",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Hegotás"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau proper noun representing an upgrade, treated as neuter in German."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -22658,6 +22758,56 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "web1-era": "Web1-Ära"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Das Web1 bestand hauptsächlich aus statischen Seiten, die von wenigen erstellt und von vielen gelesen wurden."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "Web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Web1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Web1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Follows the established capitalization and gender pattern of Web2 and Web3 in German."
   },
   "web2": {
     "term": "Web2",

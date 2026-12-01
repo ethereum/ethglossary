@@ -2736,6 +2736,55 @@
     "confidence": "high",
     "notes": "Native term for a token/badge. Often transliterated as 'டோக்கன்' in casual settings."
   },
+  "tokenomics": {
+    "term": "வில்லைப் பொருளியல்",
+    "aliases": [
+      "டோக்கனாமிக்ஸ்",
+      "வில்லைப் பொருளாதாரம்"
+    ],
+    "transliteration": "villaipporuḷiyal",
+    "morphology": {
+      "noun": {
+        "singular": "வில்லைப் பொருளியல்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "வில்லைப் பொருளியல்",
+        "example": "ஒரு திட்டத்தின் வெற்றியைத் தீர்மானிப்பதில் அதன் வில்லைப் பொருளியல் முக்கியப் பங்கு வகிக்கிறது."
+      },
+      "heading": {
+        "term": "வில்லைப் பொருளியல்"
+      },
+      "tag": {
+        "term": "வில்லைப் பொருளியல்"
+      },
+      "ui": {
+        "term": "வில்லைப் பொருளியல்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "வில்லைப் பொருளியல்",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "வில்லைப் பொருளியல்"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Calque combining 'வில்லை' (token) and 'பொருளியல்' (economics) as per the Tamil purist preference for concept terms. 'டோக்கனாமிக்ஸ்' is included as an alias for casual usage."
+  },
   "address": {
     "term": "முகவரி",
     "aliases": [
@@ -7906,6 +7955,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau transliterated."
+  },
+  "hegotá": {
+    "term": "ஹெகோடா",
+    "aliases": [],
+    "transliteration": "hekōṭā",
+    "morphology": {
+      "noun": {
+        "singular": "ஹெகோடா"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஹெகோடா",
+        "example": "எத்திரியத்தின் ஹெகோடா மேம்பாடு பல புதிய அம்சங்களைக் கொண்டுவரும்."
+      },
+      "heading": {
+        "term": "ஹெகோடா"
+      },
+      "tag": {
+        "term": "ஹெகோடா"
+      },
+      "ui": {
+        "term": "ஹெகோடா"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ஹெகோடா",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ஹெகோடா"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau transliterated phonetically using Grantha consonant 'ஹ'."
   },
   "nethermind": {
     "term": "நெதர்மைண்ட்",
@@ -22274,6 +22369,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "வெப்1",
+    "aliases": [
+      "வலை1"
+    ],
+    "transliteration": "vep1",
+    "morphology": {
+      "noun": {
+        "singular": "வெப்1"
+      },
+      "verb": null,
+      "adjective": "வெப்1 சார்ந்த",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "வெப்1",
+        "example": "வெப்1 காலத்தில் இணையதளங்கள் பெரும்பாலும் நிலையான பக்கங்களாகவே இருந்தன."
+      },
+      "heading": {
+        "term": "வெப்1"
+      },
+      "tag": {
+        "term": "வெப்1"
+      },
+      "ui": {
+        "term": "வெப்1"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "வெப்1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "வெப்1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Follows the established pattern for web2."
   },
   "web2": {
     "term": "வெப்2",

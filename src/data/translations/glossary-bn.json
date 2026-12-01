@@ -2619,6 +2619,46 @@
     "confidence": "high",
     "notes": "Refers to the digital asset on the blockchain."
   },
+  "tokenomics": {
+    "term": "টোকেনোমিক্স",
+    "aliases": [],
+    "transliteration": "tokenomiks",
+    "morphology": {
+      "noun": {
+        "singular": "টোকেনোমিক্স"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "টোকেনোমিক্স",
+        "example": "যেকোনো ক্রিপ্টোকারেন্সি প্রজেক্টে বিনিয়োগ করার আগে এর টোকেনোমিক্স বিশ্লেষণ করা জরুরি।"
+      },
+      "heading": {
+        "term": "টোকেনোমিক্স"
+      },
+      "tag": {
+        "term": "টোকেনোমিক্স"
+      },
+      "ui": {
+        "term": "টোকেনোমিক্স"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely used transliteration in the Bengali crypto community for the portmanteau of token and economics."
+  },
   "address": {
     "term": "ঠিকানা",
     "aliases": [
@@ -7571,6 +7611,46 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau name transliterated to Bengali."
+  },
+  "hegotá": {
+    "term": "হেগোটা",
+    "aliases": [],
+    "transliteration": "hegota",
+    "morphology": {
+      "noun": {
+        "singular": "হেগোটা"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "হেগোটা",
+        "example": "হেগোটা হলো ইথেরিয়ামের একটি পরিকল্পিত প্রোটোকল আপগ্রেড।"
+      },
+      "heading": {
+        "term": "হেগোটা"
+      },
+      "tag": {
+        "term": "হেগোটা"
+      },
+      "ui": {
+        "term": "হেগোটা"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau of Bogotá and Heze, transliterated to Bengali."
   },
   "nethermind": {
     "term": "নেদারমাইন্ড",
@@ -21070,6 +21150,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "ওয়েব১",
+    "aliases": [
+      "ওয়েব ১.০"
+    ],
+    "transliteration": "oẏeba1",
+    "morphology": {
+      "noun": {
+        "singular": "ওয়েব১"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ওয়েব১",
+        "example": "ওয়েব১ ছিল ইন্টারনেটের প্রাথমিক সংস্করণ, যা মূলত স্ট্যাটিক পেজ দিয়ে তৈরি।"
+      },
+      "heading": {
+        "term": "ওয়েব১"
+      },
+      "tag": {
+        "term": "ওয়েব১"
+      },
+      "ui": {
+        "term": "ওয়েব1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ওয়েব১",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ওয়েব১"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Uses native Bengali numeral in prose/heading/tag, and Western numeral in UI per policy."
   },
   "web2": {
     "term": "ওয়েব২",

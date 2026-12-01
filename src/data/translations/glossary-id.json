@@ -2446,6 +2446,48 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "tokenomik",
+    "aliases": [
+      "tokenomics"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tokenomik"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": "bukan tokenomik",
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tokenomik",
+        "example": "Desain tokenomik yang baik sangat penting untuk keberlanjutan jangka panjang sebuah proyek kripto."
+      },
+      "heading": {
+        "term": "Tokenomik"
+      },
+      "tag": {
+        "term": "Tokenomik"
+      },
+      "ui": {
+        "term": "Tokenomik"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Adapted to Indonesian spelling rules (-omics to -omik), though the English loanword 'tokenomics' is also widely used and understood in the local crypto community."
+  },
   "address": {
     "term": "alamat",
     "aliases": [],
@@ -7080,6 +7122,50 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [
+      "Hegota"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": "bukan Hegotá",
+      "compounds": {
+        "hegotá-upgrade": "pembaruan Hegotá"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Pembaruan Hegotá direncanakan sebagai kombinasi dari peningkatan Bogotá dan Heze."
+      },
+      "heading": {
+        "term": "Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau of Bogotá and Heze. The acute accent is retained to match the master term, though 'Hegota' is provided as an alias for typical Indonesian typing habits."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -19639,6 +19725,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": "bukan Web1",
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Pada era Web1, internet sebagian besar terdiri dari halaman web statis yang bersifat satu arah."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Capitalized similarly to the reference entries for Web2 and Web3."
   },
   "web2": {
     "term": "Web2",

@@ -2478,6 +2478,48 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "토크노믹스",
+    "aliases": [
+      "토큰 경제학"
+    ],
+    "transliteration": "tokeunomikseu",
+    "morphology": {
+      "noun": {
+        "singular": "토크노믹스"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "토크노믹스",
+        "example": "토크노믹스는 토큰의 총 공급량, 분배 방식, 가치 창출 방법 등을 포함하는 경제적 설계입니다."
+      },
+      "heading": {
+        "term": "토크노믹스"
+      },
+      "tag": {
+        "term": "토크노믹스"
+      },
+      "ui": {
+        "term": "토크노믹스"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Standard transliteration widely used in the Korean crypto community."
+  },
   "address": {
     "term": "주소",
     "aliases": [],
@@ -7180,6 +7222,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau. Transliterated."
+  },
+  "hegotá": {
+    "term": "헤고타",
+    "aliases": [],
+    "transliteration": "hegota",
+    "morphology": {
+      "noun": {
+        "singular": "헤고타"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "hegota_upgrade": "헤고타 업그레이드"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "헤고타",
+        "example": "헤고타 업그레이드의 구체적인 내용은 아직 사양 논의를 통해 확정되는 중입니다."
+      },
+      "heading": {
+        "term": "헤고타 업그레이드"
+      },
+      "tag": {
+        "term": "헤고타"
+      },
+      "ui": {
+        "term": "헤고타"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau of Heze and Bogotá."
   },
   "nethermind": {
     "term": "네더마인드",
@@ -19908,6 +19992,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "웹1",
+    "aliases": [
+      "웹 1.0"
+    ],
+    "transliteration": "wep1",
+    "morphology": {
+      "noun": {
+        "singular": "웹1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "웹1",
+        "example": "웹1 시대의 인터넷은 대부분 사용자가 읽기만 가능한 정적 웹페이지로 이루어져 있었습니다."
+      },
+      "heading": {
+        "term": "웹1"
+      },
+      "tag": {
+        "term": "웹1"
+      },
+      "ui": {
+        "term": "웹1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Matches the established pattern for web2 and web3."
   },
   "web2": {
     "term": "웹2",

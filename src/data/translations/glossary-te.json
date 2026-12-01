@@ -2700,6 +2700,54 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "టోకెనామిక్స్",
+    "aliases": [
+      "టోకెన్ ఎకనామిక్స్"
+    ],
+    "transliteration": "ṭōkenāmiks",
+    "morphology": {
+      "noun": {
+        "singular": "టోకెనామిక్స్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {}
+    },
+    "contexts": {
+      "prose": {
+        "term": "టోకెనామిక్స్",
+        "example": "పెట్టుబడిదారులు ప్రాజెక్ట్ యొక్క టోకెనామిక్స్‌ను జాగ్రత్తగా పరిశీలిస్తారు."
+      },
+      "heading": {
+        "term": "టోకెనామిక్స్"
+      },
+      "tag": {
+        "term": "టోకెనామిక్స్"
+      },
+      "ui": {
+        "term": "టోకెనామిక్స్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "టోకెనామిక్స్",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "టోకెనామిక్స్"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Transliterated portmanteau of token and economics, widely used in the Telugu crypto community. Ends with a halant equivalent (క్ - k, స్ - s) as per Telugu technical loanword rules."
+  },
   "address": {
     "term": "చిరునామా",
     "aliases": [
@@ -7778,6 +7826,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau name for a network upgrade."
+  },
+  "hegotá": {
+    "term": "హెగోటా",
+    "aliases": [],
+    "transliteration": "hegōṭā",
+    "morphology": {
+      "noun": {
+        "singular": "హెగోటా"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "హెగోటా",
+        "example": "హెగోటా అనేది ఎథీరియం కోసం ప్రణాళిక చేయబడిన తదుపరి అప్‌గ్రేడ్."
+      },
+      "heading": {
+        "term": "హెగోటా"
+      },
+      "tag": {
+        "term": "హెగోటా"
+      },
+      "ui": {
+        "term": "హెగోటా"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "హెగోటా",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "హెగోటా"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau of Bogotá and Heze."
   },
   "nethermind": {
     "term": "నెథర్‌మైండ్",
@@ -21912,6 +22006,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "వెబ్1",
+    "aliases": [],
+    "transliteration": "veb1",
+    "morphology": {
+      "noun": {
+        "singular": "వెబ్1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {}
+    },
+    "contexts": {
+      "prose": {
+        "term": "వెబ్1",
+        "example": "వెబ్1 అనేది ఇంటర్నెట్ యొక్క ప్రారంభ దశను సూచిస్తుంది."
+      },
+      "heading": {
+        "term": "వెబ్1"
+      },
+      "tag": {
+        "term": "వెబ్1"
+      },
+      "ui": {
+        "term": "వెబ్1"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "వెబ్1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "వెబ్1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Follows the established pattern for web2 and web3, using the Telugu script for 'web' and Western Arabic numeral for '1'."
   },
   "web2": {
     "term": "వెబ్2",

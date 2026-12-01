@@ -2811,6 +2811,54 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "токеноміка",
+    "aliases": [
+      "економіка токена"
+    ],
+    "transliteration": "tokenomika",
+    "morphology": {
+      "noun": {
+        "singular": "токеноміка"
+      },
+      "verb": null,
+      "adjective": "токеномічний",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "токеноміки",
+        "example": "Успіх проєкту багато в чому залежить від продуманої токеноміки та справедливого розподілу активів."
+      },
+      "heading": {
+        "term": "Токеноміка"
+      },
+      "tag": {
+        "term": "токеноміка"
+      },
+      "ui": {
+        "term": "Токеноміка"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "токеноміка",
+      "two": "токеноміки",
+      "few": "токеноміки",
+      "many": "токеномік",
+      "other": "токеноміки"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Standard and widely accepted calque in the Ukrainian crypto community."
+  },
   "address": {
     "term": "адреса",
     "aliases": [],
@@ -8076,6 +8124,49 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Transliterated portmanteau proper noun."
+  },
+  "hegotá": {
+    "term": "Гегота",
+    "aliases": [
+      "Hegotá",
+      "Hegota"
+    ],
+    "transliteration": "Hehota",
+    "morphology": {
+      "noun": {
+        "singular": "Гегота"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Геготи",
+        "example": "Очікується, що оновлення Геготи принесе важливі зміни на рівні консенсусу та виконання."
+      },
+      "heading": {
+        "term": "Оновлення Гегота"
+      },
+      "tag": {
+        "term": "Гегота"
+      },
+      "ui": {
+        "term": "Гегота"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau of Heze and Bogotá. 'H' is standardly transliterated as 'Г' in Ukrainian."
   },
   "nethermind": {
     "term": "Незермайнд",
@@ -22414,6 +22505,49 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Веб1",
+    "aliases": [
+      "Web1",
+      "веб1"
+    ],
+    "transliteration": "Veb1",
+    "morphology": {
+      "noun": {
+        "singular": "Веб1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Веб1",
+        "example": "Інтернет епохи Веб1 складався переважно зі статичних сторінок, які користувачі могли лише читати."
+      },
+      "heading": {
+        "term": "Веб1"
+      },
+      "tag": {
+        "term": "Веб1"
+      },
+      "ui": {
+        "term": "Веб1"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Follows the established pattern for Web2 (translated as Веб2) while Web3 remains Latin per policy."
   },
   "web2": {
     "term": "Веб2",

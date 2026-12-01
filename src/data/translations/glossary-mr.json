@@ -2801,6 +2801,54 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "टोकनॉमिक्स",
+    "aliases": [
+      "टोकन अर्थशास्त्र"
+    ],
+    "transliteration": "ṭōkanŏmiks",
+    "morphology": {
+      "noun": {
+        "singular": "टोकनॉमिक्स"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "टोकनॉमिक्स",
+        "example": "कोणत्याही नवीन क्रिप्टोकरन्सीमध्ये गुंतवणूक करण्यापूर्वी त्याचे टोकनॉमिक्स समजून घेणे महत्त्वाचे आहे."
+      },
+      "heading": {
+        "term": "टोकनॉमिक्स"
+      },
+      "tag": {
+        "term": "टोकनॉमिक्स"
+      },
+      "ui": {
+        "term": "टोकनॉमिक्स"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "टोकनॉमिक्स",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "टोकनॉमिक्स"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely accepted transliteration of the portmanteau 'token' and 'economics' in the Marathi crypto community."
+  },
   "address": {
     "term": "पत्ता",
     "aliases": [
@@ -7941,6 +7989,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau name; phonetic transliteration used."
+  },
+  "hegotá": {
+    "term": "हेगोटा",
+    "aliases": [],
+    "transliteration": "hegōṭā",
+    "morphology": {
+      "noun": {
+        "singular": "हेगोटा"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "हेगोटा",
+        "example": "हेगोटा अपग्रेडमुळे इथेरियम नेटवर्कमध्ये नवीन बदल होतील."
+      },
+      "heading": {
+        "term": "हेगोटा"
+      },
+      "tag": {
+        "term": "हेगोटा"
+      },
+      "ui": {
+        "term": "हेगोटा"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "हेगोटा",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "हेगोटा"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau of Bogotá and Heze. Phonetic transliteration used."
   },
   "nethermind": {
     "term": "नेदरमाइंड",
@@ -22093,6 +22187,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "वेब1",
+    "aliases": [
+      "Web1"
+    ],
+    "transliteration": "veb1",
+    "morphology": {
+      "noun": {
+        "singular": "वेब1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "वेब1",
+        "example": "वेब1 हे इंटरनेटचे सुरुवातीचे स्वरूप होते, ज्यामध्ये प्रामुख्याने स्टॅटिक पेजेस होती."
+      },
+      "heading": {
+        "term": "वेब1"
+      },
+      "tag": {
+        "term": "वेब1"
+      },
+      "ui": {
+        "term": "वेब1"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "वेब1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "वेब1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Uses the Western numeral 1 (policy section 6.1)."
   },
   "web2": {
     "term": "वेब२",

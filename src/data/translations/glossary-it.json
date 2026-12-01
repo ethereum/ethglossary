@@ -2757,6 +2757,55 @@
     "confidence": "high",
     "notes": "English loanword invariably used for plural."
   },
+  "tokenomics": {
+    "term": "tokenomics",
+    "aliases": [
+      "tokenomica",
+      "economia del token"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tokenomics"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tokenomics",
+        "example": "Una buona tokenomics è essenziale per il successo a lungo termine di un progetto crypto."
+      },
+      "heading": {
+        "term": "Tokenomics"
+      },
+      "tag": {
+        "term": "tokenomics"
+      },
+      "ui": {
+        "term": "Tokenomics"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "tokenomics",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "tokenomics"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely used as an invariable feminine English loanword in the Italian crypto community."
+  },
   "address": {
     "term": "indirizzo",
     "aliases": [
@@ -7967,6 +8016,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau name for an upgrade; maintained exactly as the original proper noun."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "L'aggiornamento Hegotá combinerà le specifiche di Bogotá e Heze."
+      },
+      "heading": {
+        "term": "Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Hegotá",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Hegotá"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau name for a network upgrade, kept as an invariable proper noun."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -22150,6 +22245,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Il Web1 era caratterizzato da siti web statici e di sola lettura."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Web1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Web1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Capitalized as Web1 to match the existing Web2 and Web3 entries."
   },
   "web2": {
     "term": "Web2",

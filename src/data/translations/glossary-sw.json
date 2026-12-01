@@ -2748,6 +2748,48 @@
     "confidence": "high",
     "notes": "Class 9/10 loanword standard for digital tokens."
   },
+  "tokenomics": {
+    "term": "uchumi wa tokeni",
+    "aliases": [
+      "tokenomiki"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "uchumi wa tokeni"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "uchumi wa tokeni",
+        "example": "Uchumi wa tokeni unaeleza jinsi tokeni inavyosambazwa na kupata thamani katika soko."
+      },
+      "heading": {
+        "term": "Uchumi wa Tokeni"
+      },
+      "tag": {
+        "term": "Uchumi wa Tokeni"
+      },
+      "ui": {
+        "term": "Uchumi wa Tokeni"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Translated descriptively as 'token economy' (uchumi wa tokeni), which is the most natural and comprehensible way to express tokenomics in Swahili."
+  },
   "address": {
     "term": "anwani",
     "aliases": [],
@@ -7906,6 +7948,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau code name, retained unaltered as Swahili uses the Latin script."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [
+      "Hegota"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Hegotá ni uboreshaji wa mtandao wa Ethereum unaounganisha Bogotá na Heze."
+      },
+      "heading": {
+        "term": "Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Hegotá",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Hegotá"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau name kept in Latin script per Swahili writing conventions."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -22025,6 +22115,55 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Wavuti1",
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Web1 ilikuwa na kurasa tuli ambazo watumiaji wengi walisoma tu."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "Web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Web1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Web1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Web1 is commonly used as-is in tech contexts in Swahili, matching the pattern established by Web2 and Web3."
   },
   "web2": {
     "term": "Web2",

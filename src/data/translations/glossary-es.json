@@ -2770,6 +2770,55 @@
     "confidence": "high",
     "notes": "Universally adopted anglicism in the crypto ecosystem."
   },
+  "tokenomics": {
+    "term": "tokenómica",
+    "aliases": [
+      "economía del token",
+      "tokenomics"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tokenómica"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tokenómica",
+        "example": "Antes de invertir en un proyecto, es fundamental analizar su tokenómica."
+      },
+      "heading": {
+        "term": "Tokenómica"
+      },
+      "tag": {
+        "term": "tokenómica"
+      },
+      "ui": {
+        "term": "Tokenómica"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "tokenómica",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "tokenómicas"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Adaptación ampliamente aceptada en la comunidad hispanohablante para 'tokenomics'."
+  },
   "address": {
     "term": "dirección",
     "aliases": [],
@@ -7946,6 +7995,46 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Proper noun for a network upgrade. Kept in Latin script."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "La actualización Hegotá combinará características de Bogotá y Heze."
+      },
+      "heading": {
+        "term": "Actualización Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Feminine by default (la actualización). Kept in Latin script as it is an upgrade name."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -22127,6 +22216,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Debe concordar en género y número con el sustantivo al que califica (ej. lenguaje Turing completo, lenguajes Turing completos)."
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "La Web1 estaba compuesta principalmente por páginas estáticas de solo lectura."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Web1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Web1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Funciona como nombre propio, similar a Web2 y Web3."
   },
   "web2": {
     "term": "Web2",
