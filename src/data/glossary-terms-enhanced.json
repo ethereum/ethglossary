@@ -4520,7 +4520,7 @@
         "base": "web3"
       },
       "script_rule": "always_latin",
-      "translation_note": "The vision of a decentralized internet built on blockchain. English writes it lowercase in running text; follow the target language's established form (often 'Web3').",
+      "translation_note": "The vision of a decentralized internet built on blockchain. Keep it in Latin script; English writes it lowercase in running text, but follow the target language's established casing (often 'Web3').",
       "casing": "standard",
       "aliases": [],
       "term_role": "concept"
@@ -8678,6 +8678,10 @@
         },
         {
           "term": "Bogotá-Heze",
+          "status": "accepted"
+        },
+        {
+          "term": "Heze-Bogotá",
           "status": "accepted"
         }
       ],
