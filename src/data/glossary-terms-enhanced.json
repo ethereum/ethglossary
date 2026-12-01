@@ -1,7 +1,7 @@
 {
   "metadata": {
     "generated": "2026-03-26",
-    "total_confirmed": 523,
+    "total_confirmed": 522,
     "total_with_script_rule": 34,
     "total_with_morph_family": 36,
     "total_with_translation_note": 38,
@@ -13,7 +13,7 @@
       "defi": 32,
       "development": 12,
       "ether": 9,
-      "general": 114,
+      "general": 113,
       "governance": 15,
       "identity": 5,
       "mev": 5,
@@ -4519,10 +4519,16 @@
       "forms": {
         "base": "web3"
       },
-      "script_rule": "always_latin",
-      "translation_note": "The vision of a decentralized internet built on blockchain. Keep it in Latin script; English writes it lowercase in running text, but follow the target language's established casing (often 'Web3').",
+      "script_rule": "translate",
+      "translation_note": "The vision of a decentralized internet built on blockchain. Render it the same way the target language renders web1 and web2: Latin 'Web3' where those stay Latin, the same native-script pattern and numerals where they do not. English writes it lowercase in running text; 'Web 3.0' is an accepted older label for the same concept and takes the same translation. Library names such as Web3.js and Web3.py stay in Latin script.",
       "casing": "standard",
-      "aliases": [],
+      "aliases": [
+        {
+          "term": "Web 3.0",
+          "status": "accepted",
+          "note": "Older label for the same generation; prefer web3 in new writing."
+        }
+      ],
       "term_role": "concept"
     },
     "cryptocurrency": {
@@ -7723,29 +7729,6 @@
       "aliases": [],
       "term_role": "ticker-or-standard"
     },
-    "web 3.0": {
-      "id": "web-3-0",
-      "uid": "1crlr1pquj",
-      "term": "web 3.0",
-      "category": "general",
-      "definition": "An older label for web3, the model of web applications built on public blockchains where users hold their own keys, assets, and identity. Prefer web3 in new writing.",
-      "has_tooltip": false,
-      "in_glossary": false,
-      "content_occurrences": 8,
-      "content_files": 5,
-      "intl_keys": 0,
-      "sources": [
-        "seed"
-      ],
-      "forms": {
-        "base": "web 3.0"
-      },
-      "script_rule": "translate",
-      "casing": "fixed",
-      "note": "Alias for Web3. Prefer \"web3\" (standard casing) for new content. \"Web 3.0\" is acceptable but not preferred.",
-      "aliases": [],
-      "term_role": "concept"
-    },
     "web1": {
       "id": "web1",
       "uid": "22l6zjd3sl",
@@ -7768,7 +7751,8 @@
       "aliases": [
         {
           "term": "Web 1.0",
-          "status": "accepted"
+          "status": "accepted",
+          "note": "Older label for the same generation; prefer web1 in new writing."
         }
       ],
       "term_role": "concept"
@@ -7792,7 +7776,13 @@
       },
       "script_rule": "translate",
       "casing": "standard",
-      "aliases": [],
+      "aliases": [
+        {
+          "term": "Web 2.0",
+          "status": "accepted",
+          "note": "Older label for the same generation; prefer web2 in new writing."
+        }
+      ],
       "term_role": "concept"
     },
     "whitepaper": {

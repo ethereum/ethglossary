@@ -152,6 +152,7 @@ For exact request/response shapes use `/openapi.json` as the source of truth.
 2. `forms.base`
 3. Aliases (string or object form)
 4. Avoid-list entries (so `on-chain` resolves to `onchain`)
+5. On a miss, the `id` of an entry merged into another (`RETIRED_IDS` in `src/lib/glossary-data.ts`: `web-3-0` -> `web3`). Not part of the surface-form index, so `/filter` never matches it
 
 Misses return 404 with a `suggestions` array.
 
@@ -420,6 +421,10 @@ Rules that are not obvious from the table:
   `/translations` equivalents, from the `MOVED` table at the bottom of
   `viewer.tsx`, which is registered after the real routes so it can never
   shadow one. Do not reintroduce the old paths.
+- **A merged entry's term pages 301 to the survivor.** `/style-guide/<retired
+  id>` and `/translations/:lang/<retired id>` redirect from `RETIRED_IDS`.
+  Those routes are registered *before* the `:termId` routes, because a
+  redirect registered after them never runs. The sitemap lists only live ids.
 - **`/translations` does not redirect.** The nav is what routes a reader with
   a stored language straight to `/translations/:lang` -- see `navHref()` in
   `layout.tsx`.

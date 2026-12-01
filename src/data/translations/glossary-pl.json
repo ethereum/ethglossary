@@ -3374,7 +3374,9 @@
   },
   "web3": {
     "term": "Web3",
-    "aliases": [],
+    "aliases": [
+      "Web 3.0"
+    ],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -14717,54 +14719,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
-  },
-  "web 3.0": {
-    "term": "Web 3.0",
-    "aliases": [
-      "Web3"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Web 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "Web 3.0",
-        "example": "Technologia blockchain stanowi fundament dla całkowicie zdecentralizowanego Web 3.0."
-      },
-      "heading": {
-        "term": "Web 3.0"
-      },
-      "tag": {
-        "term": "Web 3.0"
-      },
-      "ui": {
-        "term": "Web 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "Web 3.0",
-      "two": "Web 3.0",
-      "few": "Web 3.0",
-      "many": "Web 3.0",
-      "other": "Web 3.0"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Treated as an undeclinable neuter proper noun in Polish."
   },
   "constantinople": {
     "term": "Konstantynopol",

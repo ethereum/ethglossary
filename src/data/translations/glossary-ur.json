@@ -3357,12 +3357,17 @@
     "notes": "In Solidity code, the English term 'require' is kept as-is."
   },
   "web3": {
-    "term": "Web3",
-    "aliases": [],
-    "transliteration": null,
+    "term": "ویب۳",
+    "aliases": [
+      "Web3",
+      "ویب ۳.۰",
+      "ویب تھری",
+      "ویب 3.0"
+    ],
+    "transliteration": "web-three",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "ویب۳"
       },
       "verb": null,
       "adjective": null,
@@ -3372,17 +3377,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "Web3 ایک غیر مرکزی انٹرنیٹ کا نظریہ ہے جو بلاک چین پر مبنی ہے۔"
+        "term": "ویب۳",
+        "example": "ویب۳ ایک غیر مرکزی انٹرنیٹ کا نظریہ ہے جو بلاک چین پر مبنی ہے۔"
       },
       "heading": {
-        "term": "Web3"
+        "term": "ویب۳"
       },
       "tag": {
-        "term": "Web3"
+        "term": "ویب۳"
       },
       "ui": {
-        "term": "Web3"
+        "term": "ویب۳"
       }
     },
     "grammar": {
@@ -3392,15 +3397,15 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "Web3",
+      "one": "ویب۳",
       "two": null,
       "few": null,
       "many": null,
-      "other": "Web3"
+      "other": "ویب۳"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Uses native Urdu numeral ۳. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -14275,55 +14280,6 @@
     "source": "llm",
     "confidence": "medium",
     "notes": "English loanwords are predominantly used for this specific technical Ethereum mechanism in Urdu."
-  },
-  "web 3.0": {
-    "term": "ویب ۳.۰",
-    "aliases": [
-      "ویب تھری",
-      "ویب 3.0"
-    ],
-    "transliteration": "web three point zero",
-    "morphology": {
-      "noun": {
-        "singular": "ویب ۳.۰"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "ویب ۳.۰",
-        "example": "ویب ۳.۰ غیر مرکزی انٹرنیٹ اور بلاک چین ٹیکنالوجی کا نیا دور ہے۔"
-      },
-      "heading": {
-        "term": "ویب ۳.۰"
-      },
-      "tag": {
-        "term": "ویب ۳.۰"
-      },
-      "ui": {
-        "term": "ویب ۳.۰"
-      }
-    },
-    "grammar": {
-      "gender": "feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "ویب ۳.۰",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "ویب ۳.۰"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "constantinople": {
     "term": "کونسٹینٹینوپل",

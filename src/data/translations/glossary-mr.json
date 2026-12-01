@@ -3388,14 +3388,17 @@
     "notes": "Translated conceptually as an adjective/condition, but kept as 'require' in code contexts."
   },
   "web3": {
-    "term": "Web3",
+    "term": "वेब3",
     "aliases": [
-      "वेब३"
+      "Web3",
+      "वेब३",
+      "वेब 3.0",
+      "वेब ३.०"
     ],
-    "transliteration": null,
+    "transliteration": "veb3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "वेब3"
       },
       "verb": null,
       "adjective": null,
@@ -3405,17 +3408,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "ब्लॉकचेनवर आधारित विकेंद्रित इंटरनेट म्हणजे Web3 होय."
+        "term": "वेब3",
+        "example": "ब्लॉकचेनवर आधारित विकेंद्रित इंटरनेट म्हणजे वेब3 होय."
       },
       "heading": {
-        "term": "Web3"
+        "term": "वेब3"
       },
       "tag": {
-        "term": "Web3"
+        "term": "वेब3"
       },
       "ui": {
-        "term": "Web3"
+        "term": "वेब3"
       }
     },
     "grammar": {
@@ -3427,7 +3430,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Uses the Western numeral 3 (policy section 6.1), matching web1 and web2. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -14508,56 +14511,6 @@
     "confidence": "high",
     "notes": "Refers specifically to the mechanism in Ethereum; translated literally to fit technical context."
   },
-  "web 3.0": {
-    "term": "वेब 3.0",
-    "aliases": [
-      "वेब ३.०"
-    ],
-    "transliteration": "veb 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "वेब 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "web3-ecosystem": "वेब 3.0 परिसंस्था"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "वेब 3.0",
-        "example": "वेब 3.0 हे इंटरनेटचे विकेंद्रित आणि ब्लॉकचेन-आधारित भविष्य मानले जाते."
-      },
-      "heading": {
-        "term": "वेब 3.0"
-      },
-      "tag": {
-        "term": "वेब 3.0"
-      },
-      "ui": {
-        "term": "वेब 3.0 शी कनेक्ट करा"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "वेब 3.0",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "वेब 3.0"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "constantinople": {
     "term": "कॉन्स्टँटिनोपल",
     "aliases": [],
@@ -22195,15 +22148,15 @@
     "notes": "Uses the Western numeral 1 (policy section 6.1)."
   },
   "web2": {
-    "term": "वेब२",
+    "term": "वेब2",
     "aliases": [
-      "वेब2",
+      "वेब२",
       "Web2"
     ],
     "transliteration": "veb2",
     "morphology": {
       "noun": {
-        "singular": "वेब२"
+        "singular": "वेब2"
       },
       "verb": null,
       "adjective": null,
@@ -22213,17 +22166,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "वेब२",
-        "example": "वेब२ मध्ये वापरकर्त्यांचा डेटा मोठ्या कंपन्यांच्या नियंत्रणात असतो."
+        "term": "वेब2",
+        "example": "वेब2 मध्ये वापरकर्त्यांचा डेटा मोठ्या कंपन्यांच्या नियंत्रणात असतो."
       },
       "heading": {
-        "term": "वेब२"
+        "term": "वेब2"
       },
       "tag": {
-        "term": "वेब२"
+        "term": "वेब2"
       },
       "ui": {
-        "term": "वेब२"
+        "term": "वेब2"
       }
     },
     "grammar": {
@@ -22233,15 +22186,15 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "वेब२",
+      "one": "वेब2",
       "two": null,
       "few": null,
       "many": null,
-      "other": "वेब२"
+      "other": "वेब2"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Often written with Devanagari digit २ or Latin 2 interchangeably in Marathi."
+    "notes": "Uses the Western numeral 2 (policy section 6.1)."
   },
   "sandwich attack": {
     "term": "सँडविच हल्ला",

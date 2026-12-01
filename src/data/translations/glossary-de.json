@@ -3447,7 +3447,9 @@
   },
   "web3": {
     "term": "Web3",
-    "aliases": [],
+    "aliases": [
+      "Web 3.0"
+    ],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -14849,50 +14851,6 @@
       "many": null,
       "other": "Historienverfälle"
     },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "web 3.0": {
-    "term": "Web 3.0",
-    "aliases": [
-      "Web3"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Web 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "application": "Web-3.0-Anwendung"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "Web 3.0",
-        "example": "Das Web 3.0 basiert auf dezentralen Protokollen und gibt den Nutzern die Kontrolle über ihre eigenen Daten zurück."
-      },
-      "heading": {
-        "term": "Web 3.0"
-      },
-      "tag": {
-        "term": "Web 3.0"
-      },
-      "ui": {
-        "term": "Web 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
     "source": "llm",
     "confidence": "high",
     "notes": null

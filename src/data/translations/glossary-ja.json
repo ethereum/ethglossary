@@ -3006,7 +3006,9 @@
   "web3": {
     "term": "Web3",
     "aliases": [
-      "ウェブスリー"
+      "ウェブスリー",
+      "ウェブ・3.0",
+      "Web 3.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -12988,49 +12990,6 @@
     "source": "llm",
     "confidence": "medium",
     "notes": "State expiry (状態の失効) と区別するための用語です。"
-  },
-  "web 3.0": {
-    "term": "ウェブ・3.0",
-    "aliases": [
-      "Web3",
-      "Web 3.0"
-    ],
-    "transliteration": "webu 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "ウェブ・3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "ウェブ・3.0",
-        "example": "ウェブ・3.0は、ブロックチェーン技術を活用した分散型インターネットの概念を指します。"
-      },
-      "heading": {
-        "term": "ウェブ・3.0"
-      },
-      "tag": {
-        "term": "ウェブ・3.0"
-      },
-      "ui": {
-        "term": "ウェブ・3.0"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "constantinople": {
     "term": "コンスタンティノープル",

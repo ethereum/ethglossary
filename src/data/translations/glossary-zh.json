@@ -2971,7 +2971,10 @@
   },
   "web3": {
     "term": "Web3",
-    "aliases": [],
+    "aliases": [
+      "Web 3.0",
+      "第三代互联网"
+    ],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -13092,49 +13095,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Distinct from state expiry (状态过期)."
-  },
-  "web 3.0": {
-    "term": "Web 3.0",
-    "aliases": [
-      "Web3",
-      "第三代互联网"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Web 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "Web 3.0",
-        "example": "Web 3.0 致力于通过区块链技术构建一个去中心化的互联网。"
-      },
-      "heading": {
-        "term": "Web 3.0"
-      },
-      "tag": {
-        "term": "Web 3.0"
-      },
-      "ui": {
-        "term": "Web 3.0"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "constantinople": {
     "term": "君士坦丁堡",

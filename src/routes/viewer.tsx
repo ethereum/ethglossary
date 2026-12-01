@@ -26,6 +26,7 @@ import {
   getTerms,
   loadTranslations,
   resolveTerm,
+  RETIRED_IDS,
   SUPPORTED_LANGUAGES,
 } from "../lib/glossary-data"
 import { getLanguageMeta } from "../lib/language-meta"
@@ -167,6 +168,20 @@ app.get("/style-guide", (c) => {
     />
   )
 })
+
+/*
+ * A merged entry's old term pages 301 to the survivor, so the canonical link
+ * and crawlers move across. Registered before the :termId routes, which would
+ * otherwise answer first (resolveTerm also maps retired ids).
+ */
+for (const [from, to] of RETIRED_IDS) {
+  app.get(`/style-guide/${from}`, (c) => c.redirect(`/style-guide/${to}`, 301))
+  app.get(`/translations/:lang/${from}`, (c) => {
+    const lang = c.req.param("lang")
+    if (lang !== "all" && !getLanguageMeta(lang)) return c.notFound()
+    return c.redirect(`/translations/${lang}/${to}`, 301)
+  })
+}
 
 app.get("/style-guide/:termId", async (c) => {
   const term = resolveTerm(c.req.param("termId"))

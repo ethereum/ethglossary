@@ -3375,37 +3375,38 @@
     "notes": "In Solidity code, 'require' must remain in Latin script. Translated conceptually for explanations."
   },
   "web3": {
-    "term": "Web3",
+    "term": "वेब3",
     "aliases": [
-      "वेब3"
+      "Web3",
+      "वेब 3.0"
     ],
-    "transliteration": null,
+    "transliteration": "veb3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "वेब3"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "web3_ecosystem": "Web3 इकोसिस्टम",
-        "web3_development": "Web3 विकास"
+        "web3_ecosystem": "वेब3 इकोसिस्टम",
+        "web3_development": "वेब3 विकास"
       }
     },
     "contexts": {
       "prose": {
-        "term": "Web3",
-        "example": "Web3 ब्लॉकचेन तकनीक पर आधारित एक नया विकेंद्रीकृत इंटरनेट है।"
+        "term": "वेब3",
+        "example": "वेब3 ब्लॉकचेन तकनीक पर आधारित एक नया विकेंद्रीकृत इंटरनेट है।"
       },
       "heading": {
-        "term": "Web3"
+        "term": "वेब3"
       },
       "tag": {
-        "term": "Web3"
+        "term": "वेब3"
       },
       "ui": {
-        "term": "Web3 से जुड़ें"
+        "term": "वेब3"
       }
     },
     "grammar": {
@@ -3417,7 +3418,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Kept in Latin script as per instructions."
+    "notes": "Uses the Western numeral 3 (policy section 6.1), matching web1 and web2. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -14579,46 +14580,6 @@
       "many": null,
       "other": "इतिहास समाप्तियां"
     },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "web 3.0": {
-    "term": "वेब 3.0",
-    "aliases": [],
-    "transliteration": "web 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "वेब 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "वेब 3.0",
-        "example": "वेब 3.0 इंटरनेट का अगला विकेन्द्रीकृत चरण है।"
-      },
-      "heading": {
-        "term": "वेब 3.0"
-      },
-      "tag": {
-        "term": "वेब 3.0"
-      },
-      "ui": {
-        "term": "वेब 3.0"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
     "source": "llm",
     "confidence": "high",
     "notes": null

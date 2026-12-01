@@ -2993,36 +2993,37 @@
     "notes": "Solidity keyword kept in Latin script, often combined with '문' (statement) in Korean prose."
   },
   "web3": {
-    "term": "Web3",
+    "term": "웹3",
     "aliases": [
-      "웹3"
+      "Web3",
+      "웹 3.0"
     ],
-    "transliteration": null,
+    "transliteration": "wep3",
     "morphology": {
       "noun": {
-        "singular": "Web3"
+        "singular": "웹3"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "web3-ecosystem": "Web3 생태계"
+        "web3-ecosystem": "웹3 생태계"
       }
     },
     "contexts": {
       "prose": {
-        "term": "Web3는",
-        "example": "Web3는 블록체인에 구축된 탈중앙화 인터넷의 비전입니다."
+        "term": "웹3",
+        "example": "웹3는 블록체인에 구축된 탈중앙화 인터넷의 비전입니다."
       },
       "heading": {
-        "term": "Web3"
+        "term": "웹3"
       },
       "tag": {
-        "term": "Web3"
+        "term": "웹3"
       },
       "ui": {
-        "term": "Web3"
+        "term": "웹3"
       }
     },
     "grammar": {
@@ -3034,7 +3035,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Proper noun-like; usually kept in Latin script per rules."
+    "notes": "Matches the established pattern for web1 and web2. Library names such as Web3.js and Web3.py stay in Latin script."
   },
   "solidity": {
     "term": "Solidity",
@@ -13082,49 +13083,6 @@
       "animacy": null,
       "part_of_speech": "noun",
       "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "web 3.0": {
-    "term": "웹 3.0",
-    "aliases": [
-      "웹3",
-      "Web3"
-    ],
-    "transliteration": "wep 3.0",
-    "morphology": {
-      "noun": {
-        "singular": "웹 3.0"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "웹 3.0은",
-        "example": "웹 3.0은 블록체인 기술을 통해 사용자에게 데이터 소유권을 돌려줍니다."
-      },
-      "heading": {
-        "term": "웹 3.0"
-      },
-      "tag": {
-        "term": "웹 3.0"
-      },
-      "ui": {
-        "term": "웹 3.0"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "noun",
-      "formality": "neutral"
     },
     "plurals": null,
     "source": "llm",
