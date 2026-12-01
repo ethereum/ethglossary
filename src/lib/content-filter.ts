@@ -209,9 +209,9 @@ export function extractSourceText(
 }
 
 /**
- * `latinSpans` are the always-Latin matches. A master form strictly inside one
- * is part of a name, not a use of the term: "Web3" in "Web3.js", "node" in
- * "Node.js", "Ethereum" in "Ethereum Magicians".
+ * `latinSpans` are the always-Latin matches. A master form inside one, or
+ * crossing its edge, is part of a name, not a use of the term: "Web3" in
+ * "Web3.js", "node" in "Node.js", "full node" in "full Node.js".
  */
 function findMatches(text: string, latinSpans: Span[]): Map<string, MatchInfo> {
   const index = getSurfaceFormIndex()
@@ -224,7 +224,7 @@ function findMatches(text: string, latinSpans: Span[]): Map<string, MatchInfo> {
   while ((match = pattern.exec(text)) !== null) {
     const start = match.index
     const end = start + match[0].length
-    if (latinSpans.some(([s, e]) => s <= start && end <= e && e - s > end - start)) continue
+    if (latinSpans.some(([s, e]) => s < end && start < e && !(start <= s && e <= end))) continue
 
     const surfaceForm = match[1].toLowerCase()
     const entryId = index.get(surfaceForm)

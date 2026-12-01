@@ -467,15 +467,16 @@ async function feedbackState(
  * they can never shadow one.
  */
 type Params = Record<string, string | undefined>
+const liveId = (id = "") => RETIRED_IDS.get(id.toLowerCase()) ?? id
 
 const MOVED: Array<[string, (p: Params) => string]> = [
   ["/languages", () => "/translations"],
   ["/translate", () => "/translations/all"],
   ["/translate/change", () => "/translations/change"],
   ["/translate/all", () => "/translations/all"],
-  ["/translate/all/:termId", (p) => `/translations/all/${p.termId}`],
+  ["/translate/all/:termId", (p) => `/translations/all/${liveId(p.termId)}`],
   ["/translate/:lang", (p) => `/translations/${p.lang}`],
-  ["/translate/:lang/:termId", (p) => `/translations/${p.lang}/${p.termId}`],
+  ["/translate/:lang/:termId", (p) => `/translations/${p.lang}/${liveId(p.termId)}`],
 ]
 
 for (const [from, to] of MOVED) {
