@@ -2817,6 +2817,54 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "токеномика",
+    "aliases": [
+      "экономика токена"
+    ],
+    "transliteration": "tokenomika",
+    "morphology": {
+      "noun": {
+        "singular": "токеномика"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {}
+    },
+    "contexts": {
+      "prose": {
+        "term": "токеномика",
+        "example": "Грамотная токеномика проекта обеспечивает долгосрочную устойчивость его экосистемы."
+      },
+      "heading": {
+        "term": "Токеномика"
+      },
+      "tag": {
+        "term": "токеномика"
+      },
+      "ui": {
+        "term": "Токеномика"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "токеномика",
+      "two": "токеномики",
+      "few": "токеномики",
+      "many": "токеномик",
+      "other": "токеномик"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely adopted portmanteau of 'token' and 'economics' in the Russian-speaking crypto community."
+  },
   "address": {
     "term": "Адрес",
     "aliases": [
@@ -8207,6 +8255,46 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau project name. Transliterated as requested."
+  },
+  "hegotá": {
+    "term": "Хегота",
+    "aliases": [],
+    "transliteration": "Hegota",
+    "morphology": {
+      "noun": {
+        "singular": "Хегота"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {}
+    },
+    "contexts": {
+      "prose": {
+        "term": "Хегота",
+        "example": "Ожидается, что обновление Хегота принесет важные изменения на уровнях консенсуса и исполнения."
+      },
+      "heading": {
+        "term": "Хегота"
+      },
+      "tag": {
+        "term": "Хегота"
+      },
+      "ui": {
+        "term": "Хегота"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau of Heze and Bogotá. Transliterated following the pattern of other network upgrades."
   },
   "nethermind": {
     "term": "Незермайнд",
@@ -22761,6 +22849,50 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Hyphenated adjective in Russian. Declension follows standard adjectival rules."
+  },
+  "web1": {
+    "term": "Веб1",
+    "aliases": [
+      "Web1",
+      "Web 1.0",
+      "Веб 1.0"
+    ],
+    "transliteration": "Veb1",
+    "morphology": {
+      "noun": {
+        "singular": "Веб1"
+      },
+      "verb": null,
+      "adjective": "веб1-совместимый",
+      "agent": null,
+      "negation": null,
+      "compounds": {}
+    },
+    "contexts": {
+      "prose": {
+        "term": "Веб1",
+        "example": "Эпоха Веб1 характеризовалась статичными страницами, которые пользователи могли только читать."
+      },
+      "heading": {
+        "term": "Веб1"
+      },
+      "tag": {
+        "term": "веб1"
+      },
+      "ui": {
+        "term": "Веб1"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Modeled after the existing web2 entry. Often left in Latin script as 'Web1', but 'Веб1' is the accepted translated format."
   },
   "web2": {
     "term": "Веб2",

@@ -2436,6 +2436,48 @@
     "confidence": "high",
     "notes": "'代幣' is the most common translation in Taiwan, whereas '通證' is sometimes used to emphasize utility or asset-backed nature."
   },
+  "tokenomics": {
+    "term": "代幣經濟學",
+    "aliases": [
+      "代幣經濟"
+    ],
+    "transliteration": "dài bì jīng jì xué",
+    "morphology": {
+      "noun": {
+        "singular": "代幣經濟學"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {}
+    },
+    "contexts": {
+      "prose": {
+        "term": "代幣經濟學",
+        "example": "良好的代幣經濟學設計對於加密專案的長期發展至關重要。"
+      },
+      "heading": {
+        "term": "代幣經濟學"
+      },
+      "tag": {
+        "term": "代幣經濟學"
+      },
+      "ui": {
+        "term": "代幣經濟學"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Standard translation in the Traditional Chinese crypto community."
+  },
   "address": {
     "term": "地址",
     "aliases": [],
@@ -7182,6 +7224,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Phonetic transliteration used per specific instruction."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [
+      "Hegota"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Hegotá 是一次規劃中的以太坊網路升級，結合了執行層與共識層的改進。"
+      },
+      "heading": {
+        "term": "Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "medium",
+    "notes": "Kept in Latin: no established Chinese form yet (policy 6.5 keep_latin fallback)."
   },
   "nethermind": {
     "term": "奈瑟邁",
@@ -20021,6 +20105,49 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0",
+      "第一代網際網路"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": "Web1的",
+      "agent": null,
+      "negation": null,
+      "compounds": {}
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Web1 時代的網頁大多是靜態的，使用者只能被動接收資訊。"
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "Web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Generally kept in Latin script in Traditional Chinese technical contexts, matching Web2 and Web3."
   },
   "web2": {
     "term": "Web2",

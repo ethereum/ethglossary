@@ -2518,6 +2518,49 @@
     "confidence": "high",
     "notes": "'Token' is widely adopted as an English loanword in the Vietnamese Web3 community, preferred over 'mã thông báo'."
   },
+  "tokenomics": {
+    "term": "tokenomics",
+    "aliases": [
+      "kinh tế học token",
+      "nền kinh tế token"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tokenomics"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tokenomics",
+        "example": "Một dự án crypto tốt cần có tokenomics bền vững và minh bạch."
+      },
+      "heading": {
+        "term": "Tokenomics"
+      },
+      "tag": {
+        "term": "tokenomics"
+      },
+      "ui": {
+        "term": "Tokenomics"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely used as an English loanword in the Vietnamese crypto community, preferred over literal translations."
+  },
   "address": {
     "term": "Địa chỉ",
     "aliases": [
@@ -7227,6 +7270,46 @@
     "confidence": "high",
     "notes": "Upgrade name; retained as-is."
   },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Bản nâng cấp Hegotá là sự kết hợp giữa Bogotá và Heze."
+      },
+      "heading": {
+        "term": "Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Upgrade name; retained as-is per policy."
+  },
   "nethermind": {
     "term": "Nethermind",
     "aliases": [],
@@ -8212,7 +8295,7 @@
         "example": "Trạng thái thành công của hợp đồng thông minh được ghi lại trong biên lai giao dịch."
       },
       "heading": {
-        "term": "Biên Lai"
+        "term": "Biên lai"
       },
       "tag": {
         "term": "biên-lai"
@@ -19983,6 +20066,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": "thuộc về Web1",
+      "agent": null,
+      "negation": "phi Web1",
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Web1 chủ yếu bao gồm các trang web tĩnh mà người dùng chỉ có thể đọc."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Capitalized consistently with the existing Web2 and Web3 entries."
   },
   "web2": {
     "term": "Web2",

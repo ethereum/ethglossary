@@ -2821,6 +2821,49 @@
     "confidence": "high",
     "notes": "A digital asset on Ethereum following a standard."
   },
+  "tokenomics": {
+    "term": "اقتصاديات الرموز المميزة",
+    "aliases": [
+      "توكينوميكس",
+      "اقتصاديات التوكن"
+    ],
+    "transliteration": "iqtiṣādiyyāt al-rumūz al-mumayyaza",
+    "morphology": {
+      "noun": {
+        "singular": "اقتصاديات الرموز المميزة"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "اقتصاديات الرموز المميزة",
+        "example": "يعد فهم اقتصاديات الرموز المميزة أمراً بالغ الأهمية لتقييم استدامة أي مشروع تشفير."
+      },
+      "heading": {
+        "term": "اقتصاديات الرموز المميزة"
+      },
+      "tag": {
+        "term": "اقتصاديات الرموز المميزة"
+      },
+      "ui": {
+        "term": "اقتصاديات الرموز المميزة"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Standard Arabic translation for tokenomics, combining 'economics' (اقتصاديات) and 'tokens' (الرموز المميزة)."
+  },
   "address": {
     "term": "عنوان",
     "aliases": [],
@@ -8102,6 +8145,46 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau of Gasper and Amsterdam transliterated."
+  },
+  "hegotá": {
+    "term": "هيغوتا",
+    "aliases": [],
+    "transliteration": "hīghūtā",
+    "morphology": {
+      "noun": {
+        "singular": "هيغوتا"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "هيغوتا",
+        "example": "تجمع ترقية هيغوتا بين ترقيتي بوغوتا وهيزي في تحديث واحد."
+      },
+      "heading": {
+        "term": "هيغوتا"
+      },
+      "tag": {
+        "term": "هيغوتا"
+      },
+      "ui": {
+        "term": "هيغوتا"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau of Heze and Bogotá. Upgrades are treated as feminine in Arabic due to the implied word 'ترقية'."
   },
   "nethermind": {
     "term": "نيذرميند",
@@ -22452,6 +22535,55 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Adjective indicating a system has full computational ability according to Turing's definition."
+  },
+  "web1": {
+    "term": "ويب 1",
+    "aliases": [
+      "الجيل الأول من الويب"
+    ],
+    "transliteration": "wib 1",
+    "morphology": {
+      "noun": {
+        "singular": "ويب 1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ويب 1",
+        "example": "كان ويب 1 يتكون بشكل أساسي من صفحات ويب ثابتة للقراءة فقط."
+      },
+      "heading": {
+        "term": "ويب 1"
+      },
+      "tag": {
+        "term": "ويب 1"
+      },
+      "ui": {
+        "term": "ويب 1"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "zero": "صفر ويب 1",
+      "one": "ويب 1",
+      "two": "ويب 1",
+      "few": "ويب 1",
+      "many": "ويب 1",
+      "other": "ويب 1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Proper noun, remains invariable in plurals. Western Arabic numeral '1' is preferred in tech contexts."
   },
   "web2": {
     "term": "ويب 2",

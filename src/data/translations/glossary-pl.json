@@ -2775,6 +2775,54 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "tokenomia",
+    "aliases": [
+      "tokenomika"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tokenomia"
+      },
+      "verb": null,
+      "adjective": "tokenomiczny",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tokenomia",
+        "example": "Tokenomia tego projektu zakłada deflacyjną podaż."
+      },
+      "heading": {
+        "term": "Tokenomia"
+      },
+      "tag": {
+        "term": "tokenomia"
+      },
+      "ui": {
+        "term": "Tokenomia"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "tokenomia",
+      "two": "tokenomie",
+      "few": "tokenomie",
+      "many": "tokenomii",
+      "other": "tokenomie"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely adopted Polish equivalent combining 'token' and 'ekonomia'."
+  },
   "address": {
     "term": "adres",
     "aliases": [],
@@ -8044,6 +8092,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau representing a network upgrade. Maintained in Latin script."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Planowana aktualizacja Hegotá wprowadzi kolejne optymalizacje protokołu."
+      },
+      "heading": {
+        "term": "Aktualizacja Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Hegotá",
+      "two": "Hegotá",
+      "few": "Hegotá",
+      "many": "Hegotá",
+      "other": "Hegotá"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau representing a network upgrade. Maintained in Latin script and treated as indeclinable due to the final accented vowel."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -22423,6 +22517,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "W erze Web1 użytkownicy byli głównie konsumentami treści, a nie ich twórcami."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Often treated as an undeclinable proper noun, consistent with Web2 and Web3."
   },
   "web2": {
     "term": "Web2",

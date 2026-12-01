@@ -1,7 +1,7 @@
 {
   "metadata": {
     "generated": "2026-03-26",
-    "total_confirmed": 523,
+    "total_confirmed": 524,
     "total_with_script_rule": 34,
     "total_with_morph_family": 36,
     "total_with_translation_note": 38,
@@ -4520,8 +4520,8 @@
         "base": "web3"
       },
       "script_rule": "always_latin",
-      "translation_note": "The vision of a decentralized internet built on blockchain. Proper noun-like, often kept as 'Web3'.",
-      "casing": "fixed",
+      "translation_note": "The vision of a decentralized internet built on blockchain. English writes it lowercase in running text; follow the target language's established form (often 'Web3').",
+      "casing": "standard",
       "aliases": [],
       "term_role": "concept"
     },
@@ -7746,6 +7746,33 @@
       "aliases": [],
       "term_role": "concept"
     },
+    "web1": {
+      "id": "web1",
+      "uid": "22l6zjd3sl",
+      "term": "web1",
+      "category": "general",
+      "definition": "The early web of the 1990s and early 2000s, made mostly of static pages that a small number of publishers wrote and most users only read. It came before web2 and web3.",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 9,
+      "content_files": 1,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "web1"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "Web 1.0",
+          "status": "accepted"
+        }
+      ],
+      "term_role": "concept"
+    },
     "web2": {
       "id": "web2",
       "uid": "o1bwi6trvr",
@@ -8618,6 +8645,47 @@
       "avoid": [
         "glamsterdam",
         "GLAMSTERDAM"
+      ],
+      "casing": "proper",
+      "term_role": "network-name"
+    },
+    "hegotá": {
+      "id": "hegota",
+      "uid": "jba82y22ea",
+      "term": "Hegotá",
+      "category": "protocol-upgrades",
+      "definition": "A planned Ethereum upgrade following Glamsterdam, combining Bogotá on the execution layer with Heze on the consensus layer. Its contents are still being settled through the specification process.",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 36,
+      "content_files": 7,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "Hegotá"
+      },
+      "aliases": [
+        {
+          "term": "Hegotá",
+          "status": "preferred"
+        },
+        {
+          "term": "Hegota",
+          "status": "accepted",
+          "note": "Unaccented spelling, common in English-language press."
+        },
+        {
+          "term": "Bogotá-Heze",
+          "status": "accepted"
+        }
+      ],
+      "script_rule": "transliterate",
+      "note": "Planned Ethereum upgrade combining Bogotá (execution) and Heze (consensus). Portmanteau name.",
+      "avoid": [
+        "hegotá",
+        "HEGOTÁ"
       ],
       "casing": "proper",
       "term_role": "network-name"
@@ -11236,6 +11304,33 @@
       "translation_note": "A digital asset on Ethereum following a standard (ERC-20, ERC-721). NOT a physical coin or voucher.",
       "casing": "standard",
       "aliases": [],
+      "term_role": "concept"
+    },
+    "tokenomics": {
+      "id": "tokenomics",
+      "uid": "a4fusq5jwc",
+      "term": "tokenomics",
+      "category": "tokens",
+      "definition": "The economic design of a token: its total supply, how it is distributed among the team, investors and community, its vesting and unlock schedules, its issuance, and how it captures value.",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 3,
+      "content_files": 2,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "tokenomics"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "token economics",
+          "status": "accepted"
+        }
+      ],
       "term_role": "concept"
     },
     "token factory": {

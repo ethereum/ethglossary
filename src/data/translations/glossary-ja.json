@@ -2485,6 +2485,48 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "トークノミクス",
+    "aliases": [
+      "トークンエコノミクス"
+    ],
+    "transliteration": "tōkunomikusu",
+    "morphology": {
+      "noun": {
+        "singular": "トークノミクス"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "トークノミクス",
+        "example": "プロジェクトの成功には、優れたトークノミクスが不可欠です。"
+      },
+      "heading": {
+        "term": "トークノミクス"
+      },
+      "tag": {
+        "term": "トークノミクス"
+      },
+      "ui": {
+        "term": "トークノミクス"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Standard katakana rendering widely used in the Japanese crypto community."
+  },
   "address": {
     "term": "アドレス",
     "aliases": [],
@@ -7093,6 +7135,46 @@
     },
     "plurals": null,
     "source": "llm",
+    "confidence": "high",
+    "notes": "Portmanteau mapped to katakana."
+  },
+  "hegotá": {
+    "term": "ヘゴタ",
+    "aliases": [],
+    "transliteration": "hegota",
+    "morphology": {
+      "noun": {
+        "singular": "ヘゴタ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ヘゴタ",
+        "example": "ヘゴタは、ボゴタとヘゼを組み合わせたイーサリアムのアップグレード名称です。"
+      },
+      "heading": {
+        "term": "ヘゴタ"
+      },
+      "tag": {
+        "term": "ヘゴタ"
+      },
+      "ui": {
+        "term": "ヘゴタ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau mapped to katakana."
   },
@@ -19786,6 +19868,49 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "ウェブワン",
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Web1 は主に静的なウェブページで構成されていました。"
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "Web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Latin script is overwhelmingly the standard in Japanese text for this term."
   },
   "web2": {
     "term": "Web2",

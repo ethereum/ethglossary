@@ -2734,6 +2734,55 @@
     "confidence": "high",
     "notes": "Both 'jeton' and the loanword 'token' are widely used in French."
   },
+  "tokenomics": {
+    "term": "tokenomics",
+    "aliases": [
+      "économie des jetons",
+      "tokenomique"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tokenomics"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tokenomics",
+        "example": "La tokenomics de ce projet prévoit une distribution équitable aux premiers utilisateurs."
+      },
+      "heading": {
+        "term": "Tokenomics"
+      },
+      "tag": {
+        "term": "tokenomics"
+      },
+      "ui": {
+        "term": "Tokenomics"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "tokenomics",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "tokenomics"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely used as a feminine loanword in French crypto communities (by analogy with 'l'économie'). Invariable in plural due to the ending 's'."
+  },
   "address": {
     "term": "adresse",
     "aliases": [],
@@ -7955,6 +8004,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau name for an upgrade. Kept identically."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "La mise à jour Hegotá combinera les composants de Bogotá et de Heze."
+      },
+      "heading": {
+        "term": "Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Hegotá",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Hegotá"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Feminine by association with 'la mise à jour' (the upgrade). Kept identically as a proper noun."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -22229,6 +22324,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Becomes 'Turing-complète' when modifying a feminine noun (e.g., la machine virtuelle)."
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Le Web1 était principalement composé de pages statiques en lecture seule."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Web1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Web1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Modeled after Web2 and Web3. Generally invariable."
   },
   "web2": {
     "term": "Web2",

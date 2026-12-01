@@ -2763,6 +2763,48 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "ٹوکنامکس",
+    "aliases": [
+      "ٹوکن کی معاشیات"
+    ],
+    "transliteration": "tokenomics",
+    "morphology": {
+      "noun": {
+        "singular": "ٹوکنامکس"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ٹوکنامکس",
+        "example": "کسی بھی کرپٹو پروجیکٹ میں سرمایہ کاری سے پہلے اس کی ٹوکنامکس کو سمجھنا ضروری ہے۔"
+      },
+      "heading": {
+        "term": "ٹوکنامکس"
+      },
+      "tag": {
+        "term": "ٹوکنامکس"
+      },
+      "ui": {
+        "term": "ٹوکنامکس"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Universally adopted transliteration in crypto Urdu communities."
+  },
   "address": {
     "term": "پتہ",
     "aliases": [
@@ -7860,6 +7902,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau name for an Ethereum upgrade."
+  },
+  "hegotá": {
+    "term": "ہیگوٹا",
+    "aliases": [],
+    "transliteration": "hegota",
+    "morphology": {
+      "noun": {
+        "singular": "ہیگوٹا"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "hegota-upgrade": "ہیگوٹا اپ گریڈ"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "ہیگوٹا",
+        "example": "ہیگوٹا اپ گریڈ ایتھیریم نیٹ ورک میں اہم تبدیلیاں لائے گا۔"
+      },
+      "heading": {
+        "term": "ہیگوٹا"
+      },
+      "tag": {
+        "term": "ہیگوٹا"
+      },
+      "ui": {
+        "term": "ہیگوٹا"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau name for Bogotá and Heze upgrade, transliterated."
   },
   "nethermind": {
     "term": "نیدر مائنڈ",
@@ -21785,6 +21869,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "ویب۱",
+    "aliases": [
+      "ویب ون"
+    ],
+    "transliteration": "web-one",
+    "morphology": {
+      "noun": {
+        "singular": "ویب۱"
+      },
+      "verb": null,
+      "adjective": "ویب۱",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ویب۱",
+        "example": "ویب۱ کے دور میں زیادہ تر ویب سائٹس صرف پڑھنے کے لیے ہوتی تھیں۔"
+      },
+      "heading": {
+        "term": "ویب۱"
+      },
+      "tag": {
+        "term": "ویب۱"
+      },
+      "ui": {
+        "term": "ویب۱"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Uses native Urdu numeral ۱."
   },
   "web2": {
     "term": "ویب۲",

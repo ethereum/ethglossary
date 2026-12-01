@@ -2437,6 +2437,48 @@
     "confidence": "high",
     "notes": null
   },
+  "tokenomics": {
+    "term": "代币经济学",
+    "aliases": [
+      "通证经济学"
+    ],
+    "transliteration": "dài bì jīng jì xué",
+    "morphology": {
+      "noun": {
+        "singular": "代币经济学"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "代币经济学",
+        "example": "优秀的代币经济学设计能够激励社区并促进项目的长期发展。"
+      },
+      "heading": {
+        "term": "代币经济学"
+      },
+      "tag": {
+        "term": "代币经济学"
+      },
+      "ui": {
+        "term": "代币经济学"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Standard established translation in the Chinese crypto community."
+  },
   "address": {
     "term": "地址",
     "aliases": [],
@@ -7141,6 +7183,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau phonetic transliteration."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [
+      "Hegota"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Hegotá 是一次计划中的以太坊网络升级，结合了执行层与共识层的改进。"
+      },
+      "heading": {
+        "term": "Hegotá"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "medium",
+    "notes": "Kept in Latin: no established Chinese form yet (policy 6.5 keep_latin fallback)."
   },
   "nethermind": {
     "term": "奈瑟曼德",
@@ -19949,6 +20033,49 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0",
+      "早期互联网"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Web1 时代的互联网主要由少数发布者创建的静态网页组成。"
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "Web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Kept in Latin script in Chinese text as it is the standard convention, matching Web2 and Web3."
   },
   "web2": {
     "term": "Web2",

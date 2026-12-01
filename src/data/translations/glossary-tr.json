@@ -2677,6 +2677,54 @@
     "confidence": "high",
     "notes": "Both 'Token' and 'Jeton' are used in Turkish, but 'Token' is widely adopted in the crypto community."
   },
+  "tokenomics": {
+    "term": "Tokenomik",
+    "aliases": [
+      "Token ekonomisi"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tokenomik"
+      },
+      "verb": null,
+      "adjective": "tokenomik",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tokenomik",
+        "example": "Bir kripto para projesine yatırım yapmadan önce tokenomik yapısını incelemek çok önemlidir."
+      },
+      "heading": {
+        "term": "Tokenomik"
+      },
+      "tag": {
+        "term": "tokenomik"
+      },
+      "ui": {
+        "term": "Tokenomik"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "tokenomik",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "tokenomikler"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Widely adopted in the Turkish crypto community as 'tokenomik', a portmanteau of 'token' and 'ekonomi'."
+  },
   "address": {
     "term": "Adres",
     "aliases": [
@@ -7934,6 +7982,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau name for an upgrade. Kept in its original form as per common convention for Ethereum network upgrades."
+  },
+  "hegotá": {
+    "term": "Hegotá",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Hegotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Hegotá",
+        "example": "Hegotá güncellemesi, yürütme katmanındaki Bogotá ile fikir birliği katmanındaki Heze'yi birleştiriyor."
+      },
+      "heading": {
+        "term": "Hegotá Yükseltmesi"
+      },
+      "tag": {
+        "term": "Hegotá"
+      },
+      "ui": {
+        "term": "Hegotá"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Hegotá",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Hegotá"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Portmanteau name combining Bogotá and Heze. Kept in its original Latin form with the accent, following the convention for Ethereum network upgrades."
   },
   "nethermind": {
     "term": "Nethermind",
@@ -22096,6 +22190,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
+  },
+  "web1": {
+    "term": "Web1",
+    "aliases": [
+      "Web 1.0"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Web1"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Web1",
+        "example": "Web1 dönemi, kullanıcıların sadece içerik okuyabildiği statik web sayfalarından oluşuyordu."
+      },
+      "heading": {
+        "term": "Web1"
+      },
+      "tag": {
+        "term": "web1"
+      },
+      "ui": {
+        "term": "Web1"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Web1",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Web1"
+    },
+    "source": "gemini-3.1-pro-2026-11-30",
+    "confidence": "high",
+    "notes": "Capitalized as 'Web1' following the convention established by the existing Web2 and Web3 entries."
   },
   "web2": {
     "term": "Web2",
