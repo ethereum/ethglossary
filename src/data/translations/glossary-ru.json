@@ -276,7 +276,7 @@
     "contexts": {
       "prose": {
         "term": "децентрализация",
-        "example": "Децентрализация является основополагающим принципом сетей Web3."
+        "example": "Децентрализация является основополагающим принципом сетей Веб3."
       },
       "heading": {
         "term": "Децентрализация"
@@ -3429,7 +3429,7 @@
         "singular": "Веб3"
       },
       "verb": null,
-      "adjective": "Веб3",
+      "adjective": "веб3-совместимый",
       "agent": "Веб3-разработчик",
       "negation": null,
       "compounds": {
@@ -3466,7 +3466,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Indeclinable proper noun in Russian. Often left in Latin script as 'Web3', but 'Веб3' is the accepted translated format, matching Веб1 and Веб2. Library names such as Web3.js and Web3.py stay in Latin script."
+    "notes": "Indeclinable proper noun in Russian. Often left in Latin script as 'Web3', but 'Веб3' is the accepted translated format, matching Веб1 and Веб2."
   },
   "solidity": {
     "term": "Solidity",
@@ -11878,7 +11878,7 @@
     "contexts": {
       "prose": {
         "term": "регенеративные финансы (ReFi)",
-        "example": "Регенеративные финансы (ReFi) используют механизмы Web3 для решения климатических и социальных проблем."
+        "example": "Регенеративные финансы (ReFi) используют механизмы Веб3 для решения климатических и социальных проблем."
       },
       "heading": {
         "term": "Регенеративные финансы (ReFi)"
@@ -21843,7 +21843,7 @@
     "contexts": {
       "prose": {
         "term": "онбординга",
-        "example": "Процесс онбординга новых пользователей в Web3 должен быть максимально интуитивным."
+        "example": "Процесс онбординга новых пользователей в Веб3 должен быть максимально интуитивным."
       },
       "heading": {
         "term": "Онбординг"

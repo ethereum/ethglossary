@@ -125,13 +125,17 @@ const ALWAYS_LATIN_INDEX = (() => {
   return { regex, byLower }
 })()
 
-function findAlwaysLatinMatches(text: string): Map<string, AlwaysLatinMatchInfo> {
+type Span = [start: number, end: number]
+
+function findAlwaysLatinMatches(text: string): { matches: Map<string, AlwaysLatinMatchInfo>; spans: Span[] } {
   const matches = new Map<string, AlwaysLatinMatchInfo>()
+  const spans: Span[] = []
   ALWAYS_LATIN_INDEX.regex.lastIndex = 0
   let m: RegExpExecArray | null
   while ((m = ALWAYS_LATIN_INDEX.regex.exec(text)) !== null) {
     const info = ALWAYS_LATIN_INDEX.byLower.get(m[1].toLowerCase())
     if (!info) continue
+    spans.push([m.index, m.index + m[0].length])
     const existing = matches.get(info.canonical)
     if (existing) {
       existing.count++
@@ -143,7 +147,7 @@ function findAlwaysLatinMatches(text: string): Map<string, AlwaysLatinMatchInfo>
       })
     }
   }
-  return matches
+  return { matches, spans }
 }
 
 function extractMarkdownText(content: string): string {
@@ -204,7 +208,12 @@ export function extractSourceText(
     : extractMarkdownText(content)
 }
 
-function findMatches(text: string): Map<string, MatchInfo> {
+/**
+ * `latinSpans` are the always-Latin matches. A master form strictly inside one
+ * is part of a name, not a use of the term: "Web3" in "Web3.js", "node" in
+ * "Node.js", "Ethereum" in "Ethereum Magicians".
+ */
+function findMatches(text: string, latinSpans: Span[]): Map<string, MatchInfo> {
   const index = getSurfaceFormIndex()
   const pattern = getMatchPattern()
   const matches = new Map<string, MatchInfo>()
@@ -213,6 +222,10 @@ function findMatches(text: string): Map<string, MatchInfo> {
   let match: RegExpExecArray | null
 
   while ((match = pattern.exec(text)) !== null) {
+    const start = match.index
+    const end = start + match[0].length
+    if (latinSpans.some(([s, e]) => s <= start && end <= e && e - s > end - start)) continue
+
     const surfaceForm = match[1].toLowerCase()
     const entryId = index.get(surfaceForm)
 
@@ -249,9 +262,9 @@ export async function filterForContent(
   includeExamples: boolean
 ): Promise<FilteredTerm[]> {
   const text = extractSourceText(content, fileType)
-  const matches = findMatches(text)
+  const { matches: alwaysLatinMatches, spans: latinSpans } = findAlwaysLatinMatches(text)
+  const matches = findMatches(text, latinSpans)
   const patternMatches = findStandardPatternMatches(text)
-  const alwaysLatinMatches = findAlwaysLatinMatches(text)
   const terms = getTerms()
   const translations = await loadTranslations(lang)
 

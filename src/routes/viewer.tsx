@@ -8,6 +8,7 @@
  */
 
 import { OpenAPIHono } from "@hono/zod-openapi"
+import type { Context } from "hono"
 
 import { HomePage } from "../ui/pages/home"
 import { landingDemo } from "../lib/landing-demo"
@@ -58,6 +59,11 @@ function rememberLanguage(c: { header: (k: string, v: string) => void }, lang: s
     "Set-Cookie",
     `${LANG_COOKIE}=${lang}; Path=/; Max-Age=${LANG_COOKIE_MAX_AGE}; SameSite=Lax`
   )
+}
+
+/** 301 to `path`, carrying the request's query string across. */
+function movedPermanently(c: Context, path: string) {
+  return c.redirect(path + new URL(c.req.url).search, 301)
 }
 
 // pageUrl() and navLang() live in src/lib/page-context.ts, shared with the
@@ -172,14 +178,20 @@ app.get("/style-guide", (c) => {
 /*
  * A merged entry's old term pages 301 to the survivor, so the canonical link
  * and crawlers move across. Registered before the :termId routes, which would
- * otherwise answer first (resolveTerm also maps retired ids).
+ * otherwise answer first (resolveTerm also maps retired ids). Matched on any
+ * casing and with a trailing slash, so each variant takes a single hop.
  */
-for (const [from, to] of RETIRED_IDS) {
-  app.get(`/style-guide/${from}`, (c) => c.redirect(`/style-guide/${to}`, 301))
-  app.get(`/translations/:lang/${from}`, (c) => {
+for (const slash of ["", "/"]) {
+  app.get(`/style-guide/:termId${slash}`, (c, next) => {
+    const to = RETIRED_IDS.get(c.req.param("termId").toLowerCase())
+    return to ? movedPermanently(c, `/style-guide/${to}`) : next()
+  })
+  app.get(`/translations/:lang/:termId${slash}`, (c, next) => {
+    const to = RETIRED_IDS.get(c.req.param("termId").toLowerCase())
+    if (!to) return next()
     const lang = c.req.param("lang")
     if (lang !== "all" && !getLanguageMeta(lang)) return c.notFound()
-    return c.redirect(`/translations/${lang}/${to}`, 301)
+    return movedPermanently(c, `/translations/${lang}/${to}`)
   })
 }
 
@@ -467,7 +479,7 @@ const MOVED: Array<[string, (p: Params) => string]> = [
 ]
 
 for (const [from, to] of MOVED) {
-  app.get(from, (c) => c.redirect(to(c.req.param() as Params) + new URL(c.req.url).search, 301))
+  app.get(from, (c) => movedPermanently(c, to(c.req.param() as Params)))
 }
 
 // ------------------------------------------------------- crawler surface
