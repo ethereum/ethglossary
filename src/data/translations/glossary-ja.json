@@ -10028,7 +10028,7 @@
         "singular": "コンポーザビリティ"
       },
       "verb": null,
-      "adjective": null,
+      "adjective": "コンポーザブル",
       "agent": null,
       "negation": null,
       "compounds": {
@@ -11759,51 +11759,6 @@
       "gender": null,
       "animacy": "inanimate",
       "part_of_speech": "proper_noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "composable": {
-    "term": "コンポーザブル",
-    "aliases": [
-      "組み合わせ可能",
-      "コンポーザビリティ"
-    ],
-    "transliteration": "konpōzaburu",
-    "morphology": {
-      "noun": {
-        "singular": "コンポーザブル"
-      },
-      "verb": null,
-      "adjective": "コンポーザブルな",
-      "agent": null,
-      "negation": "非コンポーザブル",
-      "compounds": {
-        "composability": "コンポーザビリティ"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "コンポーザブルな",
-        "example": "スマートコントラクトはコンポーザブルであるため、新しいDappsを簡単に構築できます。"
-      },
-      "heading": {
-        "term": "コンポーザブル"
-      },
-      "tag": {
-        "term": "コンポーザブル"
-      },
-      "ui": {
-        "term": "コンポーザブル"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
       "formality": "neutral"
     },
     "plurals": null,

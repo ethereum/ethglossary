@@ -11277,7 +11277,8 @@
       "adjective": "componibile",
       "agent": null,
       "negation": "incomponibilità",
-      "compounds": null
+      "compounds": null,
+      "adjective_note": "Aggettivo invariabile per genere al singolare."
     },
     "contexts": {
       "prose": {
@@ -13163,50 +13164,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Spesso usato come invariabile e associato al termine femminile 'rete' o 'release'."
-  },
-  "composable": {
-    "term": "componibile",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "componibile",
-      "agent": null,
-      "negation": "non componibile",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "componibili",
-        "example": "Gli smart contract su Ethereum sono altamente componibili, permettendo l'interazione tra diversi protocolli DeFi."
-      },
-      "heading": {
-        "term": "Componibile"
-      },
-      "tag": {
-        "term": "componibile"
-      },
-      "ui": {
-        "term": "Componibile"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "componibile",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "componibili"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Aggettivo invariabile per genere al singolare."
   },
   "state-trie": {
     "term": "trie di stato",

@@ -11419,7 +11419,8 @@
       "adjective": "компонований",
       "agent": null,
       "negation": "некомпонованість",
-      "compounds": null
+      "compounds": null,
+      "adjective_note": "Adjectives in Ukrainian inflect for gender in the singular; plurals are listed here for the nominative/genitive cases."
     },
     "contexts": {
       "prose": {
@@ -13320,59 +13321,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
-  },
-  "composable": {
-    "term": "компонований",
-    "aliases": [
-      "здатний до компонування"
-    ],
-    "transliteration": "komponovanyy",
-    "morphology": {
-      "noun": {
-        "singular": "компонованість"
-      },
-      "verb": {
-        "infinitive": "компонувати",
-        "participle": "компонований"
-      },
-      "adjective": "компонований",
-      "agent": null,
-      "negation": "некомпонований",
-      "compounds": {
-        "highly composable": "висококомпонований"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "компоновані",
-        "example": "Смарт-контракти в Ethereum є компоновані, що дозволяє створювати складні децентралізовані додатки."
-      },
-      "heading": {
-        "term": "Компонований"
-      },
-      "tag": {
-        "term": "компонований"
-      },
-      "ui": {
-        "term": "Компонований"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "компонований",
-      "two": "компоновані",
-      "few": "компоновані",
-      "many": "компонованих",
-      "other": "компонованих"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Adjectives in Ukrainian inflect for gender in the singular; plurals are listed here for the nominative/genitive cases."
   },
   "state-trie": {
     "term": "дерево стану",

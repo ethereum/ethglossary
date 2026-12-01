@@ -11375,7 +11375,7 @@
         "singular": "kompozycyjność"
       },
       "verb": null,
-      "adjective": "kompozycyjny",
+      "adjective": "komponowalny",
       "agent": null,
       "negation": "niekompozycyjność",
       "compounds": null
@@ -13320,52 +13320,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Proper noun combining Shanghai and Capella upgrades."
-  },
-  "composable": {
-    "term": "komponowalny",
-    "aliases": [
-      "składany"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "komponowalny",
-      "agent": null,
-      "negation": "niekomponowalny",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "komponowalne",
-        "example": "Inteligentne kontrakty w Ethereum są wysoce komponowalne."
-      },
-      "heading": {
-        "term": "Komponowalny"
-      },
-      "tag": {
-        "term": "komponowalny"
-      },
-      "ui": {
-        "term": "Komponowalny"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "komponowalny",
-      "two": "komponowalne",
-      "few": "komponowalne",
-      "many": "komponowalnych",
-      "other": "komponowalne"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "state-trie": {
     "term": "drzewo stanu",

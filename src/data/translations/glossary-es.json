@@ -11283,7 +11283,8 @@
       "adjective": "componible",
       "agent": null,
       "negation": "incomposabilidad",
-      "compounds": null
+      "compounds": null,
+      "adjective_note": "Commonly used in the Ethereum ecosystem to translate the concept of composability."
     },
     "contexts": {
       "prose": {
@@ -13160,55 +13161,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Gender is treated as feminine when referring to 'la actualización'."
-  },
-  "composable": {
-    "term": "componible",
-    "aliases": [
-      "interoperable",
-      "modular"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "componibilidad"
-      },
-      "verb": null,
-      "adjective": "componible",
-      "agent": null,
-      "negation": "incomponible",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "componible",
-        "example": "La infraestructura DeFi es altamente componible, lo que permite a los desarrolladores conectar contratos inteligentes como piezas de Lego."
-      },
-      "heading": {
-        "term": "Componible"
-      },
-      "tag": {
-        "term": "componible"
-      },
-      "ui": {
-        "term": "Componible"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "componible",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "componibles"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Commonly used in the Ethereum ecosystem to translate the concept of composability."
   },
   "state-trie": {
     "term": "trie de estado",

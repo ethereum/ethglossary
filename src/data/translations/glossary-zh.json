@@ -10091,7 +10091,7 @@
         "singular": "可组合性"
       },
       "verb": null,
-      "adjective": "可组合的",
+      "adjective": "可组合",
       "agent": null,
       "negation": "不可组合性",
       "compounds": {
@@ -11818,50 +11818,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Transliterated to Chinese characters as per script rules."
-  },
-  "composable": {
-    "term": "可组合",
-    "aliases": [
-      "可组合的"
-    ],
-    "transliteration": "kě zǔ hé",
-    "morphology": {
-      "noun": {
-        "singular": "可组合性"
-      },
-      "verb": null,
-      "adjective": "可组合",
-      "agent": null,
-      "negation": "不可组合",
-      "compounds": {
-        "highly-composable": "高度可组合"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "可组合",
-        "example": "智能合约是可组合的，开发者可以像拼接乐高积木一样构建复杂的去中心化应用。"
-      },
-      "heading": {
-        "term": "可组合性"
-      },
-      "tag": {
-        "term": "可组合"
-      },
-      "ui": {
-        "term": "可组合"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "state-trie": {
     "term": "状态树",

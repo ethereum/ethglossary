@@ -16,7 +16,8 @@ import alwaysLatinTokens from "../data/always-latin-tokens.json"
 
 interface MatchInfo {
   entryId: string
-  forms: Set<string>
+  /** Lowercased surface form -> how often it matched. */
+  forms: Map<string, number>
   count: number
 }
 
@@ -218,12 +219,12 @@ function findMatches(text: string): Map<string, MatchInfo> {
     if (entryId) {
       const existing = matches.get(entryId)
       if (existing) {
-        existing.forms.add(surfaceForm)
+        existing.forms.set(surfaceForm, (existing.forms.get(surfaceForm) ?? 0) + 1)
         existing.count++
       } else {
         matches.set(entryId, {
           entryId,
-          forms: new Set([surfaceForm]),
+          forms: new Map([[surfaceForm, 1]]),
           count: 1,
         })
       }
@@ -267,10 +268,34 @@ export async function filterForContent(
 
     const translation = translations[entryId]
 
+    // An adjective form gets its own row with the adjective translation, so
+    // "composable" never reaches the model as the noun "composability".
+    let nounCount = matchInfo.count
+    const adjective = term.forms?.adjective
+    const adjectiveCount = adjective ? matchInfo.forms.get(adjective.toLowerCase()) ?? 0 : 0
+    const adjectiveTranslation = translation?.morphology?.adjective
+    if (adjective && adjectiveCount && typeof adjectiveTranslation === "string" && adjectiveTranslation) {
+      const entry: FilteredTerm = {
+        english: adjective,
+        translation: adjectiveTranslation,
+        occurrences: adjectiveCount,
+      }
+      const ownNote = translation?.morphology?.adjective_note
+      const notes = [
+        translation?.term ? `Adjective of "${term.term}" (${translation.term}).` : "",
+        typeof ownNote === "string" ? ownNote : "",
+      ].filter(Boolean)
+      if (notes.length) entry.note = notes.join(" ")
+      results.push(entry)
+      emittedSurfacesLower.add(adjective.toLowerCase())
+      nounCount -= adjectiveCount
+      if (nounCount === 0) continue
+    }
+
     const entry: FilteredTerm = {
       english: term.term,
       translation: translation?.term ?? "",
-      occurrences: matchInfo.count,
+      occurrences: nounCount,
     }
 
     const note = translation?.notes ?? term.translation_note
@@ -278,7 +303,7 @@ export async function filterForContent(
 
     if (
       includeExamples &&
-      matchInfo.count >= 2 &&
+      nounCount >= 2 &&
       translation?.contexts?.prose?.example
     ) {
       entry.example = translation.contexts.prose.example

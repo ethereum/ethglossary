@@ -36,7 +36,7 @@ export interface GlossaryTerm {
   has_tooltip: boolean
   in_glossary: boolean
   content_occurrences: number
-  forms: { base: string; plural?: string }
+  forms: { base: string; plural?: string; adjective?: string }
   script_rule: string
   casing: string
   aliases?: Array<string | { term: string; status: string; note?: string }>
@@ -110,6 +110,12 @@ for (const [key, entry] of Object.entries(confirmedTerms)) {
   // unresolvable and stop /filter matching it in submitted content.
   if (entry.forms?.plural) {
     surfaceFormIndex.set(entry.forms.plural.toLowerCase(), key)
+  }
+
+  // The adjective is a surface form too ("composable" on "composability").
+  // /filter answers it with the language's morphology.adjective, not the noun.
+  if (entry.forms?.adjective) {
+    surfaceFormIndex.set(entry.forms.adjective.toLowerCase(), key)
   }
 
   // Index aliases (handles both object and string forms)

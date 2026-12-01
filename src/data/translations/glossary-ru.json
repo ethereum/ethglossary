@@ -11579,10 +11579,11 @@
         "singular": "композируемость"
       },
       "verb": null,
-      "adjective": "композируемый",
+      "adjective": "компонуемый",
       "agent": null,
       "negation": "некомпозируемость",
-      "compounds": null
+      "compounds": null,
+      "adjective_note": "Adjective plurals in standard nominalized Russian contexts represent genitive forms for counting."
     },
     "contexts": {
       "prose": {
@@ -13520,60 +13521,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Phonetically transliterated as required."
-  },
-  "composable": {
-    "term": "компонуемый",
-    "aliases": [
-      "собираемый",
-      "совместимый"
-    ],
-    "transliteration": "komponuyemyy",
-    "morphology": {
-      "noun": {
-        "singular": "компонуемость"
-      },
-      "verb": {
-        "infinitive": "компоновать",
-        "participle": "скомпонованный"
-      },
-      "adjective": "компонуемый",
-      "agent": null,
-      "negation": "некомпонуемый",
-      "compounds": {
-        "composable-architecture": "компонуемая архитектура"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "компонуемые",
-        "example": "Смарт-контракты в Ethereum полностью компонуемые, что позволяет создавать сложные протоколы DeFi."
-      },
-      "heading": {
-        "term": "Компонуемый"
-      },
-      "tag": {
-        "term": "компонуемый"
-      },
-      "ui": {
-        "term": "Компонуемый"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "компонуемый",
-      "two": "компонуемых",
-      "few": "компонуемых",
-      "many": "компонуемых",
-      "other": "компонуемых"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Adjective plurals in standard nominalized Russian contexts represent genitive forms for counting."
   },
   "state-trie": {
     "term": "дерево состояний",

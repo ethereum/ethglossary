@@ -11197,7 +11197,7 @@
         "singular": "ஒருங்கிணைக்கக்கூடிய தன்மை"
       },
       "verb": null,
-      "adjective": "ஒருங்கிணைக்கக்கூடிய",
+      "adjective": "தொகுக்கக்கூடிய",
       "agent": null,
       "negation": "ஒருங்கிணைக்க முடியாத தன்மை",
       "compounds": {
@@ -13176,46 +13176,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau of Shanghai and Capella upgrades."
-  },
-  "composable": {
-    "term": "தொகுக்கக்கூடிய",
-    "aliases": [
-      "ஒன்றிணைக்கக்கூடிய"
-    ],
-    "transliteration": "Thogukkakkoodiya",
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "தொகுக்கக்கூடிய",
-      "agent": null,
-      "negation": "தொகுக்கவியலாத",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "தொகுக்கக்கூடிய",
-        "example": "எத்தேரியத்தின் ஸ்மார்ட் ஒப்பந்தங்கள் தொகுக்கக்கூடிய தன்மை கொண்டவை."
-      },
-      "heading": {
-        "term": "தொகுக்கக்கூடிய"
-      },
-      "tag": {
-        "term": "தொகுக்கக்கூடிய"
-      },
-      "ui": {
-        "term": "தொகுக்கக்கூடிய"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "state-trie": {
     "term": "நிலை ட்ரை",

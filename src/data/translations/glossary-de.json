@@ -11487,12 +11487,13 @@
         "singular": "Komponierbarkeit"
       },
       "verb": null,
-      "adjective": "komponierbar",
+      "adjective": "zusammensetzbar",
       "agent": null,
       "negation": "Inkompatibilität",
       "compounds": {
         "smart-contract-composability": "Smart-Contract-Komponierbarkeit"
-      }
+      },
+      "adjective_note": "Describes the property of Composability (Zusammensetzbarkeit) in smart contract architecture."
     },
     "contexts": {
       "prose": {
@@ -13470,47 +13471,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Portmanteau of Shanghai and Capella, treated as a proper noun."
-  },
-  "composable": {
-    "term": "zusammensetzbar",
-    "aliases": [
-      "kombinierbar",
-      "komponierbar"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "zusammensetzbar",
-      "agent": null,
-      "negation": "nicht zusammensetzbar",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "zusammensetzbar",
-        "example": "Smart Contracts auf Ethereum sind hochgradig zusammensetzbar, was die Entwicklung komplexer DeFi-Protokolle erleichtert."
-      },
-      "heading": {
-        "term": "Zusammensetzbar"
-      },
-      "tag": {
-        "term": "Zusammensetzbar"
-      },
-      "ui": {
-        "term": "Zusammensetzbar"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Describes the property of Composability (Zusammensetzbarkeit) in smart contract architecture."
   },
   "state-trie": {
     "term": "Zustands-Trie",

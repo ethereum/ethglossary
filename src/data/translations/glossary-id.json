@@ -9977,10 +9977,11 @@
         "singular": "komposabilitas"
       },
       "verb": null,
-      "adjective": "komposit",
+      "adjective": "dapat disusun",
       "agent": null,
       "negation": null,
-      "compounds": null
+      "compounds": null,
+      "adjective_note": "Often translated as 'komposabel' in technical contexts, but 'dapat disusun' is the standard Indonesian equivalent."
     },
     "contexts": {
       "prose": {
@@ -11677,46 +11678,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": null
-  },
-  "composable": {
-    "term": "dapat disusun",
-    "aliases": [
-      "komposabel"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": null,
-      "verb": null,
-      "adjective": "dapat disusun",
-      "agent": null,
-      "negation": "tidak dapat disusun",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "dapat disusun",
-        "example": "Kontrak pintar di Ethereum bersifat dapat disusun, sehingga pengembang dapat membangun di atas protokol yang sudah ada."
-      },
-      "heading": {
-        "term": "Dapat Disusun"
-      },
-      "tag": {
-        "term": "dapat-disusun"
-      },
-      "ui": {
-        "term": "Dapat Disusun"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "adjective",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Often translated as 'komposabel' in technical contexts, but 'dapat disusun' is the standard Indonesian equivalent."
   },
   "state-trie": {
     "term": "trie keadaan",
