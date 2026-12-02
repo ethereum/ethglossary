@@ -3240,7 +3240,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Uses native Bengali numeral in prose/heading/tag, and Western numeral in UI per policy. Library names such as Web3.js and Web3.py stay in Latin script."
+    "notes": "Uses native Bengali numeral in prose/heading/tag, and Western numeral in UI per policy."
   },
   "solidity": {
     "term": "Solidity",

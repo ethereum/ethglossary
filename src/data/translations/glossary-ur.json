@@ -3391,7 +3391,7 @@
       }
     },
     "grammar": {
-      "gender": "masculine",
+      "gender": "feminine",
       "animacy": "inanimate",
       "part_of_speech": "proper_noun",
       "formality": "neutral"
@@ -3405,7 +3405,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Uses native Urdu numeral ۳. Library names such as Web3.js and Web3.py stay in Latin script."
+    "notes": "Uses native Urdu numeral ۳."
   },
   "solidity": {
     "term": "Solidity",
@@ -11199,7 +11199,7 @@
     "contexts": {
       "prose": {
         "term": "باہمی عمل پذیری",
-        "example": "بلاک چینز کے درمیان باہمی عمل پذیری ویب ۳ کا اہم حصہ ہے۔"
+        "example": "بلاک چینز کے درمیان باہمی عمل پذیری ویب۳ کا اہم حصہ ہے۔"
       },
       "heading": {
         "term": "باہمی عمل پذیری"
@@ -18422,7 +18422,7 @@
     "contexts": {
       "prose": {
         "term": "پاس کی",
-        "example": "ویب ۳ میں پاس کی کا استعمال سیکیورٹی کو بہتر بناتا ہے۔"
+        "example": "ویب۳ میں پاس کی کا استعمال سیکیورٹی کو بہتر بناتا ہے۔"
       },
       "heading": {
         "term": "پاس کی"
@@ -20539,7 +20539,7 @@
     "contexts": {
       "prose": {
         "term": "مربوط ترقیاتی ماحول",
-        "example": "ڈیولپرز ویب ۳ (Web3) کے اسمارٹ معاہدے لکھنے کے لیے مربوط ترقیاتی ماحول کا استعمال کرتے ہیں۔"
+        "example": "ڈیولپرز ویب۳ کے اسمارٹ معاہدے لکھنے کے لیے مربوط ترقیاتی ماحول کا استعمال کرتے ہیں۔"
       },
       "heading": {
         "term": "مربوط ترقیاتی ماحول (آئی ڈی ای)"
@@ -21242,7 +21242,7 @@
     "contexts": {
       "prose": {
         "term": "ذاتی خود مختاری",
-        "example": "ویب ۳ صارفین کو ان کے ڈیٹا پر ذاتی خود مختاری فراہم کرتا ہے۔"
+        "example": "ویب۳ صارفین کو ان کے ڈیٹا پر ذاتی خود مختاری فراہم کرتی ہے۔"
       },
       "heading": {
         "term": "ذاتی خود مختاری"

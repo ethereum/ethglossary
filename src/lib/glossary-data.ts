@@ -220,6 +220,10 @@ export const RETIRED_IDS = new Map<string, string>([["web-3-0", "web3"]])
 
 for (const [from, to] of RETIRED_IDS) {
   if (!surfaceFormIndex.has(to)) throw new Error(`retired id ${from} points at missing id ${to}`)
+  // A live entry reusing the old id would be silently shadowed by the redirect.
+  if (surfaceFormIndex.has(from)) {
+    throw new Error(`retired id ${from} is also a live id or surface form of ${surfaceFormIndex.get(from)}`)
+  }
 }
 
 export function resolveTerm(query: string): GlossaryTerm | undefined {

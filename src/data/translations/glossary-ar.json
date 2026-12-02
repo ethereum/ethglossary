@@ -3436,7 +3436,7 @@
         "singular": "ويب 3"
       },
       "verb": null,
-      "adjective": "ويب3",
+      "adjective": "ويب 3",
       "agent": null,
       "negation": null,
       "compounds": null
@@ -3462,10 +3462,17 @@
       "part_of_speech": "proper_noun",
       "formality": "neutral"
     },
-    "plurals": null,
+    "plurals": {
+      "zero": "ويب 3",
+      "one": "ويب 3",
+      "two": "ويب 3",
+      "few": "ويب 3",
+      "many": "ويب 3",
+      "other": "ويب 3"
+    },
     "source": "llm",
     "confidence": "high",
-    "notes": "Proper noun, remains invariable in plurals. Western Arabic numeral '3' is preferred in tech contexts, matching web1 and web2. Library names such as Web3.js and Web3.py stay in Latin script."
+    "notes": "Proper noun, remains invariable in plurals. Western Arabic numeral '3' is preferred in tech contexts, matching web1 and web2."
   },
   "solidity": {
     "term": "Solidity",
@@ -22486,7 +22493,7 @@
       "formality": "neutral"
     },
     "plurals": {
-      "zero": "صفر ويب 1",
+      "zero": "ويب 1",
       "one": "ويب 1",
       "two": "ويب 1",
       "few": "ويب 1",
@@ -22535,7 +22542,7 @@
       "formality": "neutral"
     },
     "plurals": {
-      "zero": "صفر ويب 2",
+      "zero": "ويب 2",
       "one": "ويب 2",
       "two": "ويب 2",
       "few": "ويب 2",

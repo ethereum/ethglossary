@@ -3418,7 +3418,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Uses the Western numeral 3 (policy section 6.1), matching web1 and web2. Library names such as Web3.js and Web3.py stay in Latin script."
+    "notes": "Uses the Western numeral 3 (policy section 6.1), matching web1 and web2."
   },
   "solidity": {
     "term": "Solidity",

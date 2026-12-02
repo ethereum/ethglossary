@@ -3448,7 +3448,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Generally undeclined in Ukrainian, treated as an indeclinable noun, matching Веб1 and Веб2. Library names such as Web3.js and Web3.py stay in Latin script."
+    "notes": "Generally undeclined in Ukrainian, treated as an indeclinable noun, matching Веб1 and Веб2."
   },
   "solidity": {
     "term": "Solidity",
