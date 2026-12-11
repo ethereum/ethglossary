@@ -7963,6 +7963,893 @@
     "confidence": "high",
     "notes": "Both 'Kryptographie' and 'Kryptografie' are correct; 'Kryptographie' is often preferred in technical literature."
   },
+  "post-quantum cryptography": {
+    "term": "Post-Quanten-Kryptographie",
+    "aliases": [
+      "Post-Quanten-Kryptografie",
+      "PQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Post-Quanten-Kryptographie"
+      },
+      "verb": null,
+      "adjective": "post-quanten",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "In German, often used as an uninflected prefix 'Post-Quanten-' or the adjective 'post-quanten'."
+    },
+    "contexts": {
+      "prose": {
+        "term": "Post-Quanten-Kryptographie",
+        "example": "Die Post-Quanten-Kryptographie soll Ethereum vor zukünftigen Angriffen durch Quantencomputer schützen."
+      },
+      "heading": {
+        "term": "Post-Quanten-Kryptographie"
+      },
+      "tag": {
+        "term": "Post-Quanten-Kryptographie"
+      },
+      "ui": {
+        "term": "Post-Quanten-Kryptographie"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches the reference entry 'Kryptographie'."
+  },
+  "quantum resistance": {
+    "term": "Quantenresistenz",
+    "aliases": [
+      "Quantensicherheit"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Quantenresistenz"
+      },
+      "verb": null,
+      "adjective": "quantenresistent",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Base form (masculine singular: quantenresistenter)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "Quantenresistenz",
+        "example": "Die Quantenresistenz des Netzwerks wird durch neue Signaturverfahren gewährleistet."
+      },
+      "heading": {
+        "term": "Quantenresistenz"
+      },
+      "tag": {
+        "term": "Quantenresistenz"
+      },
+      "ui": {
+        "term": "Quantenresistenz"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "kryptographisch relevanter Quantencomputer",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kryptographisch relevanter Quantencomputer"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kryptographisch relevanter Quantencomputer",
+        "example": "Ein kryptographisch relevanter Quantencomputer könnte heutige Signaturverfahren brechen."
+      },
+      "heading": {
+        "term": "Kryptographisch relevanter Quantencomputer"
+      },
+      "tag": {
+        "term": "Quantencomputer"
+      },
+      "ui": {
+        "term": "Kryptographisch relevanter Quantencomputer"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "kryptographisch relevanter Quantencomputer",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "kryptographisch relevante Quantencomputer"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "q-day": {
+    "term": "Q-Day",
+    "aliases": [
+      "Q-Tag"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Q-Tag"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q-Day",
+        "example": "Niemand weiß genau, wann der Q-Day eintreten wird."
+      },
+      "heading": {
+        "term": "Q-Day"
+      },
+      "tag": {
+        "term": "Q-Day"
+      },
+      "ui": {
+        "term": "Q-Day"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "In German writing the established form is the English 'Q-Day' (Latin, masculine: der Q-Day); 'Q-Tag' is a rare calque."
+  },
+  "harvest now, decrypt later": {
+    "term": "jetzt sammeln, später entschlüsseln",
+    "aliases": [
+      "Harvest Now, Decrypt Later",
+      "HNDL",
+      "SNDL"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "jetzt sammeln, später entschlüsseln"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "jetzt sammeln, später entschlüsseln",
+        "example": "Der Ansatz 'jetzt sammeln, später entschlüsseln' stellt eine langfristige Bedrohung für verschlüsselte Daten dar."
+      },
+      "heading": {
+        "term": "Jetzt sammeln, später entschlüsseln"
+      },
+      "tag": {
+        "term": "Sicherheit"
+      },
+      "ui": {
+        "term": "Jetzt sammeln, später entschlüsseln"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "Translated as a natural phrase, though the English acronyms are widely used."
+  },
+  "shor's algorithm": {
+    "term": "Shor-Algorithmus",
+    "aliases": [
+      "Shors Algorithmus"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Shor-Algorithmus"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Shor-Algorithmus",
+        "example": "Der Shor-Algorithmus kann elliptische Kurven effizient brechen."
+      },
+      "heading": {
+        "term": "Shor-Algorithmus"
+      },
+      "tag": {
+        "term": "Algorithmus"
+      },
+      "ui": {
+        "term": "Shor-Algorithmus"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Shor-Algorithmus",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Shor-Algorithmen"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Compound noun is standard in German technical writing."
+  },
+  "grover's algorithm": {
+    "term": "Grover-Algorithmus",
+    "aliases": [
+      "Grovers Algorithmus"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Grover-Algorithmus"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Grover-Algorithmus",
+        "example": "Der Grover-Algorithmus schwächt Hashfunktionen, bricht sie aber nicht vollständig."
+      },
+      "heading": {
+        "term": "Grover-Algorithmus"
+      },
+      "tag": {
+        "term": "Algorithmus"
+      },
+      "ui": {
+        "term": "Grover-Algorithmus"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Grover-Algorithmus",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Grover-Algorithmen"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographic agility": {
+    "term": "kryptographische Agilität",
+    "aliases": [
+      "Krypto-Agilität"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kryptographische Agilität"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kryptographische Agilität",
+        "example": "Kryptographische Agilität erlaubt es Ethereum, bei Bedarf auf neue Signaturverfahren umzusteigen."
+      },
+      "heading": {
+        "term": "Kryptographische Agilität"
+      },
+      "tag": {
+        "term": "Agilität"
+      },
+      "ui": {
+        "term": "Kryptographische Agilität"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "hash-based signature": {
+    "term": "hashbasierte Signatur",
+    "aliases": [
+      "Hash-basierte Signatur"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "hashbasierte Signatur"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "hashbasierte Signatur",
+        "example": "Eine hashbasierte Signatur gilt als quantenresistent."
+      },
+      "heading": {
+        "term": "Hashbasierte Signatur"
+      },
+      "tag": {
+        "term": "Signatur"
+      },
+      "ui": {
+        "term": "Hashbasierte Signatur"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "hashbasierte Signatur",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "hashbasierte Signaturen"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "one-time signature": {
+    "term": "Einmalsignatur",
+    "aliases": [
+      "One-Time-Signatur",
+      "OTS"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Einmalsignatur"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Einmalsignatur",
+        "example": "Bei einer Einmalsignatur darf jeder Schlüssel nur für eine einzige Nachricht verwendet werden."
+      },
+      "heading": {
+        "term": "Einmalsignatur"
+      },
+      "tag": {
+        "term": "Signatur"
+      },
+      "ui": {
+        "term": "Einmalsignatur"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Einmalsignatur",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Einmalsignaturen"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "lattice-based cryptography": {
+    "term": "gitterbasierte Kryptographie",
+    "aliases": [
+      "Gitter-basierte Kryptographie"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "gitterbasierte Kryptographie"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "gitterbasierte Kryptographie",
+        "example": "Die gitterbasierte Kryptographie ist ein wichtiger Ansatz für Post-Quanten-Standards."
+      },
+      "heading": {
+        "term": "Gitterbasierte Kryptographie"
+      },
+      "tag": {
+        "term": "Kryptographie"
+      },
+      "ui": {
+        "term": "Gitterbasierte Kryptographie"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "signature aggregation": {
+    "term": "Signaturaggregation",
+    "aliases": [
+      "Signatur-Aggregation"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Signaturaggregation"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Signaturaggregation",
+        "example": "Die Signaturaggregation reduziert die Datenmenge, die von Validatoren verarbeitet werden muss."
+      },
+      "heading": {
+        "term": "Signaturaggregation"
+      },
+      "tag": {
+        "term": "Aggregation"
+      },
+      "ui": {
+        "term": "Signaturaggregation"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Signaturaggregation",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Signaturaggregationen"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [
+      "eXtended Merkle Signature Scheme"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "Ethereum erwägt XMSS für zukünftige Validator-Signaturen."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [
+      "Dilithium",
+      "CRYSTALS-Dilithium"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST hat ML-DSA als Standard für digitale Signaturen veröffentlicht."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [
+      "FN-DSA"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon bietet kleinere Signaturen als andere gitterbasierte Verfahren."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [
+      "Poseidon2"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon ist eine Hashfunktion, die für Zero-Knowledge-Beweise optimiert wurde."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "Eine zkVM ermöglicht es, die korrekte Ausführung eines Programms kryptographisch zu beweisen."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "zkVM",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "zkVMs"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin. Feminine gender derived from 'Machine' (Maschine)."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "Das Projekt leanSig entwickelt hashbasierte Signaturen für Ethereum-Validatoren."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin, exact casing."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "Die leanVM soll Post-Quanten-Signaturen effizient aggregieren."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "leanVM",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "leanVMs"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin, exact casing."
+  },
+  "lean ethereum": {
+    "term": "Lean Ethereum",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Lean Ethereum"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean Ethereum",
+        "example": "Lean Ethereum ist ein Forschungsprogramm zur Neugestaltung der Ethereum-Schichten."
+      },
+      "heading": {
+        "term": "Lean Ethereum"
+      },
+      "tag": {
+        "term": "Lean Ethereum"
+      },
+      "ui": {
+        "term": "Lean Ethereum"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translate rule, but 'Lean' is kept as part of the proper name."
+  },
   "bytecode": {
     "term": "Bytecode",
     "aliases": [],

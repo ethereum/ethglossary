@@ -7621,6 +7621,842 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "پوسٹ کوانٹم علمِ تشفیر",
+    "aliases": [
+      "پوسٹ کوانٹم کرپٹوگرافی"
+    ],
+    "transliteration": "post-quantum ilm-e-tasheer",
+    "morphology": {
+      "noun": {
+        "singular": "پوسٹ کوانٹم علمِ تشفیر"
+      },
+      "verb": null,
+      "adjective": "پوسٹ کوانٹم",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Used as an uninflected prefix/adjective."
+    },
+    "contexts": {
+      "prose": {
+        "term": "پوسٹ کوانٹم علمِ تشفیر",
+        "example": "پوسٹ کوانٹم علمِ تشفیر کوانٹم کمپیوٹرز کے حملوں سے محفوظ رہنے کے لیے ڈیزائن کی گئی ہے۔"
+      },
+      "heading": {
+        "term": "پوسٹ کوانٹم علمِ تشفیر"
+      },
+      "tag": {
+        "term": "پوسٹ کوانٹم علمِ تشفیر"
+      },
+      "ui": {
+        "term": "پوسٹ کوانٹم علمِ تشفیر"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Uses the established term for cryptography from the reference."
+  },
+  "quantum resistance": {
+    "term": "کوانٹم مزاحمت",
+    "aliases": [],
+    "transliteration": "quantum muzahmat",
+    "morphology": {
+      "noun": {
+        "singular": "کوانٹم مزاحمت"
+      },
+      "verb": null,
+      "adjective": "کوانٹم مزاحم",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Masculine singular base form."
+    },
+    "contexts": {
+      "prose": {
+        "term": "کوانٹم مزاحمت",
+        "example": "سمجھا جاتا ہے کہ ہیش پر مبنی دستخط کوانٹم مزاحمت رکھتے ہیں۔"
+      },
+      "heading": {
+        "term": "کوانٹم مزاحمت"
+      },
+      "tag": {
+        "term": "کوانٹم مزاحمت"
+      },
+      "ui": {
+        "term": "کوانٹم مزاحمت"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹر",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "tashfeer todne ke qabil quantum computer",
+    "morphology": {
+      "noun": {
+        "singular": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹر"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹر",
+        "example": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹر موجودہ پبلک کی کرپٹوگرافی کو توڑ سکتا ہے۔"
+      },
+      "heading": {
+        "term": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹر"
+      },
+      "tag": {
+        "term": "کوانٹم کمپیوٹر"
+      },
+      "ui": {
+        "term": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹر"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹر",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹرز"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Descriptive rendering: 'متعلقہ' would read as merely 'related to cryptography'; the term means able to break cryptography in practice."
+  },
+  "q-day": {
+    "term": "Q-دن",
+    "aliases": [],
+    "transliteration": "Q-din",
+    "morphology": {
+      "noun": {
+        "singular": "Q-دن"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q-دن",
+        "example": "کوئی نہیں جانتا کہ Q-دن کب آئے گا۔"
+      },
+      "heading": {
+        "term": "Q-دن"
+      },
+      "tag": {
+        "term": "Q-دن"
+      },
+      "ui": {
+        "term": "Q-دن"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Q' in Latin script as instructed."
+  },
+  "harvest now, decrypt later": {
+    "term": "ابھی جمع کریں، بعد میں ڈکرپٹ کریں",
+    "aliases": [
+      "HNDL"
+    ],
+    "transliteration": "abhi jama karein, baad mein decrypt karein",
+    "morphology": {
+      "noun": {
+        "singular": "ابھی جمع کریں، بعد میں ڈکرپٹ کریں"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ابھی جمع کریں، بعد میں ڈکرپٹ کریں",
+        "example": "حملہ آور ابھی جمع کریں، بعد میں ڈکرپٹ کریں کی حکمت عملی استعمال کر سکتے ہیں۔"
+      },
+      "heading": {
+        "term": "ابھی جمع کریں، بعد میں ڈکرپٹ کریں"
+      },
+      "tag": {
+        "term": "ابھی جمع کریں، بعد میں ڈکرپٹ کریں"
+      },
+      "ui": {
+        "term": "ابھی جمع کریں، بعد میں ڈکرپٹ کریں"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a natural two-part phrase."
+  },
+  "shor's algorithm": {
+    "term": "شور کا الگورتھم",
+    "aliases": [],
+    "transliteration": "Shor ka algorithm",
+    "morphology": {
+      "noun": {
+        "singular": "شور کا الگورتھم"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "شور کا الگورتھم",
+        "example": "شور کا الگورتھم موجودہ بیضوی منحنی کرپٹوگرافی کو توڑنے کی صلاحیت رکھتا ہے۔"
+      },
+      "heading": {
+        "term": "شور کا الگورتھم"
+      },
+      "tag": {
+        "term": "شور کا الگورتھم"
+      },
+      "ui": {
+        "term": "شور کا الگورتھم"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated person name per rules."
+  },
+  "grover's algorithm": {
+    "term": "گروور کا الگورتھم",
+    "aliases": [],
+    "transliteration": "Grover ka algorithm",
+    "morphology": {
+      "noun": {
+        "singular": "گروور کا الگورتھم"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "گروور کا الگورتھم",
+        "example": "گروور کا الگورتھم ہیش فنکشنز کو کمزور کرتا ہے لیکن انہیں مکمل طور پر نہیں توڑتا۔"
+      },
+      "heading": {
+        "term": "گروور کا الگورتھم"
+      },
+      "tag": {
+        "term": "گروور کا الگورتھم"
+      },
+      "ui": {
+        "term": "گروور کا الگورتھم"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated person name per rules."
+  },
+  "cryptographic agility": {
+    "term": "تشفیری لچک",
+    "aliases": [
+      "تشفیری چابک دستی"
+    ],
+    "transliteration": "tashfeeri lachak",
+    "morphology": {
+      "noun": {
+        "singular": "تشفیری لچک"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "تشفیری لچک",
+        "example": "ایتھیریم کو پوسٹ کوانٹم دور میں جانے کے لیے تشفیری لچک کی ضرورت ہے۔"
+      },
+      "heading": {
+        "term": "تشفیری لچک"
+      },
+      "tag": {
+        "term": "تشفیری لچک"
+      },
+      "ui": {
+        "term": "تشفیری لچک"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated to convey flexibility/agility in swapping algorithms."
+  },
+  "hash-based signature": {
+    "term": "ہیش پر مبنی دستخط",
+    "aliases": [],
+    "transliteration": "hash par mabni dastakhat",
+    "morphology": {
+      "noun": {
+        "singular": "ہیش پر مبنی دستخط"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ہیش پر مبنی دستخط",
+        "example": "ہیش پر مبنی دستخط پوسٹ کوانٹم ایتھیریم کے لیے ایک مضبوط امیدوار ہیں۔"
+      },
+      "heading": {
+        "term": "ہیش پر مبنی دستخط"
+      },
+      "tag": {
+        "term": "ہیش پر مبنی دستخط"
+      },
+      "ui": {
+        "term": "ہیش پر مبنی دستخط"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ہیش پر مبنی دستخط",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ہیش پر مبنی دستخط"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reuses 'hash' and 'signature' from reference entries."
+  },
+  "one-time signature": {
+    "term": "ایک بار کا دستخط",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "ek baar ka dastakhat",
+    "morphology": {
+      "noun": {
+        "singular": "ایک بار کا دستخط"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ایک بار کا دستخط",
+        "example": "ایک بار کا دستخط صرف ایک پیغام کو محفوظ طریقے سے سائن کرنے کے لیے استعمال ہوتا ہے۔"
+      },
+      "heading": {
+        "term": "ایک بار کا دستخط"
+      },
+      "tag": {
+        "term": "ایک بار کا دستخط"
+      },
+      "ui": {
+        "term": "ایک بار کا دستخط"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ایک بار کا دستخط",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ایک بار کے دستخط"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "lattice-based cryptography": {
+    "term": "لیٹس پر مبنی علمِ تشفیر",
+    "aliases": [],
+    "transliteration": "lattice par mabni ilm-e-tasheer",
+    "morphology": {
+      "noun": {
+        "singular": "لیٹس پر مبنی علمِ تشفیر"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "لیٹس پر مبنی علمِ تشفیر",
+        "example": "ML-DSA لیٹس پر مبنی علمِ تشفیر کی ایک مثال ہے۔"
+      },
+      "heading": {
+        "term": "لیٹس پر مبنی علمِ تشفیر"
+      },
+      "tag": {
+        "term": "لیٹس پر مبنی علمِ تشفیر"
+      },
+      "ui": {
+        "term": "لیٹس پر مبنی علمِ تشفیر"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Lattice is transliterated as it is standard in Urdu math/CS contexts."
+  },
+  "signature aggregation": {
+    "term": "دستخطوں کا اجتماع",
+    "aliases": [],
+    "transliteration": "dastakhaton ka ijtima",
+    "morphology": {
+      "noun": {
+        "singular": "دستخطوں کا اجتماع"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "دستخطوں کا اجتماع",
+        "example": "ایتھیریم کا کنسینسس لیئر BLS دستخطوں کا اجتماع استعمال کرتا ہے۔"
+      },
+      "heading": {
+        "term": "دستخطوں کا اجتماع"
+      },
+      "tag": {
+        "term": "دستخطوں کا اجتماع"
+      },
+      "ui": {
+        "term": "دستخطوں کا اجتماع"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "ایتھیریم کے مجوزہ ویلیڈیٹر دستخط XMSS پر مبنی ہیں۔"
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin"
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "نسٹ نے ML-DSA کو ڈیجیٹل دستخطوں کے معیار کے طور پر شائع کیا ہے۔"
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin"
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon ایک کمپیکٹ لیٹس پر مبنی دستخطی اسکیم ہے۔"
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin"
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon ہیش فنکشنز کا ایک خاندان ہے جو زیرو نالج پروفز کے لیے موزوں ہے۔"
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin"
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "ایک zkVM پروگرام کے درست چلنے کا ثبوت فراہم کرتا ہے۔"
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "zkVM",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "zkVMs"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin"
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "leanSig ایتھیریم ویلیڈیٹرز کے لیے تیار کی جانے والی ایک دستخطی اسکیم ہے۔"
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin"
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "leanVM پوسٹ کوانٹم دستخطوں کو جمع کرنے کے لیے بنایا جا رہا ہے۔"
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin"
+  },
+  "lean ethereum": {
+    "term": "Lean ایتھیریم",
+    "aliases": [],
+    "transliteration": "Lean Ethereum",
+    "morphology": {
+      "noun": {
+        "singular": "Lean ایتھیریم"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean ایتھیریم",
+        "example": "Lean ایتھیریم کا مقصد نیٹ ورک کو پوسٹ کوانٹم سیکیورٹی فراہم کرنا ہے۔"
+      },
+      "heading": {
+        "term": "Lean ایتھیریم"
+      },
+      "tag": {
+        "term": "Lean ایتھیریم"
+      },
+      "ui": {
+        "term": "Lean ایتھیریم"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Lean' in Latin and uses the established transliteration for Ethereum."
+  },
   "bytecode": {
     "term": "بائٹ کوڈ",
     "aliases": [

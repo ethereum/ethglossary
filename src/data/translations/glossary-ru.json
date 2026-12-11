@@ -7969,6 +7969,852 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "постквантовая криптография",
+    "aliases": [
+      "PQC"
+    ],
+    "transliteration": "postkvantovaya kriptografiya",
+    "morphology": {
+      "noun": {
+        "singular": "постквантовая криптография"
+      },
+      "verb": null,
+      "adjective": "постквантовый",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Masculine singular nominative form."
+    },
+    "contexts": {
+      "prose": {
+        "term": "постквантовая криптография",
+        "example": "Постквантовая криптография разрабатывается для защиты данных от атак с использованием мощных квантовых компьютеров."
+      },
+      "heading": {
+        "term": "Постквантовая криптография"
+      },
+      "tag": {
+        "term": "постквантовая криптография"
+      },
+      "ui": {
+        "term": "Постквантовая криптография"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard established term in Russian cryptography."
+  },
+  "quantum resistance": {
+    "term": "квантовая устойчивость",
+    "aliases": [
+      "квантовая защищенность"
+    ],
+    "transliteration": "kvantovaya ustoychivost'",
+    "morphology": {
+      "noun": {
+        "singular": "квантовая устойчивость"
+      },
+      "verb": null,
+      "adjective": "квантово-устойчивый",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Masculine singular nominative form."
+    },
+    "contexts": {
+      "prose": {
+        "term": "квантовая устойчивость",
+        "example": "Квантовая устойчивость означает, что безопасность алгоритма не опирается на задачи, которые эффективно решает алгоритм Шора."
+      },
+      "heading": {
+        "term": "Квантовая устойчивость"
+      },
+      "tag": {
+        "term": "квантовая устойчивость"
+      },
+      "ui": {
+        "term": "Квантовая устойчивость"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translates the concept of resistance to quantum attacks."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "криптографически значимый квантовый компьютер",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "kriptograficheski znachimyy kvantovyy komp'yuter",
+    "morphology": {
+      "noun": {
+        "singular": "криптографически значимый квантовый компьютер"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "криптографически значимый квантовый компьютер",
+        "example": "Пока не существует криптографически значимого квантового компьютера, способного взломать современные подписи."
+      },
+      "heading": {
+        "term": "Криптографически значимый квантовый компьютер"
+      },
+      "tag": {
+        "term": "квантовый компьютер"
+      },
+      "ui": {
+        "term": "Криптографически значимый квантовый компьютер"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "криптографически значимый квантовый компьютер",
+      "few": "криптографически значимых квантовых компьютера",
+      "many": "криптографически значимых квантовых компьютеров",
+      "other": "криптографически значимых квантовых компьютеров"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Direct translation of the established technical phrase."
+  },
+  "q-day": {
+    "term": "Q-день",
+    "aliases": [
+      "Q-day"
+    ],
+    "transliteration": "Q-den'",
+    "morphology": {
+      "noun": {
+        "singular": "Q-день"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q-день",
+        "example": "Никто точно не знает, когда наступит Q-день."
+      },
+      "heading": {
+        "term": "Q-день"
+      },
+      "tag": {
+        "term": "Q-день"
+      },
+      "ui": {
+        "term": "Q-день"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Q-день",
+      "few": "Q-дня",
+      "many": "Q-дней",
+      "other": "Q-дней"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Q' in Latin script as requested."
+  },
+  "harvest now, decrypt later": {
+    "term": "собрать сейчас, расшифровать позже",
+    "aliases": [
+      "HNDL",
+      "SNDL",
+      "сохранить сейчас, расшифровать позже"
+    ],
+    "transliteration": "sobrat' seychas, rasshifrovat' pozhe",
+    "morphology": {
+      "noun": {
+        "singular": "собрать сейчас, расшифровать позже"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "собрать сейчас, расшифровать позже",
+        "example": "Стратегия «собрать сейчас, расшифровать позже» представляет серьезную угрозу для долгосрочной конфиденциальности."
+      },
+      "heading": {
+        "term": "Собрать сейчас, расшифровать позже"
+      },
+      "tag": {
+        "term": "угрозы"
+      },
+      "ui": {
+        "term": "Собрать сейчас, расшифровать позже"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a natural two-part phrase."
+  },
+  "shor's algorithm": {
+    "term": "алгоритм Шора",
+    "aliases": [],
+    "transliteration": "algoritm Shora",
+    "morphology": {
+      "noun": {
+        "singular": "алгоритм Шора"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "алгоритм Шора",
+        "example": "Алгоритм Шора способен эффективно факторизовать большие целые числа."
+      },
+      "heading": {
+        "term": "Алгоритм Шора"
+      },
+      "tag": {
+        "term": "алгоритм Шора"
+      },
+      "ui": {
+        "term": "Алгоритм Шора"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard Russian term for Shor's algorithm."
+  },
+  "grover's algorithm": {
+    "term": "алгоритм Гровера",
+    "aliases": [],
+    "transliteration": "algoritm Grovera",
+    "morphology": {
+      "noun": {
+        "singular": "алгоритм Гровера"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "алгоритм Гровера",
+        "example": "Алгоритм Гровера ослабляет симметричные шифры, но не ломает их полностью."
+      },
+      "heading": {
+        "term": "Алгоритм Гровера"
+      },
+      "tag": {
+        "term": "алгоритм Гровера"
+      },
+      "ui": {
+        "term": "Алгоритм Гровера"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard Russian term for Grover's algorithm."
+  },
+  "cryptographic agility": {
+    "term": "криптографическая гибкость",
+    "aliases": [
+      "криптогибкость",
+      "crypto-agility"
+    ],
+    "transliteration": "kriptograficheskaya gibkost'",
+    "morphology": {
+      "noun": {
+        "singular": "криптографическая гибкость"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "криптографическая гибкость",
+        "example": "Криптографическая гибкость позволяет сети Ethereum безопасно переходить на новые алгоритмы подписи."
+      },
+      "heading": {
+        "term": "Криптографическая гибкость"
+      },
+      "tag": {
+        "term": "криптографическая гибкость"
+      },
+      "ui": {
+        "term": "Криптографическая гибкость"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation for cryptographic agility."
+  },
+  "hash-based signature": {
+    "term": "подпись на основе хеша",
+    "aliases": [
+      "хеш-подпись",
+      "подпись на основе хеш-функции"
+    ],
+    "transliteration": "podpis' na osnove khesha",
+    "morphology": {
+      "noun": {
+        "singular": "подпись на основе хеша"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "подпись на основе хеша",
+        "example": "Подпись на основе хеша считается одним из главных кандидатов для постквантового Ethereum."
+      },
+      "heading": {
+        "term": "Подпись на основе хеша"
+      },
+      "tag": {
+        "term": "подпись"
+      },
+      "ui": {
+        "term": "Подпись на основе хеша"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "подпись на основе хеша",
+      "few": "подписи на основе хеша",
+      "many": "подписей на основе хеша",
+      "other": "подписей на основе хеша"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reuses the established terms 'подпись' and 'хеш'."
+  },
+  "one-time signature": {
+    "term": "одноразовая подпись",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "odnorazovaya podpis'",
+    "morphology": {
+      "noun": {
+        "singular": "одноразовая подпись"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "одноразовая подпись",
+        "example": "Каждая одноразовая подпись может безопасно использоваться только для одного сообщения."
+      },
+      "heading": {
+        "term": "Одноразовая подпись"
+      },
+      "tag": {
+        "term": "подпись"
+      },
+      "ui": {
+        "term": "Одноразовая подпись"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "одноразовая подпись",
+      "few": "одноразовые подписи",
+      "many": "одноразовых подписей",
+      "other": "одноразовых подписей"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation for OTS."
+  },
+  "lattice-based cryptography": {
+    "term": "криптография на решетках",
+    "aliases": [
+      "криптография на основе решеток"
+    ],
+    "transliteration": "kriptografiya na reshetkakh",
+    "morphology": {
+      "noun": {
+        "singular": "криптография на решетках"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "криптография на решетках",
+        "example": "Криптография на решетках опирается на сложные математические задачи, которые трудно решить даже квантовым компьютерам."
+      },
+      "heading": {
+        "term": "Криптография на решетках"
+      },
+      "tag": {
+        "term": "криптография"
+      },
+      "ui": {
+        "term": "Криптография на решетках"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard mathematical term 'решетка' is used."
+  },
+  "signature aggregation": {
+    "term": "агрегирование подписей",
+    "aliases": [
+      "агрегация подписей"
+    ],
+    "transliteration": "agregirovaniye podpisey",
+    "morphology": {
+      "noun": {
+        "singular": "агрегирование подписей"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "агрегирование подписей",
+        "example": "Агрегирование подписей позволяет объединить множество подписей валидаторов в одну."
+      },
+      "heading": {
+        "term": "Агрегирование подписей"
+      },
+      "tag": {
+        "term": "агрегирование"
+      },
+      "ui": {
+        "term": "Агрегирование подписей"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard term for aggregation in cryptography."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "Схема XMSS позволяет подписывать ограниченное количество сообщений."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per script_rule."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "Стандарт ML-DSA был опубликован NIST в 2024 году."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per script_rule."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Схема Falcon генерирует подписи меньшего размера по сравнению с ML-DSA."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per script_rule."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Семейство хеш-функций Poseidon оптимизировано для систем доказательств с нулевым разглашением."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per script_rule."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "Использование zkVM позволяет доказать правильность выполнения программы без ее повторного запуска."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per script_rule."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "Проект leanSig разрабатывает схему подписи на основе хеша для валидаторов."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per script_rule."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "Минималистичная leanVM создается для агрегирования постквантовых подписей."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per script_rule."
+  },
+  "lean ethereum": {
+    "term": "Lean Ethereum",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Lean Ethereum"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean Ethereum",
+        "example": "Программа Lean Ethereum направлена на реорганизацию уровней консенсуса и исполнения."
+      },
+      "heading": {
+        "term": "Lean Ethereum"
+      },
+      "tag": {
+        "term": "Lean Ethereum"
+      },
+      "ui": {
+        "term": "Lean Ethereum"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin as 'Lean' is part of the program name and 'Ethereum' is standardly kept in Latin in such compounds."
+  },
   "bytecode": {
     "term": "байт-код",
     "aliases": [

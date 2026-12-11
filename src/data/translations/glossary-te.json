@@ -7571,6 +7571,834 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "పోస్ట్-క్వాంటమ్ గూఢలిపి శాస్త్రం",
+    "aliases": [
+      "PQC"
+    ],
+    "transliteration": "pōsṭ-kvāṇṭam gūḍhalipi śāstraṁ",
+    "morphology": {
+      "noun": {
+        "singular": "పోస్ట్-క్వాంటమ్ గూఢలిపి శాస్త్రం"
+      },
+      "verb": null,
+      "adjective": "పోస్ట్-క్వాంటమ్",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Telugu does not inflect adjectives for gender in this context."
+    },
+    "contexts": {
+      "prose": {
+        "term": "పోస్ట్-క్వాంటమ్ గూఢలిపి శాస్త్రం",
+        "example": "భవిష్యత్తులో క్వాంటమ్ కంప్యూటర్ల దాడుల నుండి రక్షించడానికి పోస్ట్-క్వాంటమ్ గూఢలిపి శాస్త్రం అవసరం."
+      },
+      "heading": {
+        "term": "పోస్ట్-క్వాంటమ్ గూఢలిపి శాస్త్రం"
+      },
+      "tag": {
+        "term": "పోస్ట్-క్వాంటమ్ గూఢలిపి శాస్త్రం"
+      },
+      "ui": {
+        "term": "పోస్ట్-క్వాంటమ్ గూఢలిపి శాస్త్రం"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated using the established term for cryptography."
+  },
+  "quantum resistance": {
+    "term": "క్వాంటమ్ నిరోధకత",
+    "aliases": [],
+    "transliteration": "kvāṇṭam nirōdhakata",
+    "morphology": {
+      "noun": {
+        "singular": "క్వాంటమ్ నిరోధకత"
+      },
+      "verb": null,
+      "adjective": "క్వాంటమ్-నిరోధక",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Telugu does not inflect adjectives for gender in this context."
+    },
+    "contexts": {
+      "prose": {
+        "term": "క్వాంటమ్ నిరోధకత",
+        "example": "కొత్త సంతకం పథకాలు క్వాంటమ్ నిరోధకతను అందిస్తాయి."
+      },
+      "heading": {
+        "term": "క్వాంటమ్ నిరోధకత"
+      },
+      "tag": {
+        "term": "క్వాంటమ్ నిరోధకత"
+      },
+      "ui": {
+        "term": "క్వాంటమ్ నిరోధకత"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as resistance."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "gūḍhalipini chēdin̄cagala kvāṇṭam kampyūṭar",
+    "morphology": {
+      "noun": {
+        "singular": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్",
+        "example": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్ ప్రస్తుత పబ్లిక్-కీ గూఢలిపి శాస్త్రాన్ని విచ్ఛిన్నం చేయగలదు."
+      },
+      "heading": {
+        "term": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్"
+      },
+      "tag": {
+        "term": "క్వాంటమ్ కంప్యూటర్"
+      },
+      "ui": {
+        "term": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్లు"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Descriptive rendering: 'సంబంధిత' would read as merely 'related to cryptography'; the term means able to break cryptography in practice."
+  },
+  "q-day": {
+    "term": "Q-రోజు",
+    "aliases": [],
+    "transliteration": "Q-rōju",
+    "morphology": {
+      "noun": {
+        "singular": "Q-రోజు"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q-రోజు",
+        "example": "Q-రోజు ఎప్పుడు వస్తుందో ఎవరికీ తెలియదు."
+      },
+      "heading": {
+        "term": "Q-రోజు"
+      },
+      "tag": {
+        "term": "Q-రోజు"
+      },
+      "ui": {
+        "term": "Q-రోజు"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept 'Q' in Latin script."
+  },
+  "harvest now, decrypt later": {
+    "term": "ఇప్పుడు సేకరించండి, తర్వాత డీక్రిప్ట్ చేయండి",
+    "aliases": [
+      "HNDL"
+    ],
+    "transliteration": "ippuḍu sēkarin̄caṇḍi, tarvāta ḍīkripṭ cēyaṇḍi",
+    "morphology": {
+      "noun": {
+        "singular": "ఇప్పుడు సేకరించండి, తర్వాత డీక్రిప్ట్ చేయండి"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ఇప్పుడు సేకరించండి, తర్వాత డీక్రిప్ట్ చేయండి",
+        "example": "ఇప్పుడు సేకరించండి, తర్వాత డీక్రిప్ట్ చేయండి అనే దాడి నుండి రక్షించడానికి కొత్త పద్ధతులు అవసరం."
+      },
+      "heading": {
+        "term": "ఇప్పుడు సేకరించండి, తర్వాత డీక్రిప్ట్ చేయండి"
+      },
+      "tag": {
+        "term": "ఇప్పుడు సేకరించండి, తర్వాత డీక్రిప్ట్ చేయండి"
+      },
+      "ui": {
+        "term": "ఇప్పుడు సేకరించండి, తర్వాత డీక్రిప్ట్ చేయండి"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a natural two-part phrase."
+  },
+  "shor's algorithm": {
+    "term": "షోర్ అల్గారిథమ్",
+    "aliases": [],
+    "transliteration": "ṣōr algāritham",
+    "morphology": {
+      "noun": {
+        "singular": "షోర్ అల్గారిథమ్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "షోర్ అల్గారిథమ్",
+        "example": "షోర్ అల్గారిథమ్ RSA మరియు ఎలిప్టిక్ కర్వ్ గూఢలిపి శాస్త్రాన్ని విచ్ఛిన్నం చేయగలదు."
+      },
+      "heading": {
+        "term": "షోర్ అల్గారిథమ్"
+      },
+      "tag": {
+        "term": "షోర్ అల్గారిథమ్"
+      },
+      "ui": {
+        "term": "షోర్ అల్గారిథమ్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated person name."
+  },
+  "grover's algorithm": {
+    "term": "గ్రోవర్ అల్గారిథమ్",
+    "aliases": [],
+    "transliteration": "grōvar algāritham",
+    "morphology": {
+      "noun": {
+        "singular": "గ్రోవర్ అల్గారిథమ్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "గ్రోవర్ అల్గారిథమ్",
+        "example": "గ్రోవర్ అల్గారిథమ్ హాష్ ఫంక్షన్ల భద్రతను తగ్గిస్తుంది."
+      },
+      "heading": {
+        "term": "గ్రోవర్ అల్గారిథమ్"
+      },
+      "tag": {
+        "term": "గ్రోవర్ అల్గారిథమ్"
+      },
+      "ui": {
+        "term": "గ్రోవర్ అల్గారిథమ్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated person name."
+  },
+  "cryptographic agility": {
+    "term": "గూఢలిపి చురుకుదనం",
+    "aliases": [],
+    "transliteration": "gūḍhalipi curukudanaṁ",
+    "morphology": {
+      "noun": {
+        "singular": "గూఢలిపి చురుకుదనం"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "గూఢలిపి చురుకుదనం",
+        "example": "ఎథీరియం భవిష్యత్తులో గూఢలిపి చురుకుదనం కలిగి ఉండాలి."
+      },
+      "heading": {
+        "term": "గూఢలిపి చురుకుదనం"
+      },
+      "tag": {
+        "term": "గూఢలిపి చురుకుదనం"
+      },
+      "ui": {
+        "term": "గూఢలిపి చురుకుదనం"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated agility as చురుకుదనం."
+  },
+  "hash-based signature": {
+    "term": "హాష్-ఆధారిత సంతకం",
+    "aliases": [],
+    "transliteration": "hāṣ-ādhārita santakaṁ",
+    "morphology": {
+      "noun": {
+        "singular": "హాష్-ఆధారిత సంతకం"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "హాష్-ఆధారిత సంతకం",
+        "example": "హాష్-ఆధారిత సంతకం క్వాంటమ్ కంప్యూటర్ల దాడులను తట్టుకోగలదు."
+      },
+      "heading": {
+        "term": "హాష్-ఆధారిత సంతకం"
+      },
+      "tag": {
+        "term": "హాష్-ఆధారిత సంతకం"
+      },
+      "ui": {
+        "term": "హాష్-ఆధారిత సంతకం"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "హాష్-ఆధారిత సంతకం",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "హాష్-ఆధారిత సంతకాలు"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reused existing terms for hash and signature."
+  },
+  "one-time signature": {
+    "term": "వన్-టైమ్ సంతకం",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "van-ṭaim santakaṁ",
+    "morphology": {
+      "noun": {
+        "singular": "వన్-టైమ్ సంతకం"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "వన్-టైమ్ సంతకం",
+        "example": "వన్-టైమ్ సంతకం పథకంలో ప్రతి కీ జత ఒక సందేశాన్ని మాత్రమే సురక్షితంగా సంతకం చేయగలదు."
+      },
+      "heading": {
+        "term": "వన్-టైమ్ సంతకం"
+      },
+      "tag": {
+        "term": "వన్-టైమ్ సంతకం"
+      },
+      "ui": {
+        "term": "వన్-టైమ్ సంతకం"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "వన్-టైమ్ సంతకం",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "వన్-టైమ్ సంతకాలు"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated one-time and reused signature."
+  },
+  "lattice-based cryptography": {
+    "term": "లాటిస్-ఆధారిత గూఢలిపి శాస్త్రం",
+    "aliases": [],
+    "transliteration": "lāṭis-ādhārita gūḍhalipi śāstraṁ",
+    "morphology": {
+      "noun": {
+        "singular": "లాటిస్-ఆధారిత గూఢలిపి శాస్త్రం"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "లాటిస్-ఆధారిత గూఢలిపి శాస్త్రం",
+        "example": "లాటిస్-ఆధారిత గూఢలిపి శాస్త్రం క్వాంటమ్ దాడులకు నిరోధకతను అందిస్తుంది."
+      },
+      "heading": {
+        "term": "లాటిస్-ఆధారిత గూఢలిపి శాస్త్రం"
+      },
+      "tag": {
+        "term": "లాటిస్-ఆధారిత గూఢలిపి శాస్త్రం"
+      },
+      "ui": {
+        "term": "లాటిస్-ఆధారిత గూఢలిపి శాస్త్రం"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated lattice."
+  },
+  "signature aggregation": {
+    "term": "సంతకం అగ్రిగేషన్",
+    "aliases": [],
+    "transliteration": "santakaṁ agrigēṣan",
+    "morphology": {
+      "noun": {
+        "singular": "సంతకం అగ్రిగేషన్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "సంతకం అగ్రిగేషన్",
+        "example": "సంతకం అగ్రిగేషన్ ద్వారా అనేక సంతకాలను ఒకే సంతకంగా కలపవచ్చు."
+      },
+      "heading": {
+        "term": "సంతకం అగ్రిగేషన్"
+      },
+      "tag": {
+        "term": "సంతకం అగ్రిగేషన్"
+      },
+      "ui": {
+        "term": "సంతకం అగ్రిగేషన్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reused signature and transliterated aggregation."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "ఎథీరియం ప్రతిపాదిత వాలిడేటర్ సంతకాలు XMSS పై ఆధారపడి ఉంటాయి."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST 2024లో ML-DSA ను ప్రామాణీకరించింది."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon అనేది ఒక లాటిస్-ఆధారిత సంతకం పథకం."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon అనేది శూన్య-జ్ఞాన నిరూపణ వ్యవస్థలలో ఉపయోగించే హాష్ ఫంక్షన్."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "zkVM అనేది శూన్య-జ్ఞాన నిరూపణతో అమలు చేయబడే వర్చువల్ మెషీన్."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "leanSig అనేది ఎథీరియం వాలిడేటర్ల కోసం అభివృద్ధి చేయబడుతున్న హాష్-ఆధారిత సంతకం పథకం."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "leanVM అనేది పోస్ట్-క్వాంటమ్ సంతకాలను అగ్రిగేట్ చేయడానికి నిర్మించబడుతున్న zkVM."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "lean ethereum": {
+    "term": "Lean ఎథీరియం",
+    "aliases": [],
+    "transliteration": "Lean ethīriyaṁ",
+    "morphology": {
+      "noun": {
+        "singular": "Lean ఎథీరియం"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean ఎథీరియం",
+        "example": "Lean ఎథీరియం అనేది ఎథీరియం యొక్క భవిష్యత్తు కోసం ఒక పరిశోధనా కార్యక్రమం."
+      },
+      "heading": {
+        "term": "Lean ఎథీరియం"
+      },
+      "tag": {
+        "term": "Lean ఎథీరియం"
+      },
+      "ui": {
+        "term": "Lean ఎథీరియం"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept Lean in Latin and transliterated Ethereum."
+  },
   "bytecode": {
     "term": "బైట్‌కోడ్",
     "aliases": [],

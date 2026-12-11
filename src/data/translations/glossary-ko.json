@@ -6979,6 +6979,842 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "양자내성암호",
+    "aliases": [
+      "포스트 양자 암호",
+      "양자 내성 암호",
+      "PQC"
+    ],
+    "transliteration": "poseuteu yangja amho",
+    "morphology": {
+      "noun": {
+        "singular": "양자내성암호"
+      },
+      "verb": null,
+      "adjective": "포스트 양자",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "양자내성 is also common as a modifier (양자내성 서명)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "양자내성암호",
+        "example": "양자내성암호는 대규모 양자 컴퓨터의 공격으로부터 시스템을 안전하게 보호하도록 설계되었습니다."
+      },
+      "heading": {
+        "term": "양자내성암호"
+      },
+      "tag": {
+        "term": "양자내성암호"
+      },
+      "ui": {
+        "term": "양자내성암호"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "양자내성암호 is the established Korean term (national KpqC standardization)."
+  },
+  "quantum resistance": {
+    "term": "양자 내성",
+    "aliases": [
+      "quantum-safe"
+    ],
+    "transliteration": "yangja naeseong",
+    "morphology": {
+      "noun": {
+        "singular": "양자 내성은"
+      },
+      "verb": null,
+      "adjective": "양자 내성",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Used as a modifier for quantum-resistant concepts."
+    },
+    "contexts": {
+      "prose": {
+        "term": "양자 내성은",
+        "example": "해시 기반 서명은 양자 내성을 갖춘 것으로 여겨집니다."
+      },
+      "heading": {
+        "term": "양자 내성"
+      },
+      "tag": {
+        "term": "양자 내성"
+      },
+      "ui": {
+        "term": "양자 내성"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as resistance (내성)."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "암호학적으로 유의미한 양자 컴퓨터",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "amhohakjeogeuro yuimihan yangja keompyuteo",
+    "morphology": {
+      "noun": {
+        "singular": "암호학적으로 유의미한 양자 컴퓨터는"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "암호학적으로 유의미한 양자 컴퓨터는",
+        "example": "암호학적으로 유의미한 양자 컴퓨터가 개발되면 현재 사용되는 공개 키 암호가 해독될 수 있습니다."
+      },
+      "heading": {
+        "term": "암호학적으로 유의미한 양자 컴퓨터"
+      },
+      "tag": {
+        "term": "암호학적으로 유의미한 양자 컴퓨터"
+      },
+      "ui": {
+        "term": "암호학적으로 유의미한 양자 컴퓨터"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Direct translation of the concept."
+  },
+  "q-day": {
+    "term": "Q-데이",
+    "aliases": [
+      "Q-day"
+    ],
+    "transliteration": "kyu-dei",
+    "morphology": {
+      "noun": {
+        "singular": "Q-데이는"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q-데이는",
+        "example": "아무도 Q-데이가 정확히 언제 올지 알지 못합니다."
+      },
+      "heading": {
+        "term": "Q-데이"
+      },
+      "tag": {
+        "term": "Q-데이"
+      },
+      "ui": {
+        "term": "Q-데이"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept 'Q' in Latin and translated 'day' to '데이'."
+  },
+  "harvest now, decrypt later": {
+    "term": "선 수집 후 해독",
+    "aliases": [
+      "HNDL",
+      "SNDL"
+    ],
+    "transliteration": "seon sujip hu haedok",
+    "morphology": {
+      "noun": {
+        "singular": "선 수집 후 해독은"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "선 수집 후 해독은",
+        "example": "선 수집 후 해독 공격에 대비하기 위해 이더리움은 양자 내성 서명 도입을 연구하고 있습니다."
+      },
+      "heading": {
+        "term": "선 수집 후 해독"
+      },
+      "tag": {
+        "term": "선 수집 후 해독"
+      },
+      "ui": {
+        "term": "선 수집 후 해독"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a natural phrase meaning 'collect first, decrypt later'."
+  },
+  "shor's algorithm": {
+    "term": "쇼어의 알고리즘",
+    "aliases": [
+      "쇼어 알고리즘"
+    ],
+    "transliteration": "syoeoui algorijeum",
+    "morphology": {
+      "noun": {
+        "singular": "쇼어의 알고리즘은"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "쇼어의 알고리즘은",
+        "example": "쇼어의 알고리즘은 양자 컴퓨터를 사용하여 소인수 분해를 효율적으로 수행합니다."
+      },
+      "heading": {
+        "term": "쇼어의 알고리즘"
+      },
+      "tag": {
+        "term": "쇼어의 알고리즘"
+      },
+      "ui": {
+        "term": "쇼어의 알고리즘"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated Shor and translated algorithm."
+  },
+  "grover's algorithm": {
+    "term": "그로버의 알고리즘",
+    "aliases": [
+      "그로버 알고리즘"
+    ],
+    "transliteration": "geurobeoui algorijeum",
+    "morphology": {
+      "noun": {
+        "singular": "그로버의 알고리즘은"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "그로버의 알고리즘은",
+        "example": "그로버의 알고리즘은 해시 함수의 보안 강도를 약화시킬 수 있습니다."
+      },
+      "heading": {
+        "term": "그로버의 알고리즘"
+      },
+      "tag": {
+        "term": "그로버의 알고리즘"
+      },
+      "ui": {
+        "term": "그로버의 알고리즘"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated Grover and translated algorithm."
+  },
+  "cryptographic agility": {
+    "term": "암호학적 민첩성",
+    "aliases": [
+      "crypto-agility"
+    ],
+    "transliteration": "amhohakjeok mincheopseong",
+    "morphology": {
+      "noun": {
+        "singular": "암호학적 민첩성은"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "암호학적 민첩성은",
+        "example": "이더리움 네트워크가 새로운 서명 체계로 원활하게 업그레이드하려면 암호학적 민첩성이 필수적입니다."
+      },
+      "heading": {
+        "term": "암호학적 민첩성"
+      },
+      "tag": {
+        "term": "암호학적 민첩성"
+      },
+      "ui": {
+        "term": "암호학적 민첩성"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation for cryptographic agility."
+  },
+  "hash-based signature": {
+    "term": "해시 기반 서명",
+    "aliases": [],
+    "transliteration": "haesi giban seomyeong",
+    "morphology": {
+      "noun": {
+        "singular": "해시 기반 서명은"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "해시 기반 서명은",
+        "example": "해시 기반 서명은 포스트 양자 이더리움을 위한 주요 후보 중 하나입니다."
+      },
+      "heading": {
+        "term": "해시 기반 서명"
+      },
+      "tag": {
+        "term": "해시 기반 서명"
+      },
+      "ui": {
+        "term": "해시 기반 서명"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reused existing translations for hash and signature."
+  },
+  "one-time signature": {
+    "term": "일회성 서명",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "ilhoeseong seomyeong",
+    "morphology": {
+      "noun": {
+        "singular": "일회성 서명은"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "일회성 서명은",
+        "example": "일회성 서명 체계에서는 각 키 쌍으로 단 하나의 메시지만 안전하게 서명할 수 있습니다."
+      },
+      "heading": {
+        "term": "일회성 서명"
+      },
+      "tag": {
+        "term": "일회성 서명"
+      },
+      "ui": {
+        "term": "일회성 서명"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation for one-time signature."
+  },
+  "lattice-based cryptography": {
+    "term": "격자 기반 암호",
+    "aliases": [
+      "격자 암호"
+    ],
+    "transliteration": "gyeokja giban amho",
+    "morphology": {
+      "noun": {
+        "singular": "격자 기반 암호는"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "격자 기반 암호는",
+        "example": "격자 기반 암호는 알려진 양자 알고리즘으로 효율적으로 풀 수 없는 수학적 문제에 의존합니다."
+      },
+      "heading": {
+        "term": "격자 기반 암호"
+      },
+      "tag": {
+        "term": "격자 기반 암호"
+      },
+      "ui": {
+        "term": "격자 기반 암호"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation for lattice-based cryptography."
+  },
+  "signature aggregation": {
+    "term": "서명 집계",
+    "aliases": [],
+    "transliteration": "seomyeong byeonghap",
+    "morphology": {
+      "noun": {
+        "singular": "서명 집계"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "서명 집계",
+        "example": "이더리움의 합의 계층은 수많은 검증자의 서명을 하나로 합치기 위해 서명 집계를 사용합니다."
+      },
+      "heading": {
+        "term": "서명 집계"
+      },
+      "tag": {
+        "term": "서명 집계"
+      },
+      "ui": {
+        "term": "서명 집계"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "집계 avoids 병합, which the glossary uses for The Merge."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [
+      "eXtended Merkle Signature Scheme"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "이더리움 검증자 서명으로 제안된 방식은 XMSS를 기반으로 합니다."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per always_latin rule."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [
+      "Dilithium",
+      "CRYSTALS-Dilithium"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST는 2024년에 격자 기반 서명 표준인 ML-DSA를 발표했습니다."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per always_latin rule."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [
+      "FN-DSA"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon은 ML-DSA보다 서명 크기가 작은 격자 기반 서명 체계입니다."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per always_latin rule."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [
+      "Poseidon2"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon은 영지식 증명 시스템 내부에서 계산 비용이 저렴하도록 설계된 해시 함수입니다."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per always_latin rule."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [
+      "영지식 가상 머신"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "zkVM을 사용하면 프로그램을 다시 실행하지 않고도 올바르게 실행되었는지 확인할 수 있습니다."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per keep_latin rule."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "leanSig는 이더리움 검증자를 위해 개발 중인 해시 기반 서명 체계입니다."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per keep_latin rule."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "leanVM은 이더리움의 포스트 양자 서명을 집계하기 위해 구축되고 있는 최소한의 zkVM입니다."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per keep_latin rule."
+  },
+  "lean ethereum": {
+    "term": "Lean 이더리움",
+    "aliases": [],
+    "transliteration": "Lean ideorium",
+    "morphology": {
+      "noun": {
+        "singular": "Lean 이더리움은"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean 이더리움은",
+        "example": "Lean 이더리움은 포스트 양자 보안을 핵심 목표로 삼고 이더리움의 계층을 재설계하는 연구 프로그램입니다."
+      },
+      "heading": {
+        "term": "Lean 이더리움"
+      },
+      "tag": {
+        "term": "Lean 이더리움"
+      },
+      "ui": {
+        "term": "Lean 이더리움"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept 'Lean' in Latin and translated 'Ethereum' to '이더리움'."
+  },
   "bytecode": {
     "term": "바이트코드",
     "aliases": [],

@@ -7821,6 +7821,841 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "postkvantová kryptografie",
+    "aliases": [
+      "PQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "postkvantová kryptografie"
+      },
+      "verb": null,
+      "adjective": "postkvantový",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Masculine singular form. Agrees with the noun it modifies (e.g., postkvantový podpis, postkvantová bezpečnost)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "postkvantová kryptografie",
+        "example": "Postkvantová kryptografie je navržena tak, aby odolala útokům z velkých kvantových počítačů."
+      },
+      "heading": {
+        "term": "Postkvantová kryptografie"
+      },
+      "tag": {
+        "term": "Postkvantová kryptografie"
+      },
+      "ui": {
+        "term": "Postkvantová kryptografie"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "quantum resistance": {
+    "term": "kvantová odolnost",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kvantová odolnost"
+      },
+      "verb": null,
+      "adjective": "kvantově odolný",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Masculine singular form. Agrees with the noun it modifies."
+    },
+    "contexts": {
+      "prose": {
+        "term": "kvantová odolnost",
+        "example": "Kvantová odolnost je klíčovou vlastností pro budoucí bezpečnost sítě Ethereum."
+      },
+      "heading": {
+        "term": "Kvantová odolnost"
+      },
+      "tag": {
+        "term": "Kvantová odolnost"
+      },
+      "ui": {
+        "term": "Kvantová odolnost"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "kryptograficky relevantní kvantový počítač",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kryptograficky relevantní kvantový počítač"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kryptograficky relevantní kvantový počítač",
+        "example": "Zatím nebyl veřejně předveden žádný kryptograficky relevantní kvantový počítač."
+      },
+      "heading": {
+        "term": "Kryptograficky relevantní kvantový počítač"
+      },
+      "tag": {
+        "term": "Kvantový počítač"
+      },
+      "ui": {
+        "term": "Kryptograficky relevantní kvantový počítač"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "kryptograficky relevantní kvantový počítač",
+      "two": null,
+      "few": "kryptograficky relevantní kvantové počítače",
+      "many": null,
+      "other": "kryptograficky relevantních kvantových počítačů"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "q-day": {
+    "term": "den Q",
+    "aliases": [
+      "Q-day"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "den Q"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "den Q",
+        "example": "Nikdo přesně neví, kdy nastane den Q, ale kryptografové se na něj již připravují."
+      },
+      "heading": {
+        "term": "Den Q"
+      },
+      "tag": {
+        "term": "Den Q"
+      },
+      "ui": {
+        "term": "Den Q"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "harvest now, decrypt later": {
+    "term": "posbírej teď, dešifruj později",
+    "aliases": [
+      "HNDL",
+      "shromáždi teď, dešifruj později"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "posbírej teď, dešifruj později"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "posbírej teď, dešifruj později",
+        "example": "Útok typu posbírej teď, dešifruj později představuje riziko pro data zašifrovaná současnými algoritmy."
+      },
+      "heading": {
+        "term": "Posbírej teď, dešifruj později"
+      },
+      "tag": {
+        "term": "Posbírej teď, dešifruj později"
+      },
+      "ui": {
+        "term": "Posbírej teď, dešifruj později"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "Translated as a descriptive phrase; the English acronym HNDL is often kept in technical discussions."
+  },
+  "shor's algorithm": {
+    "term": "Shorův algoritmus",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Shorův algoritmus"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Shorův algoritmus",
+        "example": "Shorův algoritmus by na dostatečně velkém kvantovém počítači dokázal prolomit kryptografii eliptických křivek."
+      },
+      "heading": {
+        "term": "Shorův algoritmus"
+      },
+      "tag": {
+        "term": "Shorův algoritmus"
+      },
+      "ui": {
+        "term": "Shorův algoritmus"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "grover's algorithm": {
+    "term": "Groverův algoritmus",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Groverův algoritmus"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Groverův algoritmus",
+        "example": "Groverův algoritmus oslabuje hashovací funkce, ale neprolamuje je úplně."
+      },
+      "heading": {
+        "term": "Groverův algoritmus"
+      },
+      "tag": {
+        "term": "Groverův algoritmus"
+      },
+      "ui": {
+        "term": "Groverův algoritmus"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographic agility": {
+    "term": "kryptografická agilita",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kryptografická agilita"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kryptografická agilita",
+        "example": "Kryptografická agilita umožňuje Ethereu plynule přejít na postkvantové algoritmy."
+      },
+      "heading": {
+        "term": "Kryptografická agilita"
+      },
+      "tag": {
+        "term": "Kryptografická agilita"
+      },
+      "ui": {
+        "term": "Kryptografická agilita"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "hash-based signature": {
+    "term": "podpis založený na hashi",
+    "aliases": [
+      "hashový podpis"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "podpis založený na hashi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "podpis založený na hashi",
+        "example": "Podpis založený na hashi je jedním z hlavních kandidátů pro postkvantové Ethereum."
+      },
+      "heading": {
+        "term": "Podpis založený na hashi"
+      },
+      "tag": {
+        "term": "Podpis"
+      },
+      "ui": {
+        "term": "Podpis založený na hashi"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "podpis založený na hashi",
+      "two": null,
+      "few": "podpisy založené na hashi",
+      "many": null,
+      "other": "podpisů založených na hashi"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "one-time signature": {
+    "term": "jednorázový podpis",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "jednorázový podpis"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "jednorázový podpis",
+        "example": "Jednorázový podpis umožňuje bezpečně podepsat pouze jednu zprávu pro daný pár klíčů."
+      },
+      "heading": {
+        "term": "Jednorázový podpis"
+      },
+      "tag": {
+        "term": "Podpis"
+      },
+      "ui": {
+        "term": "Jednorázový podpis"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "jednorázový podpis",
+      "two": null,
+      "few": "jednorázové podpisy",
+      "many": null,
+      "other": "jednorázových podpisů"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "lattice-based cryptography": {
+    "term": "kryptografie na bázi mřížek",
+    "aliases": [
+      "mřížková kryptografie"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kryptografie na bázi mřížek"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kryptografie na bázi mřížek",
+        "example": "Kryptografie na bázi mřížek využívá složité matematické problémy, které kvantové počítače neumí efektivně řešit."
+      },
+      "heading": {
+        "term": "Kryptografie na bázi mřížek"
+      },
+      "tag": {
+        "term": "Kryptografie"
+      },
+      "ui": {
+        "term": "Kryptografie na bázi mřížek"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "signature aggregation": {
+    "term": "agregace podpisů",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "agregace podpisů"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "agregace podpisů",
+        "example": "Agregace podpisů umožňuje spojit tisíce podpisů validátorů do jednoho krátkého důkazu."
+      },
+      "heading": {
+        "term": "Agregace podpisů"
+      },
+      "tag": {
+        "term": "Agregace"
+      },
+      "ui": {
+        "term": "Agregace podpisů"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "Schéma XMSS je standardizováno v RFC 8391 a je odolné vůči kvantovým útokům."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST publikoval ML-DSA jako nový standard pro digitální podpisy."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon produkuje menší podpisy než ML-DSA."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Hashovací funkce Poseidon je navržena pro efektivní použití v systémech s nulovou znalostí."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "Pomocí zkVM může kdokoli ověřit, že program proběhl správně, aniž by ho musel spouštět znovu."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "Projekt leanSig vyvíjí schéma podpisů založených na hashi pro validátory Etherea."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "Minimalistický zkVM s názvem leanVM bude sloužit k agregaci postkvantových podpisů."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "lean ethereum": {
+    "term": "Lean Ethereum",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Lean Ethereum"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean Ethereum",
+        "example": "Výzkumný program Lean Ethereum si klade za cíl přepracovat vrstvy Etherea s ohledem na postkvantovou bezpečnost."
+      },
+      "heading": {
+        "term": "Lean Ethereum"
+      },
+      "tag": {
+        "term": "Lean Ethereum"
+      },
+      "ui": {
+        "term": "Lean Ethereum"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
   "bytecode": {
     "term": "bajtkód",
     "aliases": [
