@@ -6972,6 +6972,843 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "後量子密碼學",
+    "aliases": [
+      "PQC",
+      "後量子密碼"
+    ],
+    "transliteration": "hòu liàng zǐ mì mǎ xué",
+    "morphology": {
+      "noun": {
+        "singular": "後量子密碼學"
+      },
+      "verb": null,
+      "adjective": "後量子",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Used as a prefix or modifier, e.g., 後量子安全 (post-quantum security)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "後量子密碼學",
+        "example": "NIST 已經發布了首批後量子密碼學標準。"
+      },
+      "heading": {
+        "term": "後量子密碼學"
+      },
+      "tag": {
+        "term": "後量子密碼學"
+      },
+      "ui": {
+        "term": "後量子密碼學"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Established term in Traditional Chinese (Taiwan) academia and industry."
+  },
+  "quantum resistance": {
+    "term": "抗量子性",
+    "aliases": [
+      "量子抗性"
+    ],
+    "transliteration": "kàng liàng zǐ xìng",
+    "morphology": {
+      "noun": {
+        "singular": "抗量子性"
+      },
+      "verb": null,
+      "adjective": "抗量子",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Used as a modifier, e.g., 抗量子簽章 (quantum-resistant signature)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "抗量子性",
+        "example": "基於雜湊的簽章被認為具有抗量子性。"
+      },
+      "heading": {
+        "term": "抗量子性"
+      },
+      "tag": {
+        "term": "抗量子性"
+      },
+      "ui": {
+        "term": "抗量子性"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translates the property of being resistant to quantum attacks."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "密碼學相關量子電腦",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "mì mǎ xué xiāng guān liàng zǐ diàn nǎo",
+    "morphology": {
+      "noun": {
+        "singular": "密碼學相關量子電腦"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "密碼學相關量子電腦",
+        "example": "目前尚未有公開展示的密碼學相關量子電腦。"
+      },
+      "heading": {
+        "term": "密碼學相關量子電腦"
+      },
+      "tag": {
+        "term": "密碼學相關量子電腦"
+      },
+      "ui": {
+        "term": "密碼學相關量子電腦"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Direct semantic translation using standard zh-tw terminology (電腦 for computer)."
+  },
+  "q-day": {
+    "term": "Q 日",
+    "aliases": [
+      "Q日",
+      "Q-Day"
+    ],
+    "transliteration": "Q rì",
+    "morphology": {
+      "noun": {
+        "singular": "Q 日"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q 日",
+        "example": "沒有人確切知道 Q 日何時會到來。"
+      },
+      "heading": {
+        "term": "Q 日"
+      },
+      "tag": {
+        "term": "Q 日"
+      },
+      "ui": {
+        "term": "Q 日"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Q' in Latin script and translates 'day' to 日, with an ASCII space between Latin and CJK."
+  },
+  "harvest now, decrypt later": {
+    "term": "先收集，後解密",
+    "aliases": [
+      "現在收集，未來解密",
+      "HNDL",
+      "SNDL"
+    ],
+    "transliteration": "xiān shōu jí, hòu jiě mì",
+    "morphology": {
+      "noun": {
+        "singular": "先收集，後解密"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "先收集，後解密",
+        "example": "攻擊者可能會採用「先收集，後解密」的策略來威脅以太坊帳戶。"
+      },
+      "heading": {
+        "term": "先收集，後解密"
+      },
+      "tag": {
+        "term": "先收集，後解密"
+      },
+      "ui": {
+        "term": "先收集，後解密"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a natural two-part phrase conveying the contrast."
+  },
+  "shor's algorithm": {
+    "term": "Shor 演算法",
+    "aliases": [
+      "秀爾演算法"
+    ],
+    "transliteration": "Shor yǎn suàn fǎ",
+    "morphology": {
+      "noun": {
+        "singular": "Shor 演算法"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Shor 演算法",
+        "example": "Shor 演算法能夠在量子電腦上破解橢圓曲線密碼學。"
+      },
+      "heading": {
+        "term": "Shor 演算法"
+      },
+      "tag": {
+        "term": "Shor 演算法"
+      },
+      "ui": {
+        "term": "Shor 演算法"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "In Taiwanese tech writing, it is common to keep the person's name in Latin script followed by the translated term 演算法."
+  },
+  "grover's algorithm": {
+    "term": "Grover 演算法",
+    "aliases": [
+      "葛羅佛演算法"
+    ],
+    "transliteration": "Grover yǎn suàn fǎ",
+    "morphology": {
+      "noun": {
+        "singular": "Grover 演算法"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Grover 演算法",
+        "example": "Grover 演算法會削弱雜湊函數的安全性，但不會完全破解它們。"
+      },
+      "heading": {
+        "term": "Grover 演算法"
+      },
+      "tag": {
+        "term": "Grover 演算法"
+      },
+      "ui": {
+        "term": "Grover 演算法"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Follows the same pattern as Shor's algorithm, keeping the name in Latin."
+  },
+  "cryptographic agility": {
+    "term": "密碼敏捷性",
+    "aliases": [
+      "密碼學敏捷性"
+    ],
+    "transliteration": "mì mǎ mǐn jié xìng",
+    "morphology": {
+      "noun": {
+        "singular": "密碼敏捷性"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "密碼敏捷性",
+        "example": "密碼敏捷性讓以太坊能透過一般升級轉換到後量子簽章方案。"
+      },
+      "heading": {
+        "term": "密碼敏捷性"
+      },
+      "tag": {
+        "term": "密碼敏捷性"
+      },
+      "ui": {
+        "term": "密碼敏捷性"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation for cryptographic agility."
+  },
+  "hash-based signature": {
+    "term": "基於雜湊的簽章",
+    "aliases": [
+      "雜湊簽章"
+    ],
+    "transliteration": "jī yú zá còu de qiān zhāng",
+    "morphology": {
+      "noun": {
+        "singular": "基於雜湊的簽章"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "基於雜湊的簽章",
+        "example": "基於雜湊的簽章是後量子以太坊的主要候選方案。"
+      },
+      "heading": {
+        "term": "基於雜湊的簽章"
+      },
+      "tag": {
+        "term": "基於雜湊的簽章"
+      },
+      "ui": {
+        "term": "基於雜湊的簽章"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Uses established zh-tw terms 雜湊 (hash) and 簽章 (signature)."
+  },
+  "one-time signature": {
+    "term": "一次性簽章",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "yī cì xìng qiān zhāng",
+    "morphology": {
+      "noun": {
+        "singular": "一次性簽章"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "一次性簽章",
+        "example": "一次性簽章是建構 XMSS 等方案的基礎。"
+      },
+      "heading": {
+        "term": "一次性簽章"
+      },
+      "tag": {
+        "term": "一次性簽章"
+      },
+      "ui": {
+        "term": "一次性簽章"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation."
+  },
+  "lattice-based cryptography": {
+    "term": "晶格密碼學",
+    "aliases": [
+      "基於晶格的密碼學"
+    ],
+    "transliteration": "jīng gé mì mǎ xué",
+    "morphology": {
+      "noun": {
+        "singular": "晶格密碼學"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "晶格密碼學",
+        "example": "ML-DSA 是一種基於晶格密碼學的簽章方案。"
+      },
+      "heading": {
+        "term": "晶格密碼學"
+      },
+      "tag": {
+        "term": "晶格密碼學"
+      },
+      "ui": {
+        "term": "晶格密碼學"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "晶格 is the standard mathematical term for lattice in Taiwan."
+  },
+  "signature aggregation": {
+    "term": "簽章聚合",
+    "aliases": [],
+    "transliteration": "qiān zhāng jù hé",
+    "morphology": {
+      "noun": {
+        "singular": "簽章聚合"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "簽章聚合",
+        "example": "以太坊的共識層目前依賴 BLS 簽章聚合。"
+      },
+      "heading": {
+        "term": "簽章聚合"
+      },
+      "tag": {
+        "term": "簽章聚合"
+      },
+      "ui": {
+        "term": "簽章聚合"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "以太坊提議的驗證者簽章是基於 XMSS 建構的。"
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per always_latin rule."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [
+      "Dilithium"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST 在 2024 年將 ML-DSA 發布為數位簽章標準。"
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per always_latin rule."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [
+      "FN-DSA"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon 是一種緊湊的晶格簽章方案。"
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per always_latin rule."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [
+      "Poseidon2"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon 是一種專為零知識證明系統設計的雜湊函數。"
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per always_latin rule."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "zkVM 允許任何人驗證程式是否正確執行。"
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per keep_latin rule."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "leanSig 是為以太坊驗證者開發的雜湊簽章方案。"
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per keep_latin rule."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "leanVM 旨在為以太坊聚合後量子簽章。"
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script per keep_latin rule."
+  },
+  "lean ethereum": {
+    "term": "Lean 以太坊",
+    "aliases": [
+      "精簡以太坊",
+      "Lean Ethereum"
+    ],
+    "transliteration": "Lean yǐ tài fāng",
+    "morphology": {
+      "noun": {
+        "singular": "Lean 以太坊"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean 以太坊",
+        "example": "Lean 以太坊是一項旨在重新設計以太坊各層架構的研究計畫。"
+      },
+      "heading": {
+        "term": "Lean 以太坊"
+      },
+      "tag": {
+        "term": "Lean 以太坊"
+      },
+      "ui": {
+        "term": "Lean 以太坊"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "Keeps 'Lean' in Latin script and translates 'Ethereum' to 以太坊, with an ASCII space between them."
+  },
   "bytecode": {
     "term": "位元組碼",
     "aliases": [

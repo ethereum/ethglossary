@@ -6891,6 +6891,835 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "ポスト量子暗号",
+    "aliases": [
+      "耐量子計算機暗号",
+      "PQC"
+    ],
+    "transliteration": "posuto ryōshi angō",
+    "morphology": {
+      "noun": {
+        "singular": "ポスト量子暗号"
+      },
+      "verb": null,
+      "adjective": "ポスト量子",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Used as a prefix or modifier, e.g., ポスト量子セキュリティ (post-quantum security)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "ポスト量子暗号",
+        "example": "ポスト量子暗号は、将来の量子コンピュータによる攻撃からデータを保護します。"
+      },
+      "heading": {
+        "term": "ポスト量子暗号"
+      },
+      "tag": {
+        "term": "ポスト量子暗号"
+      },
+      "ui": {
+        "term": "ポスト量子暗号"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard academic and industry term in Japan."
+  },
+  "quantum resistance": {
+    "term": "耐量子性",
+    "aliases": [
+      "量子耐性"
+    ],
+    "transliteration": "tairyōshisei",
+    "morphology": {
+      "noun": {
+        "singular": "耐量子性"
+      },
+      "verb": null,
+      "adjective": "耐量子",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Used as a modifier, e.g., 耐量子署名 (quantum-resistant signature)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "耐量子性",
+        "example": "イーサリアムは耐量子性を持つ署名方式への移行を計画しています。"
+      },
+      "heading": {
+        "term": "耐量子性"
+      },
+      "tag": {
+        "term": "耐量子性"
+      },
+      "ui": {
+        "term": "耐量子性"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "暗号学的に意味のある量子コンピュータ",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "angōgakuteki ni imi no aru ryōshi konpyūta",
+    "morphology": {
+      "noun": {
+        "singular": "暗号学的に意味のある量子コンピュータ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "暗号学的に意味のある量子コンピュータ",
+        "example": "暗号学的に意味のある量子コンピュータが実現すると、現在の公開鍵暗号は破られる可能性があります。"
+      },
+      "heading": {
+        "term": "暗号学的に意味のある量子コンピュータ"
+      },
+      "tag": {
+        "term": "暗号学的に意味のある量子コンピュータ"
+      },
+      "ui": {
+        "term": "暗号学的に意味のある量子コンピュータ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "q-day": {
+    "term": "Q デー",
+    "aliases": [
+      "Qデー"
+    ],
+    "transliteration": "kyū dē",
+    "morphology": {
+      "noun": {
+        "singular": "Q デー"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q デー",
+        "example": "Q デーがいつ訪れるかは誰にもわかりません。"
+      },
+      "heading": {
+        "term": "Q デー"
+      },
+      "tag": {
+        "term": "Q デー"
+      },
+      "ui": {
+        "term": "Q デー"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Padded with an ASCII space between Latin 'Q' and Katakana per CJK spacing policy."
+  },
+  "harvest now, decrypt later": {
+    "term": "今収集して後で復号する",
+    "aliases": [
+      "HNDL",
+      "SNDL"
+    ],
+    "transliteration": "ima shūshū shite ato de fukugō suru",
+    "morphology": {
+      "noun": {
+        "singular": "今収集して後で復号する"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "今収集して後で復号する",
+        "example": "攻撃者は「今収集して後で復号する」という手法を用いて、現在の暗号化データを保存しています。"
+      },
+      "heading": {
+        "term": "今収集して後で復号する"
+      },
+      "tag": {
+        "term": "今収集して後で復号する"
+      },
+      "ui": {
+        "term": "今収集して後で復号する"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "Translated as a descriptive phrase since there is no single established noun for this slogan in Japanese."
+  },
+  "shor's algorithm": {
+    "term": "ショアのアルゴリズム",
+    "aliases": [],
+    "transliteration": "shoa no arugorizumu",
+    "morphology": {
+      "noun": {
+        "singular": "ショアのアルゴリズム"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ショアのアルゴリズム",
+        "example": "ショアのアルゴリズムは、現在の楕円曲線暗号を解読することができます。"
+      },
+      "heading": {
+        "term": "ショアのアルゴリズム"
+      },
+      "tag": {
+        "term": "ショアのアルゴリズム"
+      },
+      "ui": {
+        "term": "ショアのアルゴリズム"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Person name transliterated per policy."
+  },
+  "grover's algorithm": {
+    "term": "グローバーのアルゴリズム",
+    "aliases": [],
+    "transliteration": "gurōbā no arugorizumu",
+    "morphology": {
+      "noun": {
+        "singular": "グローバーのアルゴリズム"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "グローバーのアルゴリズム",
+        "example": "グローバーのアルゴリズムは、ハッシュ関数の安全性を低下させます。"
+      },
+      "heading": {
+        "term": "グローバーのアルゴリズム"
+      },
+      "tag": {
+        "term": "グローバーのアルゴリズム"
+      },
+      "ui": {
+        "term": "グローバーのアルゴリズム"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Person name transliterated per policy."
+  },
+  "cryptographic agility": {
+    "term": "暗号アジリティ",
+    "aliases": [
+      "暗号の俊敏性"
+    ],
+    "transliteration": "angō ajiriti",
+    "morphology": {
+      "noun": {
+        "singular": "暗号アジリティ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "暗号アジリティ",
+        "example": "暗号アジリティを高めることで、新しい暗号方式へスムーズに移行できます。"
+      },
+      "heading": {
+        "term": "暗号アジリティ"
+      },
+      "tag": {
+        "term": "暗号アジリティ"
+      },
+      "ui": {
+        "term": "暗号アジリティ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Crypto-agility is widely translated as 暗号アジリティ in Japanese security contexts."
+  },
+  "hash-based signature": {
+    "term": "ハッシュベース署名",
+    "aliases": [],
+    "transliteration": "hasshubēsu shomei",
+    "morphology": {
+      "noun": {
+        "singular": "ハッシュベース署名"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ハッシュベース署名",
+        "example": "ハッシュベース署名は、ポスト量子暗号の有力な候補です。"
+      },
+      "heading": {
+        "term": "ハッシュベース署名"
+      },
+      "tag": {
+        "term": "ハッシュベース署名"
+      },
+      "ui": {
+        "term": "ハッシュベース署名"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "one-time signature": {
+    "term": "ワンタイム署名",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "wantaimu shomei",
+    "morphology": {
+      "noun": {
+        "singular": "ワンタイム署名"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ワンタイム署名",
+        "example": "ワンタイム署名は、一度だけ安全にメッセージに署名できる方式です。"
+      },
+      "heading": {
+        "term": "ワンタイム署名"
+      },
+      "tag": {
+        "term": "ワンタイム署名"
+      },
+      "ui": {
+        "term": "ワンタイム署名"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "lattice-based cryptography": {
+    "term": "格子暗号",
+    "aliases": [
+      "格子ベース暗号"
+    ],
+    "transliteration": "kōshi angō",
+    "morphology": {
+      "noun": {
+        "singular": "格子暗号"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "格子暗号",
+        "example": "格子暗号は、多くのポスト量子署名方式の基盤となっています。"
+      },
+      "heading": {
+        "term": "格子暗号"
+      },
+      "tag": {
+        "term": "格子暗号"
+      },
+      "ui": {
+        "term": "格子暗号"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "signature aggregation": {
+    "term": "署名集約",
+    "aliases": [],
+    "transliteration": "shomei shūyaku",
+    "morphology": {
+      "noun": {
+        "singular": "署名集約"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "署名集約",
+        "example": "署名集約により、多数のバリデータの署名を効率的に検証できます。"
+      },
+      "heading": {
+        "term": "署名集約"
+      },
+      "tag": {
+        "term": "署名集約"
+      },
+      "ui": {
+        "term": "署名集約"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [
+      "eXtended Merkle Signature Scheme"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "XMSS は、ステートフルなハッシュベース署名方式です。"
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin"
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [
+      "Dilithium",
+      "CRYSTALS-Dilithium"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "ML-DSA は、NIST によって標準化された格子ベースのデジタル署名アルゴリズムです。"
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin"
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [
+      "FN-DSA"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon は、コンパクトな署名サイズを持つ格子ベースの署名方式です。"
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin"
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [
+      "Poseidon2"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon は、ゼロ知識証明システム内で効率的に計算できるハッシュ関数です。"
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin"
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "zkVM は、プログラムの実行をゼロ知識証明で証明できる仮想マシンです。"
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin"
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "leanSig は、イーサリアムのバリデータ向けに開発されているハッシュベース署名方式です。"
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin"
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "leanVM は、ポスト量子署名を集約するために構築されている最小限の zkVM です。"
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin"
+  },
+  "lean ethereum": {
+    "term": "Lean イーサリアム",
+    "aliases": [],
+    "transliteration": "Lean īsariamu",
+    "morphology": {
+      "noun": {
+        "singular": "Lean イーサリアム"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean イーサリアム",
+        "example": "Lean イーサリアムは、ポスト量子セキュリティを目標の一つとする研究プログラムです。"
+      },
+      "heading": {
+        "term": "Lean イーサリアム"
+      },
+      "tag": {
+        "term": "Lean イーサリアム"
+      },
+      "ui": {
+        "term": "Lean イーサリアム"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Padded with an ASCII space between Latin 'Lean' and Katakana 'イーサリアム'."
+  },
   "bytecode": {
     "term": "バイトコード",
     "aliases": [],

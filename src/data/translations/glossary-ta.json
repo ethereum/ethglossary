@@ -7693,6 +7693,838 @@
     "confidence": "high",
     "notes": "Abstract unpluralizable noun"
   },
+  "post-quantum cryptography": {
+    "term": "குவாண்டம்-பிந்தைய குறியாக்கவியல்",
+    "aliases": [
+      "PQC"
+    ],
+    "transliteration": "kuvaantam-pinthaiya kuriyaakkaviyal",
+    "morphology": {
+      "noun": {
+        "singular": "குவாண்டம்-பிந்தைய குறியாக்கவியலை"
+      },
+      "verb": null,
+      "adjective": "குவாண்டம்-பிந்தைய",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Tamil adjectives do not inflect for gender."
+    },
+    "contexts": {
+      "prose": {
+        "term": "குவாண்டம்-பிந்தைய குறியாக்கவியலை",
+        "example": "எதிர்காலத் தாக்குதல்களைத் தடுக்க குவாண்டம்-பிந்தைய குறியாக்கவியலை நாம் பயன்படுத்த வேண்டும்."
+      },
+      "heading": {
+        "term": "குவாண்டம்-பிந்தைய குறியாக்கவியல்"
+      },
+      "tag": {
+        "term": "குவாண்டம்-பிந்தைய குறியாக்கவியல்"
+      },
+      "ui": {
+        "term": "குவாண்டம்-பிந்தைய குறியாக்கவியல்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated using established Tamil terms for 'post-quantum' and 'cryptography'."
+  },
+  "quantum resistance": {
+    "term": "குவாண்டம் எதிர்ப்பு",
+    "aliases": [],
+    "transliteration": "kuvaantam ethirppu",
+    "morphology": {
+      "noun": {
+        "singular": "குவாண்டம் எதிர்ப்பை"
+      },
+      "verb": null,
+      "adjective": "குவாண்டம்-எதிர்ப்பு",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Tamil adjectives do not inflect for gender."
+    },
+    "contexts": {
+      "prose": {
+        "term": "குவாண்டம் எதிர்ப்பை",
+        "example": "புதிய கையொப்ப நெறிமுறைகள் குவாண்டம் எதிர்ப்பை வழங்குகின்றன."
+      },
+      "heading": {
+        "term": "குவாண்டம் எதிர்ப்பு"
+      },
+      "tag": {
+        "term": "குவாண்டம் எதிர்ப்பு"
+      },
+      "ui": {
+        "term": "குவாண்டம் எதிர்ப்பு"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as 'quantum resistance'."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினி",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "kuriyaakkaththai udaikkum thiran konda kuvaantam kanini",
+    "morphology": {
+      "noun": {
+        "singular": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினியை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினியை",
+        "example": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினி தற்போதைய பாதுகாப்பை உடைக்கக்கூடும்."
+      },
+      "heading": {
+        "term": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினி"
+      },
+      "tag": {
+        "term": "குவாண்டம் கணினி"
+      },
+      "ui": {
+        "term": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினி"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினி",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினிகள்"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Descriptive rendering: 'தொடர்புடைய' would read as merely 'related to cryptography'; the term means able to break cryptography in practice."
+  },
+  "q-day": {
+    "term": "Q-தினம்",
+    "aliases": [],
+    "transliteration": "Q-thinam",
+    "morphology": {
+      "noun": {
+        "singular": "Q-தினத்தை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q-தினத்தை",
+        "example": "Q-தினம் எப்போது வரும் என்பது யாருக்கும் தெரியாது."
+      },
+      "heading": {
+        "term": "Q-தினம்"
+      },
+      "tag": {
+        "term": "Q-தினம்"
+      },
+      "ui": {
+        "term": "Q-தினம்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept 'Q' in Latin as per instructions."
+  },
+  "harvest now, decrypt later": {
+    "term": "இப்போது சேகரி, பிறகு மறையீடு நீக்கு",
+    "aliases": [
+      "HNDL"
+    ],
+    "transliteration": "ippothu sekari, piragu maraiyeedu neekku",
+    "morphology": {
+      "noun": {
+        "singular": "இப்போது சேகரி, பிறகு மறையீடு நீக்கு"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "இப்போது சேகரி, பிறகு மறையீடு நீக்கு",
+        "example": "தாக்குபவர்கள் 'இப்போது சேகரி, பிறகு மறையீடு நீக்கு' என்ற உத்தியைப் பயன்படுத்துகின்றனர்."
+      },
+      "heading": {
+        "term": "இப்போது சேகரி, பிறகு மறையீடு நீக்கு"
+      },
+      "tag": {
+        "term": "இப்போது சேகரி, பிறகு மறையீடு நீக்கு"
+      },
+      "ui": {
+        "term": "இப்போது சேகரி, பிறகு மறையீடு நீக்கு"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a slogan."
+  },
+  "shor's algorithm": {
+    "term": "ஷோர் நெறிமுறை",
+    "aliases": [
+      "Shor's algorithm"
+    ],
+    "transliteration": "shor nerimurai",
+    "morphology": {
+      "noun": {
+        "singular": "ஷோர் நெறிமுறையை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஷோர் நெறிமுறையை",
+        "example": "ஷோர் நெறிமுறை RSA பாதுகாப்பை உடைக்க வல்லது."
+      },
+      "heading": {
+        "term": "ஷோர் நெறிமுறை"
+      },
+      "tag": {
+        "term": "ஷோர் நெறிமுறை"
+      },
+      "ui": {
+        "term": "ஷோர் நெறிமுறை"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated the name Shor and translated algorithm."
+  },
+  "grover's algorithm": {
+    "term": "குரோவர் நெறிமுறை",
+    "aliases": [
+      "Grover's algorithm"
+    ],
+    "transliteration": "kurovar nerimurai",
+    "morphology": {
+      "noun": {
+        "singular": "குரோவர் நெறிமுறையை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "குரோவர் நெறிமுறையை",
+        "example": "குரோவர் நெறிமுறை ஹாஷ் செயற்கூறுகளின் பாதுகாப்பைக் குறைக்கிறது."
+      },
+      "heading": {
+        "term": "குரோவர் நெறிமுறை"
+      },
+      "tag": {
+        "term": "குரோவர் நெறிமுறை"
+      },
+      "ui": {
+        "term": "குரோவர் நெறிமுறை"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated the name Grover and translated algorithm."
+  },
+  "cryptographic agility": {
+    "term": "குறியாக்கவியல் சுறுசுறுப்பு",
+    "aliases": [],
+    "transliteration": "kuriyaakkaviyal surusuruppu",
+    "morphology": {
+      "noun": {
+        "singular": "குறியாக்கவியல் சுறுசுறுப்பை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "குறியாக்கவியல் சுறுசுறுப்பை",
+        "example": "எதிர்காலப் பாதுகாப்பிற்கு குறியாக்கவியல் சுறுசுறுப்பு அவசியம்."
+      },
+      "heading": {
+        "term": "குறியாக்கவியல் சுறுசுறுப்பு"
+      },
+      "tag": {
+        "term": "குறியாக்கவியல் சுறுசுறுப்பு"
+      },
+      "ui": {
+        "term": "குறியாக்கவியல் சுறுசுறுப்பு"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated 'agility' as 'சுறுசுறுப்பு' (flexibility/agility)."
+  },
+  "hash-based signature": {
+    "term": "ஹாஷ் அடிப்படையிலான கையொப்பம்",
+    "aliases": [],
+    "transliteration": "haash adippadaiyilaana kaiyoppam",
+    "morphology": {
+      "noun": {
+        "singular": "ஹாஷ் அடிப்படையிலான கையொப்பத்தை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஹாஷ் அடிப்படையிலான கையொப்பத்தை",
+        "example": "எத்திரியம் ஹாஷ் அடிப்படையிலான கையொப்பங்களைப் பயன்படுத்தத் திட்டமிட்டுள்ளது."
+      },
+      "heading": {
+        "term": "ஹாஷ் அடிப்படையிலான கையொப்பம்"
+      },
+      "tag": {
+        "term": "ஹாஷ் அடிப்படையிலான கையொப்பம்"
+      },
+      "ui": {
+        "term": "ஹாஷ் அடிப்படையிலான கையொப்பம்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ஹாஷ் அடிப்படையிலான கையொப்பம்",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ஹாஷ் அடிப்படையிலான கையொப்பங்கள்"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reused 'ஹாஷ்' and 'கையொப்பம்'."
+  },
+  "one-time signature": {
+    "term": "ஒருமுறை கையொப்பம்",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "orumurai kaiyoppam",
+    "morphology": {
+      "noun": {
+        "singular": "ஒருமுறை கையொப்பத்தை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஒருமுறை கையொப்பத்தை",
+        "example": "ஒருமுறை கையொப்பம் ஒரு செய்தியை மட்டுமே பாதுகாப்பாக கையொப்பமிட அனுமதிக்கிறது."
+      },
+      "heading": {
+        "term": "ஒருமுறை கையொப்பம்"
+      },
+      "tag": {
+        "term": "ஒருமுறை கையொப்பம்"
+      },
+      "ui": {
+        "term": "ஒருமுறை கையொப்பம்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ஒருமுறை கையொப்பம்",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ஒருமுறை கையொப்பங்கள்"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated 'one-time' as 'ஒருமுறை'."
+  },
+  "lattice-based cryptography": {
+    "term": "லேட்டிஸ் அடிப்படையிலான குறியாக்கவியல்",
+    "aliases": [],
+    "transliteration": "lettis adippadaiyilaana kuriyaakkaviyal",
+    "morphology": {
+      "noun": {
+        "singular": "லேட்டிஸ் அடிப்படையிலான குறியாக்கவியலை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "லேட்டிஸ் அடிப்படையிலான குறியாக்கவியலை",
+        "example": "லேட்டிஸ் அடிப்படையிலான குறியாக்கவியல் குவாண்டம் தாக்குதல்களைத் தாங்கக்கூடியது."
+      },
+      "heading": {
+        "term": "லேட்டிஸ் அடிப்படையிலான குறியாக்கவியல்"
+      },
+      "tag": {
+        "term": "லேட்டிஸ் அடிப்படையிலான குறியாக்கவியல்"
+      },
+      "ui": {
+        "term": "லேட்டிஸ் அடிப்படையிலான குறியாக்கவியல்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated 'lattice' as it is a specific mathematical concept."
+  },
+  "signature aggregation": {
+    "term": "கையொப்ப ஒருங்கிணைப்பு",
+    "aliases": [],
+    "transliteration": "kaiyoppa orunginaippu",
+    "morphology": {
+      "noun": {
+        "singular": "கையொப்ப ஒருங்கிணைப்பை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "கையொப்ப ஒருங்கிணைப்பை",
+        "example": "கையொப்ப ஒருங்கிணைப்பு சரிபார்ப்பு நேரத்தைக் குறைக்கிறது."
+      },
+      "heading": {
+        "term": "கையொப்ப ஒருங்கிணைப்பு"
+      },
+      "tag": {
+        "term": "கையொப்ப ஒருங்கிணைப்பு"
+      },
+      "ui": {
+        "term": "கையொப்ப ஒருங்கிணைப்பு"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated 'aggregation' as 'ஒருங்கிணைப்பு'."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "எத்திரியம் XMSS-ஐப் பயன்படுத்தப் பரிந்துரைக்கிறது."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST ML-DSA-ஐ தரநிலையாக வெளியிட்டுள்ளது."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon சிறிய கையொப்பங்களை உருவாக்குகிறது."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon ஹாஷ் செயற்கூறு ZK-சான்றுகளுக்கு உகந்தது."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "ஒரு zkVM நிரலின் செயல்பாட்டைச் சரிபார்க்க உதவுகிறது."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "leanSig எத்திரியம் சரிபார்ப்பவர்களுக்காக உருவாக்கப்படுகிறது."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "leanVM கையொப்பங்களை ஒருங்கிணைக்கப் பயன்படுகிறது."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept in Latin script."
+  },
+  "lean ethereum": {
+    "term": "Lean எத்திரியம்",
+    "aliases": [],
+    "transliteration": "Lean ethiriyam",
+    "morphology": {
+      "noun": {
+        "singular": "Lean எத்திரியத்தை"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean எத்திரியத்தை",
+        "example": "Lean எத்திரியம் குவாண்டம்-பிந்தைய பாதுகாப்பை நோக்கமாகக் கொண்டுள்ளது."
+      },
+      "heading": {
+        "term": "Lean எத்திரியம்"
+      },
+      "tag": {
+        "term": "Lean எத்திரியம்"
+      },
+      "ui": {
+        "term": "Lean எத்திரியம்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept 'Lean' in Latin and transliterated 'Ethereum' as per reference."
+  },
   "bytecode": {
     "term": "பைட் குறியீடு",
     "aliases": [

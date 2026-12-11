@@ -6869,6 +6869,826 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "kriptografi pasca-kuantum",
+    "aliases": [
+      "PQC",
+      "kriptografi post-quantum"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kriptografi pasca-kuantum"
+      },
+      "verb": null,
+      "adjective": "pasca-kuantum",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Indonesian adjectives do not inflect for gender."
+    },
+    "contexts": {
+      "prose": {
+        "term": "kriptografi pasca-kuantum",
+        "example": "NIST telah menerbitkan standar pertama untuk kriptografi pasca-kuantum."
+      },
+      "heading": {
+        "term": "Kriptografi pasca-kuantum"
+      },
+      "tag": {
+        "term": "Kriptografi pasca-kuantum"
+      },
+      "ui": {
+        "term": "Kriptografi pasca-kuantum"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "quantum resistance": {
+    "term": "ketahanan kuantum",
+    "aliases": [
+      "resistensi kuantum"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ketahanan kuantum"
+      },
+      "verb": null,
+      "adjective": "tahan kuantum",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Indonesian adjectives do not inflect for gender."
+    },
+    "contexts": {
+      "prose": {
+        "term": "ketahanan kuantum",
+        "example": "Skema tanda tangan berbasis hash diyakini memiliki ketahanan kuantum."
+      },
+      "heading": {
+        "term": "Ketahanan kuantum"
+      },
+      "tag": {
+        "term": "Ketahanan kuantum"
+      },
+      "ui": {
+        "term": "Ketahanan kuantum"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "komputer kuantum yang relevan secara kriptografis",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "komputer kuantum yang relevan secara kriptografis"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "komputer kuantum yang relevan secara kriptografis",
+        "example": "Belum ada komputer kuantum yang relevan secara kriptografis yang didemonstrasikan ke publik."
+      },
+      "heading": {
+        "term": "Komputer kuantum yang relevan secara kriptografis"
+      },
+      "tag": {
+        "term": "Komputer kuantum yang relevan secara kriptografis"
+      },
+      "ui": {
+        "term": "Komputer kuantum yang relevan secara kriptografis"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "q-day": {
+    "term": "hari-Q",
+    "aliases": [
+      "Q-day"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "hari-Q"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "hari-Q",
+        "example": "Tidak ada yang tahu kapan hari-Q akan tiba."
+      },
+      "heading": {
+        "term": "Hari-Q"
+      },
+      "tag": {
+        "term": "Hari-Q"
+      },
+      "ui": {
+        "term": "Hari-Q"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "Translated 'day' to 'hari' while keeping 'Q' in Latin script."
+  },
+  "harvest now, decrypt later": {
+    "term": "panen sekarang, dekripsi nanti",
+    "aliases": [
+      "HNDL",
+      "simpan sekarang, dekripsi nanti"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "panen sekarang, dekripsi nanti"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "panen sekarang, dekripsi nanti",
+        "example": "Serangan panen sekarang, dekripsi nanti merupakan ancaman bagi data yang dienkripsi hari ini."
+      },
+      "heading": {
+        "term": "Panen sekarang, dekripsi nanti"
+      },
+      "tag": {
+        "term": "Panen sekarang, dekripsi nanti"
+      },
+      "ui": {
+        "term": "Panen sekarang, dekripsi nanti"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": null
+  },
+  "shor's algorithm": {
+    "term": "algoritma Shor",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "algoritma Shor"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "algoritma Shor",
+        "example": "Algoritma Shor dapat memecahkan kriptografi kurva eliptik pada komputer kuantum."
+      },
+      "heading": {
+        "term": "Algoritma Shor"
+      },
+      "tag": {
+        "term": "Algoritma Shor"
+      },
+      "ui": {
+        "term": "Algoritma Shor"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "grover's algorithm": {
+    "term": "algoritma Grover",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "algoritma Grover"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "algoritma Grover",
+        "example": "Algoritma Grover melemahkan fungsi hash tetapi tidak memecahkannya sepenuhnya."
+      },
+      "heading": {
+        "term": "Algoritma Grover"
+      },
+      "tag": {
+        "term": "Algoritma Grover"
+      },
+      "ui": {
+        "term": "Algoritma Grover"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographic agility": {
+    "term": "kelincahan kriptografis",
+    "aliases": [
+      "agilitas kriptografis"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kelincahan kriptografis"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kelincahan kriptografis",
+        "example": "Kelincahan kriptografis memungkinkan Ethereum untuk beralih ke skema pasca-kuantum."
+      },
+      "heading": {
+        "term": "Kelincahan kriptografis"
+      },
+      "tag": {
+        "term": "Kelincahan kriptografis"
+      },
+      "ui": {
+        "term": "Kelincahan kriptografis"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "hash-based signature": {
+    "term": "tanda tangan berbasis hash",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tanda tangan berbasis hash"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tanda tangan berbasis hash",
+        "example": "Tanda tangan berbasis hash adalah kandidat utama untuk Ethereum pasca-kuantum."
+      },
+      "heading": {
+        "term": "Tanda tangan berbasis hash"
+      },
+      "tag": {
+        "term": "Tanda tangan berbasis hash"
+      },
+      "ui": {
+        "term": "Tanda tangan berbasis hash"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "one-time signature": {
+    "term": "tanda tangan satu kali",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tanda tangan satu kali"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tanda tangan satu kali",
+        "example": "Tanda tangan satu kali adalah blok bangunan untuk skema seperti XMSS."
+      },
+      "heading": {
+        "term": "Tanda tangan satu kali"
+      },
+      "tag": {
+        "term": "Tanda tangan satu kali"
+      },
+      "ui": {
+        "term": "Tanda tangan satu kali"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "lattice-based cryptography": {
+    "term": "kriptografi berbasis kisi",
+    "aliases": [
+      "kriptografi lattice"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kriptografi berbasis kisi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kriptografi berbasis kisi",
+        "example": "ML-DSA adalah skema tanda tangan kriptografi berbasis kisi."
+      },
+      "heading": {
+        "term": "Kriptografi berbasis kisi"
+      },
+      "tag": {
+        "term": "Kriptografi berbasis kisi"
+      },
+      "ui": {
+        "term": "Kriptografi berbasis kisi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "signature aggregation": {
+    "term": "agregasi tanda tangan",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "agregasi tanda tangan"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "agregasi tanda tangan",
+        "example": "Lapisan konsensus Ethereum saat ini bergantung pada agregasi tanda tangan BLS."
+      },
+      "heading": {
+        "term": "Agregasi tanda tangan"
+      },
+      "tag": {
+        "term": "Agregasi tanda tangan"
+      },
+      "ui": {
+        "term": "Agregasi tanda tangan"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "Tanda tangan validator yang diusulkan untuk Ethereum dibangun di atas XMSS."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST menerbitkan ML-DSA sebagai standar tanda tangan berbasis kisi."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon adalah skema tanda tangan berbasis kisi yang ringkas."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon dirancang agar murah untuk dihitung di dalam sistem bukti tanpa pengetahuan."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "Sebuah zkEVM adalah jenis zkVM yang menjalankan bytecode EVM."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "Proyek leanSig sedang mengembangkan skema tanda tangan berbasis hash untuk validator Ethereum."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "Pengembang sedang membangun leanVM untuk mengagregasi tanda tangan pasca-kuantum."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "lean ethereum": {
+    "term": "Lean Ethereum",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Lean Ethereum"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean Ethereum",
+        "example": "Program Lean Ethereum bertujuan untuk mendesain ulang lapisan konsensus dengan keamanan pasca-kuantum."
+      },
+      "heading": {
+        "term": "Lean Ethereum"
+      },
+      "tag": {
+        "term": "Lean Ethereum"
+      },
+      "ui": {
+        "term": "Lean Ethereum"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
   "bytecode": {
     "term": "kode bita",
     "aliases": [

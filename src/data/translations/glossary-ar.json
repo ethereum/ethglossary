@@ -7889,6 +7889,849 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "علم التشفير ما بعد الكم",
+    "aliases": [
+      "تشفير ما بعد الكم",
+      "علم التشفير ما بعد الكوانتم",
+      "PQC"
+    ],
+    "transliteration": "'ilm al-tashfeer ma ba'd al-kamm",
+    "morphology": {
+      "noun": {
+        "singular": "علم التشفير ما بعد الكم"
+      },
+      "verb": null,
+      "adjective": "ما بعد الكم",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Invariable phrase used as an adjective."
+    },
+    "contexts": {
+      "prose": {
+        "term": "علم التشفير ما بعد الكم",
+        "example": "يهدف علم التشفير ما بعد الكم إلى حماية البيانات من هجمات الحواسيب الكمية المستقبلية."
+      },
+      "heading": {
+        "term": "علم التشفير ما بعد الكم"
+      },
+      "tag": {
+        "term": "تشفير ما بعد الكم"
+      },
+      "ui": {
+        "term": "علم التشفير ما بعد الكم"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard Arabic translation for post-quantum cryptography."
+  },
+  "quantum resistance": {
+    "term": "مقاومة الكم",
+    "aliases": [
+      "المقاومة الكمية"
+    ],
+    "transliteration": "muqawamat al-kamm",
+    "morphology": {
+      "noun": {
+        "singular": "مقاومة الكم"
+      },
+      "verb": null,
+      "adjective": "مقاوم للكم",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Masculine singular form. Feminine: مقاومة للكم."
+    },
+    "contexts": {
+      "prose": {
+        "term": "مقاومة الكم",
+        "example": "تعتبر مقاومة الكم ميزة أساسية في تصميم التوقيعات الجديدة لشبكة إيثيريوم."
+      },
+      "heading": {
+        "term": "مقاومة الكم"
+      },
+      "tag": {
+        "term": "مقاومة الكم"
+      },
+      "ui": {
+        "term": "مقاومة الكم"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as resistance to quantum computers."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "حاسوب كمي قادر على كسر التشفير",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "hasoob kammi qadir 'ala kasr al-tashfeer",
+    "morphology": {
+      "noun": {
+        "singular": "حاسوب كمي قادر على كسر التشفير"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "حاسوب كمي قادر على كسر التشفير",
+        "example": "لا يزال بناء حاسوب كمي قادر على كسر التشفير تحديًا تقنيًا كبيرًا."
+      },
+      "heading": {
+        "term": "حاسوب كمي قادر على كسر التشفير"
+      },
+      "tag": {
+        "term": "حاسوب كمي"
+      },
+      "ui": {
+        "term": "حاسوب كمي قادر على كسر التشفير"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "zero": "حواسيب كمية قادرة على كسر التشفير",
+      "one": "حاسوب كمي قادر على كسر التشفير",
+      "two": "حاسوبان كميان قادران على كسر التشفير",
+      "few": "حواسيب كمية قادرة على كسر التشفير",
+      "many": "حواسيب كمية قادرة على كسر التشفير",
+      "other": "حواسيب كمية قادرة على كسر التشفير"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Descriptive rendering: 'ذو صلة' would read as merely 'related to cryptography'; the term means able to break cryptography in practice."
+  },
+  "q-day": {
+    "term": "يوم Q",
+    "aliases": [],
+    "transliteration": "yawm Q",
+    "morphology": {
+      "noun": {
+        "singular": "يوم Q"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "يوم Q",
+        "example": "يستعد مجتمع التشفير لمواجهة يوم Q من خلال تطوير خوارزميات جديدة."
+      },
+      "heading": {
+        "term": "يوم Q"
+      },
+      "tag": {
+        "term": "يوم Q"
+      },
+      "ui": {
+        "term": "يوم Q"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Q' in Latin script as requested, with a space before the Arabic word."
+  },
+  "harvest now, decrypt later": {
+    "term": "احصد الآن وفك التشفير لاحقًا",
+    "aliases": [
+      "اجمع الآن وفك التشفير لاحقًا",
+      "HNDL",
+      "SNDL"
+    ],
+    "transliteration": "ihsid al-aan wa-fukk al-tashfeer lahiqan",
+    "morphology": {
+      "noun": {
+        "singular": "احصد الآن وفك التشفير لاحقًا"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "احصد الآن وفك التشفير لاحقًا",
+        "example": "تعتبر هجمات احصد الآن وفك التشفير لاحقًا تهديدًا للبيانات المشفرة بخوارزميات تقليدية."
+      },
+      "heading": {
+        "term": "احصد الآن وفك التشفير لاحقًا"
+      },
+      "tag": {
+        "term": "احصد الآن"
+      },
+      "ui": {
+        "term": "احصد الآن وفك التشفير لاحقًا"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a slogan maintaining the contrast."
+  },
+  "shor's algorithm": {
+    "term": "خوارزمية شور",
+    "aliases": [],
+    "transliteration": "khawarizmiyyat Shor",
+    "morphology": {
+      "noun": {
+        "singular": "خوارزمية شور"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "خوارزمية شور",
+        "example": "تستطيع خوارزمية شور كسر تشفير RSA إذا تم تشغيلها على حاسوب كمي قوي."
+      },
+      "heading": {
+        "term": "خوارزمية شور"
+      },
+      "tag": {
+        "term": "خوارزمية شور"
+      },
+      "ui": {
+        "term": "خوارزمية شور"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterates Shor to شور."
+  },
+  "grover's algorithm": {
+    "term": "خوارزمية غروفر",
+    "aliases": [],
+    "transliteration": "khawarizmiyyat Grover",
+    "morphology": {
+      "noun": {
+        "singular": "خوارزمية غروفر"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "خوارزمية غروفر",
+        "example": "تؤدي خوارزمية غروفر إلى إضعاف دوال التجزئة ولكنها لا تكسرها بالكامل."
+      },
+      "heading": {
+        "term": "خوارزمية غروفر"
+      },
+      "tag": {
+        "term": "خوارزمية غروفر"
+      },
+      "ui": {
+        "term": "خوارزمية غروفر"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterates Grover to غروفر."
+  },
+  "cryptographic agility": {
+    "term": "مرونة التشفير",
+    "aliases": [
+      "المرونة التشفيرية"
+    ],
+    "transliteration": "muroonat al-tashfeer",
+    "morphology": {
+      "noun": {
+        "singular": "مرونة التشفير"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "مرونة التشفير",
+        "example": "تسمح مرونة التشفير لشبكة إيثيريوم بالانتقال إلى خوارزميات جديدة بسلاسة."
+      },
+      "heading": {
+        "term": "مرونة التشفير"
+      },
+      "tag": {
+        "term": "مرونة التشفير"
+      },
+      "ui": {
+        "term": "مرونة التشفير"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard term for cryptographic agility."
+  },
+  "hash-based signature": {
+    "term": "توقيع قائم على التجزئة",
+    "aliases": [
+      "توقيع مبني على التجزئة"
+    ],
+    "transliteration": "tawqee' qa'im 'ala al-tajzi'a",
+    "morphology": {
+      "noun": {
+        "singular": "توقيع قائم على التجزئة"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "توقيع قائم على التجزئة",
+        "example": "يُعد أي توقيع قائم على التجزئة مرشحًا قويًا لتأمين إيثيريوم في عصر ما بعد الكم."
+      },
+      "heading": {
+        "term": "توقيع قائم على التجزئة"
+      },
+      "tag": {
+        "term": "توقيع التجزئة"
+      },
+      "ui": {
+        "term": "توقيع قائم على التجزئة"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "zero": "توقيعات قائمة على التجزئة",
+      "one": "توقيع قائم على التجزئة",
+      "two": "توقيعان قائمان على التجزئة",
+      "few": "توقيعات قائمة على التجزئة",
+      "many": "توقيعات قائمة على التجزئة",
+      "other": "توقيعات قائمة على التجزئة"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reuses 'توقيع' and 'تجزئة'."
+  },
+  "one-time signature": {
+    "term": "توقيع لمرة واحدة",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "tawqee' li-marra wahida",
+    "morphology": {
+      "noun": {
+        "singular": "توقيع لمرة واحدة"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "توقيع لمرة واحدة",
+        "example": "يُستخدم أي توقيع لمرة واحدة كعنصر بناء أساسي في مخططات التوقيع المتقدمة."
+      },
+      "heading": {
+        "term": "توقيع لمرة واحدة"
+      },
+      "tag": {
+        "term": "توقيع لمرة واحدة"
+      },
+      "ui": {
+        "term": "توقيع لمرة واحدة"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "zero": "توقيعات لمرة واحدة",
+      "one": "توقيع لمرة واحدة",
+      "two": "توقيعان لمرة واحدة",
+      "few": "توقيعات لمرة واحدة",
+      "many": "توقيعات لمرة واحدة",
+      "other": "توقيعات لمرة واحدة"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation."
+  },
+  "lattice-based cryptography": {
+    "term": "علم التشفير القائم على الشبكات",
+    "aliases": [
+      "تشفير الشبكات"
+    ],
+    "transliteration": "'ilm al-tashfeer al-qa'im 'ala al-shabakat",
+    "morphology": {
+      "noun": {
+        "singular": "علم التشفير القائم على الشبكات"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "علم التشفير القائم على الشبكات",
+        "example": "يعتمد علم التشفير القائم على الشبكات على مسائل رياضية معقدة يصعب على الحواسيب الكمية حلها."
+      },
+      "heading": {
+        "term": "علم التشفير القائم على الشبكات"
+      },
+      "tag": {
+        "term": "تشفير الشبكات"
+      },
+      "ui": {
+        "term": "علم التشفير القائم على الشبكات"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Uses 'الشبكات' for mathematical lattices."
+  },
+  "signature aggregation": {
+    "term": "تجميع التوقيعات",
+    "aliases": [],
+    "transliteration": "tajmee' al-tawqee'at",
+    "morphology": {
+      "noun": {
+        "singular": "تجميع التوقيعات"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "تجميع التوقيعات",
+        "example": "يساعد تجميع التوقيعات في تقليل حجم البيانات المطلوبة للتحقق من صحة الكتل."
+      },
+      "heading": {
+        "term": "تجميع التوقيعات"
+      },
+      "tag": {
+        "term": "تجميع التوقيعات"
+      },
+      "ui": {
+        "term": "تجميع التوقيعات"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation for aggregation."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "يُعد مخطط XMSS من الخيارات المطروحة لتأمين التوقيعات في إيثيريوم."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "نشر المعهد الوطني للمعايير والتقنية معيار ML-DSA للتوقيعات الرقمية."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "يتميز مخطط Falcon بإنتاج توقيعات أصغر حجمًا مقارنة بالبدائل الأخرى."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "تُستخدم دالة Poseidon بشكل واسع في أنظمة إثبات المعرفة الصفرية."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "تسمح آلة zkVM بالتحقق من صحة تنفيذ البرامج دون الحاجة لإعادة تشغيلها."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "يتم تطوير مخطط leanSig كبديل لتوقيعات BLS في إيثيريوم."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "تُبنى آلة leanVM لتجميع التوقيعات ما بعد الكم لشبكة إيثيريوم."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "lean ethereum": {
+    "term": "Lean إيثيريوم",
+    "aliases": [],
+    "transliteration": "Lean Ethereum",
+    "morphology": {
+      "noun": {
+        "singular": "Lean إيثيريوم"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean إيثيريوم",
+        "example": "يهدف برنامج Lean إيثيريوم إلى إعادة تصميم طبقات الشبكة لتحقيق أمان ما بعد الكم."
+      },
+      "heading": {
+        "term": "Lean إيثيريوم"
+      },
+      "tag": {
+        "term": "Lean إيثيريوم"
+      },
+      "ui": {
+        "term": "Lean إيثيريوم"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Lean' in Latin and uses the established translation for Ethereum."
+  },
   "bytecode": {
     "term": "رمز البايت",
     "aliases": [

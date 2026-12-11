@@ -7669,6 +7669,834 @@
     "confidence": "high",
     "notes": "Loanword 'kriptografia' is commonly used in ICT in Swahili, although 'usimbaji siri' is a descriptive alternative."
   },
+  "post-quantum cryptography": {
+    "term": "kriptografia ya baada ya kwanta",
+    "aliases": [
+      "PQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kriptografia ya baada ya kwanta"
+      },
+      "verb": null,
+      "adjective": "baada ya kwanta",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Invariable phrase used as an adjective."
+    },
+    "contexts": {
+      "prose": {
+        "term": "kriptografia ya baada ya kwanta",
+        "example": "NIST imechapisha viwango vipya vya kriptografia ya baada ya kwanta."
+      },
+      "heading": {
+        "term": "Kriptografia ya baada ya kwanta"
+      },
+      "tag": {
+        "term": "Kriptografia ya baada ya kwanta"
+      },
+      "ui": {
+        "term": "Kriptografia ya baada ya kwanta"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated using established terms for cryptography and quantum."
+  },
+  "quantum resistance": {
+    "term": "ukinzani wa kwanta",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ukinzani wa kwanta"
+      },
+      "verb": null,
+      "adjective": "inayokinza kwanta",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Takes class agreement prefix (e.g., 'inayokinza' for class 9)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "ukinzani wa kwanta",
+        "example": "Ukinzani wa kwanta ni muhimu kwa usalama wa mtandao wa Ethereum wa baadaye."
+      },
+      "heading": {
+        "term": "Ukinzani wa kwanta"
+      },
+      "tag": {
+        "term": "Ukinzani wa kwanta"
+      },
+      "ui": {
+        "term": "Ukinzani wa kwanta"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Direct translation of the concept."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "kompyuta ya kwanta yenye umuhimu wa kikriptografia",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kompyuta ya kwanta yenye umuhimu wa kikriptografia"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kompyuta ya kwanta yenye umuhimu wa kikriptografia",
+        "example": "Hakuna kompyuta ya kwanta yenye umuhimu wa kikriptografia iliyoundwa hadi sasa."
+      },
+      "heading": {
+        "term": "Kompyuta ya kwanta yenye umuhimu wa kikriptografia"
+      },
+      "tag": {
+        "term": "kompyuta ya kwanta"
+      },
+      "ui": {
+        "term": "Kompyuta ya kwanta yenye umuhimu wa kikriptografia"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "kompyuta ya kwanta yenye umuhimu wa kikriptografia",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "kompyuta za kwanta zenye umuhimu wa kikriptografia"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Noun class 9/10."
+  },
+  "q-day": {
+    "term": "Siku ya Q",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Siku ya Q"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Siku ya Q",
+        "example": "Watafiti wanajiandaa kwa Siku ya Q kwa kuunda mifumo mipya ya usalama."
+      },
+      "heading": {
+        "term": "Siku ya Q"
+      },
+      "tag": {
+        "term": "Siku ya Q"
+      },
+      "ui": {
+        "term": "Siku ya Q"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Q is kept in Latin script per instructions."
+  },
+  "harvest now, decrypt later": {
+    "term": "vuna sasa, fumbua baadaye",
+    "aliases": [
+      "HNDL"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "vuna sasa, fumbua baadaye"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "vuna sasa, fumbua baadaye",
+        "example": "Mbinu ya vuna sasa, fumbua baadaye inatishia usiri wa data za muda mrefu."
+      },
+      "heading": {
+        "term": "Vuna sasa, fumbua baadaye"
+      },
+      "tag": {
+        "term": "Vuna sasa, fumbua baadaye"
+      },
+      "ui": {
+        "term": "Vuna sasa, fumbua baadaye"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a slogan."
+  },
+  "shor's algorithm": {
+    "term": "aligoridhimi ya Shor",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "aligoridhimi ya Shor"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "aligoridhimi ya Shor",
+        "example": "Aligoridhimi ya Shor inaweza kuvunja usimbaji siri wa RSA."
+      },
+      "heading": {
+        "term": "Aligoridhimi ya Shor"
+      },
+      "tag": {
+        "term": "Aligoridhimi ya Shor"
+      },
+      "ui": {
+        "term": "Aligoridhimi ya Shor"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Person name kept in Latin."
+  },
+  "grover's algorithm": {
+    "term": "aligoridhimi ya Grover",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "aligoridhimi ya Grover"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "aligoridhimi ya Grover",
+        "example": "Aligoridhimi ya Grover inadhoofisha kazi za heshi lakini haizivunji kabisa."
+      },
+      "heading": {
+        "term": "Aligoridhimi ya Grover"
+      },
+      "tag": {
+        "term": "Aligoridhimi ya Grover"
+      },
+      "ui": {
+        "term": "Aligoridhimi ya Grover"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Person name kept in Latin."
+  },
+  "cryptographic agility": {
+    "term": "unyumbufu wa kikriptografia",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "unyumbufu wa kikriptografia"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "unyumbufu wa kikriptografia",
+        "example": "Unyumbufu wa kikriptografia unaruhusu Ethereum kubadilisha aligoridhimi za sahihi kwa urahisi."
+      },
+      "heading": {
+        "term": "Unyumbufu wa kikriptografia"
+      },
+      "tag": {
+        "term": "Unyumbufu wa kikriptografia"
+      },
+      "ui": {
+        "term": "Unyumbufu wa kikriptografia"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Agility translated as unyumbufu (flexibility/adaptability)."
+  },
+  "hash-based signature": {
+    "term": "sahihi inayotegemea heshi",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "sahihi inayotegemea heshi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "sahihi inayotegemea heshi",
+        "example": "XMSS ni mfano wa sahihi inayotegemea heshi."
+      },
+      "heading": {
+        "term": "Sahihi inayotegemea heshi"
+      },
+      "tag": {
+        "term": "Sahihi inayotegemea heshi"
+      },
+      "ui": {
+        "term": "Sahihi inayotegemea heshi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "sahihi inayotegemea heshi",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "sahihi zinazotegemea heshi"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Uses existing terms for signature and hash."
+  },
+  "one-time signature": {
+    "term": "sahihi ya mara moja",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "sahihi ya mara moja"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "sahihi ya mara moja",
+        "example": "Sahihi ya mara moja hutumika kusaini ujumbe mmoja tu kwa usalama."
+      },
+      "heading": {
+        "term": "Sahihi ya mara moja"
+      },
+      "tag": {
+        "term": "Sahihi ya mara moja"
+      },
+      "ui": {
+        "term": "Sahihi ya mara moja"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "sahihi ya mara moja",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "sahihi za mara moja"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Direct translation."
+  },
+  "lattice-based cryptography": {
+    "term": "kriptografia inayotegemea latisi",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kriptografia inayotegemea latisi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kriptografia inayotegemea latisi",
+        "example": "Kriptografia inayotegemea latisi inatoa ulinzi dhidi ya kompyuta za kwanta."
+      },
+      "heading": {
+        "term": "Kriptografia inayotegemea latisi"
+      },
+      "tag": {
+        "term": "Kriptografia inayotegemea latisi"
+      },
+      "ui": {
+        "term": "Kriptografia inayotegemea latisi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Lattice translated as latisi (mathematical term)."
+  },
+  "signature aggregation": {
+    "term": "ujumuishaji wa sahihi",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ujumuishaji wa sahihi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ujumuishaji wa sahihi",
+        "example": "Ujumuishaji wa sahihi unapunguza nafasi inayohitajika kuhifadhi data kwenye blockchain."
+      },
+      "heading": {
+        "term": "Ujumuishaji wa sahihi"
+      },
+      "tag": {
+        "term": "Ujumuishaji wa sahihi"
+      },
+      "ui": {
+        "term": "Ujumuishaji wa sahihi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Aggregation translated as ujumuishaji."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "Ethereum inapendekeza kutumia XMSS kwa sahihi za wathibitishaji."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST imechapisha ML-DSA kama kiwango kipya cha sahihi za kidijitali."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon inatoa sahihi ndogo zaidi ikilinganishwa na ML-DSA."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon ni kazi ya heshi iliyoundwa kwa ajili ya mifumo ya uthibitisho wa maarifa-sifuri."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "Kutumia zkVM kunaruhusu uthibitishaji wa programu bila kuiendesha upya."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "Mradi wa leanSig unalenga kuboresha sahihi za wathibitishaji wa Ethereum."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "Wasanidi wanaunda leanVM ili kujumuisha sahihi za baada ya kwanta."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin."
+  },
+  "lean ethereum": {
+    "term": "Lean Ethereum",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Lean Ethereum"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean Ethereum",
+        "example": "Mpango wa Lean Ethereum unalenga kuleta usalama wa baada ya kwanta kwenye mtandao."
+      },
+      "heading": {
+        "term": "Lean Ethereum"
+      },
+      "tag": {
+        "term": "Lean Ethereum"
+      },
+      "ui": {
+        "term": "Lean Ethereum"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Both words kept in Latin per instructions."
+  },
   "bytecode": {
     "term": "msimbo wa baiti",
     "aliases": [

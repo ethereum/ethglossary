@@ -7335,6 +7335,839 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি",
+    "aliases": [
+      "PQC"
+    ],
+    "transliteration": "post-koyantam kriptografi",
+    "morphology": {
+      "noun": {
+        "singular": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি"
+      },
+      "verb": null,
+      "adjective": "পোস্ট-কোয়ান্টাম",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Base adjective form for post-quantum."
+    },
+    "contexts": {
+      "prose": {
+        "term": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি",
+        "example": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি ভবিষ্যতের কোয়ান্টাম কম্পিউটারের আক্রমণ থেকে ডেটা সুরক্ষিত রাখে।"
+      },
+      "heading": {
+        "term": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি"
+      },
+      "tag": {
+        "term": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি"
+      },
+      "ui": {
+        "term": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated using established transliteration for 'post-quantum' and the existing reference for 'cryptography'."
+  },
+  "quantum resistance": {
+    "term": "কোয়ান্টাম প্রতিরোধ",
+    "aliases": [],
+    "transliteration": "koyantam protirodh",
+    "morphology": {
+      "noun": {
+        "singular": "কোয়ান্টাম প্রতিরোধ"
+      },
+      "verb": null,
+      "adjective": "কোয়ান্টাম-প্রতিরোধী",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Adjective form meaning quantum-resistant."
+    },
+    "contexts": {
+      "prose": {
+        "term": "কোয়ান্টাম প্রতিরোধ",
+        "example": "ইথেরিয়ামের ভবিষ্যতের জন্য কোয়ান্টাম প্রতিরোধ অত্যন্ত গুরুত্বপূর্ণ।"
+      },
+      "heading": {
+        "term": "কোয়ান্টাম প্রতিরোধ"
+      },
+      "tag": {
+        "term": "কোয়ান্টাম প্রতিরোধ"
+      },
+      "ui": {
+        "term": "কোয়ান্টাম প্রতিরোধ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated literally as quantum resistance."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "kriptografikbhabe prashongik koyantam kompiutar",
+    "morphology": {
+      "noun": {
+        "singular": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার",
+        "example": "একটি ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার বর্তমানের অনেক এনক্রিপশন ভেঙে ফেলতে পারে।"
+      },
+      "heading": {
+        "term": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার"
+      },
+      "tag": {
+        "term": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার"
+      },
+      "ui": {
+        "term": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটারগুলো"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated directly while keeping the technical meaning intact."
+  },
+  "q-day": {
+    "term": "Q-দিন",
+    "aliases": [],
+    "transliteration": "Q-din",
+    "morphology": {
+      "noun": {
+        "singular": "Q-দিন"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q-দিন",
+        "example": "Q-দিন কবে আসবে তা কেউ নিশ্চিত করে বলতে পারে না।"
+      },
+      "heading": {
+        "term": "Q-দিন"
+      },
+      "tag": {
+        "term": "Q-দিন"
+      },
+      "ui": {
+        "term": "Q-দিন"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept 'Q' in Latin script as per instructions."
+  },
+  "harvest now, decrypt later": {
+    "term": "এখন সংগ্রহ, পরে ডিক্রিপ্ট",
+    "aliases": [
+      "HNDL"
+    ],
+    "transliteration": "ekhon shongroho, pore dikript",
+    "morphology": {
+      "noun": {
+        "singular": "এখন সংগ্রহ, পরে ডিক্রিপ্ট"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "এখন সংগ্রহ, পরে ডিক্রিপ্ট",
+        "example": "আক্রমণকারীরা 'এখন সংগ্রহ, পরে ডিক্রিপ্ট' কৌশল ব্যবহার করে এনক্রিপ্ট করা ডেটা চুরি করছে।"
+      },
+      "heading": {
+        "term": "এখন সংগ্রহ, পরে ডিক্রিপ্ট"
+      },
+      "tag": {
+        "term": "এখন সংগ্রহ, পরে ডিক্রিপ্ট"
+      },
+      "ui": {
+        "term": "এখন সংগ্রহ, পরে ডিক্রিপ্ট"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a natural two-part phrase."
+  },
+  "shor's algorithm": {
+    "term": "শোরের অ্যালগরিদম",
+    "aliases": [],
+    "transliteration": "shorer algoridom",
+    "morphology": {
+      "noun": {
+        "singular": "শোরের অ্যালগরিদম"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "শোরের অ্যালগরিদম",
+        "example": "যথেষ্ট শক্তিশালী কোয়ান্টাম কম্পিউটারে শোরের অ্যালগরিদম ব্যবহার করে বর্তমান পাবলিক-কী এনক্রিপশন ভাঙা সম্ভব।"
+      },
+      "heading": {
+        "term": "শোরের অ্যালগরিদম"
+      },
+      "tag": {
+        "term": "শোরের অ্যালগরিদম"
+      },
+      "ui": {
+        "term": "শোরের অ্যালগরিদম"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated the person's name and translated algorithm."
+  },
+  "grover's algorithm": {
+    "term": "গ্রোভারের অ্যালগরিদম",
+    "aliases": [],
+    "transliteration": "grovarer algoridom",
+    "morphology": {
+      "noun": {
+        "singular": "গ্রোভারের অ্যালগরিদম"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "গ্রোভারের অ্যালগরিদম",
+        "example": "গ্রোভারের অ্যালগরিদম হ্যাশ ফাংশনের নিরাপত্তা কমিয়ে দেয়।"
+      },
+      "heading": {
+        "term": "গ্রোভারের অ্যালগরিদম"
+      },
+      "tag": {
+        "term": "গ্রোভারের অ্যালগরিদম"
+      },
+      "ui": {
+        "term": "গ্রোভারের অ্যালগরিদম"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated the person's name and translated algorithm."
+  },
+  "cryptographic agility": {
+    "term": "ক্রিপ্টোগ্রাফিক নমনীয়তা",
+    "aliases": [
+      "ক্রিপ্টোগ্রাফিক এজিলিটি"
+    ],
+    "transliteration": "kriptografik nomoniyota",
+    "morphology": {
+      "noun": {
+        "singular": "ক্রিপ্টোগ্রাফিক নমনীয়তা"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ক্রিপ্টোগ্রাফিক নমনীয়তা",
+        "example": "সিস্টেম আপগ্রেড করার জন্য ক্রিপ্টোগ্রাফিক নমনীয়তা থাকা প্রয়োজন।"
+      },
+      "heading": {
+        "term": "ক্রিপ্টোগ্রাফিক নমনীয়তা"
+      },
+      "tag": {
+        "term": "ক্রিপ্টোগ্রাফিক নমনীয়তা"
+      },
+      "ui": {
+        "term": "ক্রিপ্টোগ্রাফিক নমনীয়তা"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated agility as 'নমনীয়তা' (flexibility/agility in swapping)."
+  },
+  "hash-based signature": {
+    "term": "হ্যাশ-ভিত্তিক স্বাক্ষর",
+    "aliases": [],
+    "transliteration": "hyash-bhittik shakkhor",
+    "morphology": {
+      "noun": {
+        "singular": "হ্যাশ-ভিত্তিক স্বাক্ষর"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "হ্যাশ-ভিত্তিক স্বাক্ষর",
+        "example": "হ্যাশ-ভিত্তিক স্বাক্ষর কোয়ান্টাম আক্রমণের বিরুদ্ধে সুরক্ষিত বলে মনে করা হয়।"
+      },
+      "heading": {
+        "term": "হ্যাশ-ভিত্তিক স্বাক্ষর"
+      },
+      "tag": {
+        "term": "হ্যাশ-ভিত্তিক স্বাক্ষর"
+      },
+      "ui": {
+        "term": "হ্যাশ-ভিত্তিক স্বাক্ষর"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "হ্যাশ-ভিত্তিক স্বাক্ষর",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "হ্যাশ-ভিত্তিক স্বাক্ষরগুলো"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reused existing translations for hash and signature."
+  },
+  "one-time signature": {
+    "term": "এককালীন স্বাক্ষর",
+    "aliases": [
+      "ওয়ান-টাইম স্বাক্ষর",
+      "OTS"
+    ],
+    "transliteration": "ekkalin shakkhor",
+    "morphology": {
+      "noun": {
+        "singular": "এককালীন স্বাক্ষর"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "এককালীন স্বাক্ষর",
+        "example": "এককালীন স্বাক্ষর পদ্ধতিতে একটি কী দিয়ে কেবল একবারই স্বাক্ষর করা নিরাপদ।"
+      },
+      "heading": {
+        "term": "এককালীন স্বাক্ষর"
+      },
+      "tag": {
+        "term": "এককালীন স্বাক্ষর"
+      },
+      "ui": {
+        "term": "এককালীন স্বাক্ষর"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "এককালীন স্বাক্ষর",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "এককালীন স্বাক্ষরগুলো"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated 'one-time' as 'এককালীন' (single-use)."
+  },
+  "lattice-based cryptography": {
+    "term": "ল্যাটিস-ভিত্তিক ক্রিপ্টোগ্রাফি",
+    "aliases": [],
+    "transliteration": "lyatis-bhittik kriptografi",
+    "morphology": {
+      "noun": {
+        "singular": "ল্যাটিস-ভিত্তিক ক্রিপ্টোগ্রাফি"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ল্যাটিস-ভিত্তিক ক্রিপ্টোগ্রাফি",
+        "example": "ল্যাটিস-ভিত্তিক ক্রিপ্টোগ্রাফি পোস্ট-কোয়ান্টাম নিরাপত্তার একটি প্রধান ভিত্তি।"
+      },
+      "heading": {
+        "term": "ল্যাটিস-ভিত্তিক ক্রিপ্টোগ্রাফি"
+      },
+      "tag": {
+        "term": "ল্যাটিস-ভিত্তিক ক্রিপ্টোগ্রাফি"
+      },
+      "ui": {
+        "term": "ল্যাটিস-ভিত্তিক ক্রিপ্টোগ্রাফি"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated lattice as it is the standard mathematical term used in Bengali tech contexts."
+  },
+  "signature aggregation": {
+    "term": "স্বাক্ষর একত্রীকরণ",
+    "aliases": [
+      "স্বাক্ষর অ্যাগ্রিগেশন"
+    ],
+    "transliteration": "shakkhor ekotrikoron",
+    "morphology": {
+      "noun": {
+        "singular": "স্বাক্ষর একত্রীকরণ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "স্বাক্ষর একত্রীকরণ",
+        "example": "ইথেরিয়ামের কনসেনসাস লেয়ারে স্বাক্ষর একত্রীকরণ ব্যবহার করা হয়।"
+      },
+      "heading": {
+        "term": "স্বাক্ষর একত্রীকরণ"
+      },
+      "tag": {
+        "term": "স্বাক্ষর একত্রীকরণ"
+      },
+      "ui": {
+        "term": "স্বাক্ষর একত্রীকরণ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated aggregation as 'একত্রীকরণ'."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "ইথেরিয়ামের প্রস্তাবিত ভ্যালিডেটর স্বাক্ষরগুলো XMSS এর উপর ভিত্তি করে তৈরি।"
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per script_rule."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "নিস্ট (NIST) ২০২৪ সালে ML-DSA কে ডিজিটাল স্বাক্ষরের মান হিসেবে প্রকাশ করেছে।"
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per script_rule."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon হলো একটি ল্যাটিস-ভিত্তিক স্বাক্ষর পদ্ধতি।"
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per script_rule."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "জিরো-নলেজ প্রুফ সিস্টেমে Poseidon হ্যাশ ফাংশন ব্যবহার করা সাশ্রয়ী।"
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per script_rule."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "একটি zkVM এর মাধ্যমে প্রোগ্রাম না চালিয়েই তার সঠিকতা প্রমাণ করা যায়।"
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per script_rule."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "ইথেরিয়াম ভ্যালিডেটরদের জন্য leanSig তৈরি করা হচ্ছে।"
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per script_rule."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "পোস্ট-কোয়ান্টাম স্বাক্ষর একত্রীকরণের জন্য leanVM তৈরি করা হচ্ছে।"
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per script_rule."
+  },
+  "lean ethereum": {
+    "term": "Lean ইথেরিয়াম",
+    "aliases": [],
+    "transliteration": "Lean itheryam",
+    "morphology": {
+      "noun": {
+        "singular": "Lean ইথেরিয়াম"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean ইথেরিয়াম",
+        "example": "Lean ইথেরিয়াম গবেষণার অন্যতম লক্ষ্য হলো পোস্ট-কোয়ান্টাম নিরাপত্তা নিশ্চিত করা।"
+      },
+      "heading": {
+        "term": "Lean ইথেরিয়াম"
+      },
+      "tag": {
+        "term": "Lean ইথেরিয়াম"
+      },
+      "ui": {
+        "term": "Lean ইথেরিয়াম"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept 'Lean' in Latin and used the established Bengali transliteration for Ethereum."
+  },
   "bytecode": {
     "term": "বাইটকোড",
     "aliases": [],

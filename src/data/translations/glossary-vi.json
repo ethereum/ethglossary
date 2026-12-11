@@ -7019,6 +7019,830 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "mật mã học hậu lượng tử",
+    "aliases": [
+      "mật mã hậu lượng tử",
+      "PQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "mật mã học hậu lượng tử"
+      },
+      "verb": null,
+      "adjective": "hậu lượng tử",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Vietnamese adjectives follow the noun. 'Hậu lượng tử' is the standard translation for 'post-quantum'."
+    },
+    "contexts": {
+      "prose": {
+        "term": "mật mã học hậu lượng tử",
+        "example": "NIST đã công bố các tiêu chuẩn mật mã học hậu lượng tử đầu tiên vào năm 2024."
+      },
+      "heading": {
+        "term": "Mật mã học hậu lượng tử"
+      },
+      "tag": {
+        "term": "Mật mã học hậu lượng tử"
+      },
+      "ui": {
+        "term": "Mật mã học hậu lượng tử"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation in Vietnamese academic and technical contexts."
+  },
+  "quantum resistance": {
+    "term": "kháng lượng tử",
+    "aliases": [
+      "tính kháng lượng tử"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kháng lượng tử"
+      },
+      "verb": null,
+      "adjective": "kháng lượng tử",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Used as an adjective following the noun, e.g., 'chữ ký kháng lượng tử' (quantum-resistant signature)."
+    },
+    "contexts": {
+      "prose": {
+        "term": "kháng lượng tử",
+        "example": "Chữ ký dựa trên mã băm được cho là có tính kháng lượng tử."
+      },
+      "heading": {
+        "term": "Kháng lượng tử"
+      },
+      "tag": {
+        "term": "Kháng lượng tử"
+      },
+      "ui": {
+        "term": "Kháng lượng tử"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translates 'resistance' as 'kháng' or 'tính kháng'."
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "máy tính lượng tử có khả năng phá vỡ mật mã",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "máy tính lượng tử có khả năng phá vỡ mật mã"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "máy tính lượng tử có khả năng phá vỡ mật mã",
+        "example": "Hiện tại chưa có máy tính lượng tử có khả năng phá vỡ mật mã nào được công bố."
+      },
+      "heading": {
+        "term": "Máy tính lượng tử có khả năng phá vỡ mật mã"
+      },
+      "tag": {
+        "term": "Máy tính lượng tử có khả năng phá vỡ mật mã"
+      },
+      "ui": {
+        "term": "Máy tính lượng tử có khả năng phá vỡ mật mã"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "Descriptive translation as there is no established short term in Vietnamese for CRQC."
+  },
+  "q-day": {
+    "term": "ngày Q",
+    "aliases": [
+      "Q-day"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ngày Q"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ngày Q",
+        "example": "Không ai biết chính xác khi nào ngày Q sẽ đến."
+      },
+      "heading": {
+        "term": "Ngày Q"
+      },
+      "tag": {
+        "term": "Ngày Q"
+      },
+      "ui": {
+        "term": "Ngày Q"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Q' in Latin script per instructions."
+  },
+  "harvest now, decrypt later": {
+    "term": "thu thập trước, giải mã sau",
+    "aliases": [
+      "HNDL",
+      "lưu trữ trước, giải mã sau"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "thu thập trước, giải mã sau"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "thu thập trước, giải mã sau",
+        "example": "Chiến lược thu thập trước, giải mã sau là một mối đe dọa lớn đối với dữ liệu được mã hóa hiện nay."
+      },
+      "heading": {
+        "term": "Thu thập trước, giải mã sau"
+      },
+      "tag": {
+        "term": "Thu thập trước, giải mã sau"
+      },
+      "ui": {
+        "term": "Thu thập trước, giải mã sau"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Natural two-part phrase in Vietnamese."
+  },
+  "shor's algorithm": {
+    "term": "thuật toán Shor",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "thuật toán Shor"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "thuật toán Shor",
+        "example": "Thuật toán Shor có thể phá vỡ mật mã đường cong elip trên một máy tính lượng tử đủ mạnh."
+      },
+      "heading": {
+        "term": "Thuật toán Shor"
+      },
+      "tag": {
+        "term": "Thuật toán Shor"
+      },
+      "ui": {
+        "term": "Thuật toán Shor"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Person name kept in Latin per Vietnamese technical usage."
+  },
+  "grover's algorithm": {
+    "term": "thuật toán Grover",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "thuật toán Grover"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "thuật toán Grover",
+        "example": "Thuật toán Grover làm suy yếu các hàm băm nhưng không phá vỡ chúng hoàn toàn."
+      },
+      "heading": {
+        "term": "Thuật toán Grover"
+      },
+      "tag": {
+        "term": "Thuật toán Grover"
+      },
+      "ui": {
+        "term": "Thuật toán Grover"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Person name kept in Latin per Vietnamese technical usage."
+  },
+  "cryptographic agility": {
+    "term": "tính linh hoạt mật mã",
+    "aliases": [
+      "sự linh hoạt mật mã"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tính linh hoạt mật mã"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tính linh hoạt mật mã",
+        "example": "Tính linh hoạt mật mã cho phép Ethereum chuyển sang các sơ đồ hậu lượng tử thông qua các bản nâng cấp thông thường."
+      },
+      "heading": {
+        "term": "Tính linh hoạt mật mã"
+      },
+      "tag": {
+        "term": "Tính linh hoạt mật mã"
+      },
+      "ui": {
+        "term": "Tính linh hoạt mật mã"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation for agility in technical contexts."
+  },
+  "hash-based signature": {
+    "term": "chữ ký dựa trên mã băm",
+    "aliases": [
+      "chữ ký dựa trên hàm băm"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "chữ ký dựa trên mã băm"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "chữ ký dựa trên mã băm",
+        "example": "Chữ ký dựa trên mã băm là một ứng cử viên hàng đầu cho Ethereum hậu lượng tử."
+      },
+      "heading": {
+        "term": "Chữ ký dựa trên mã băm"
+      },
+      "tag": {
+        "term": "Chữ ký dựa trên mã băm"
+      },
+      "ui": {
+        "term": "Chữ ký dựa trên mã băm"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reuses 'chữ ký' and 'mã băm' from reference entries."
+  },
+  "one-time signature": {
+    "term": "chữ ký một lần",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "chữ ký một lần"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "chữ ký một lần",
+        "example": "Chữ ký một lần là nền tảng của các sơ đồ dựa trên mã băm như XMSS."
+      },
+      "heading": {
+        "term": "Chữ ký một lần"
+      },
+      "tag": {
+        "term": "Chữ ký một lần"
+      },
+      "ui": {
+        "term": "Chữ ký một lần"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation."
+  },
+  "lattice-based cryptography": {
+    "term": "mật mã học dựa trên lưới",
+    "aliases": [
+      "mật mã dựa trên lưới"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "mật mã học dựa trên lưới"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "mật mã học dựa trên lưới",
+        "example": "ML-DSA và Falcon là các lược đồ chữ ký thuộc mật mã học dựa trên lưới."
+      },
+      "heading": {
+        "term": "Mật mã học dựa trên lưới"
+      },
+      "tag": {
+        "term": "Mật mã học dựa trên lưới"
+      },
+      "ui": {
+        "term": "Mật mã học dựa trên lưới"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "lưới is the mathematical lattice; mạng tinh thể is the physics crystal lattice."
+  },
+  "signature aggregation": {
+    "term": "tổng hợp chữ ký",
+    "aliases": [
+      "gom chữ ký"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tổng hợp chữ ký"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tổng hợp chữ ký",
+        "example": "Lớp đồng thuận của Ethereum hiện đang dựa vào việc tổng hợp chữ ký BLS."
+      },
+      "heading": {
+        "term": "Tổng hợp chữ ký"
+      },
+      "tag": {
+        "term": "Tổng hợp chữ ký"
+      },
+      "ui": {
+        "term": "Tổng hợp chữ ký"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'Tổng hợp' is the standard translation for 'aggregation'."
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "Chữ ký của trình xác thực được đề xuất cho Ethereum được xây dựng dựa trên XMSS."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per instructions."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST đã công bố ML-DSA như một tiêu chuẩn chữ ký dựa trên lưới."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per instructions."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon là một sơ đồ chữ ký nhỏ gọn được NIST lựa chọn."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per instructions."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon là một họ hàm băm được thiết kế cho các hệ thống bằng chứng không kiến thức."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per instructions."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "Một zkEVM là một zkVM chạy mã byte EVM."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per instructions."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "Dự án leanSig đang phát triển một sơ đồ chữ ký dựa trên mã băm cho Ethereum."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per instructions."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "Mục tiêu của leanVM là tổng hợp các chữ ký hậu lượng tử cho Ethereum."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per instructions."
+  },
+  "lean ethereum": {
+    "term": "Lean Ethereum",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Lean Ethereum"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean Ethereum",
+        "example": "Chương trình nghiên cứu Lean Ethereum nhằm mục đích thiết kế lại các lớp của Ethereum với bảo mật hậu lượng tử."
+      },
+      "heading": {
+        "term": "Lean Ethereum"
+      },
+      "tag": {
+        "term": "Lean Ethereum"
+      },
+      "ui": {
+        "term": "Lean Ethereum"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Lean' in Latin and uses 'Ethereum' per reference entries."
+  },
   "bytecode": {
     "term": "mã byte",
     "aliases": [

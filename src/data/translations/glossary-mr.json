@@ -7731,6 +7731,846 @@
     "confidence": "high",
     "notes": "'क्रिप्टोग्राफी' is highly prevalent in spoken technical Marathi; 'गूढलेखन' is the proper formal term."
   },
+  "post-quantum cryptography": {
+    "term": "पोस्ट-क्वांटम गूढलेखन",
+    "aliases": [
+      "पोस्ट-क्वांटम क्रिप्टोग्राफी"
+    ],
+    "transliteration": "posṭ-kvāṇṭam gūḍhalēkhan",
+    "morphology": {
+      "noun": {
+        "singular": "पोस्ट-क्वांटम गूढलेखन"
+      },
+      "verb": null,
+      "adjective": "पोस्ट-क्वांटम",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Base adjective form, does not inflect for gender in this loanword context."
+    },
+    "contexts": {
+      "prose": {
+        "term": "पोस्ट-क्वांटम गूढलेखन",
+        "example": "भविष्यातील धोके टाळण्यासाठी इथेरियम पोस्ट-क्वांटम गूढलेखन वापरण्याचा विचार करत आहे."
+      },
+      "heading": {
+        "term": "पोस्ट-क्वांटम गूढलेखन"
+      },
+      "tag": {
+        "term": "पोस्ट-क्वांटम गूढलेखन"
+      },
+      "ui": {
+        "term": "पोस्ट-क्वांटम गूढलेखन"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Uses the established reference term 'गूढलेखन' for cryptography."
+  },
+  "quantum resistance": {
+    "term": "क्वांटम प्रतिकार",
+    "aliases": [
+      "क्वांटम रेझिस्टन्स"
+    ],
+    "transliteration": "kvāṇṭam pratikār",
+    "morphology": {
+      "noun": {
+        "singular": "क्वांटम प्रतिकार"
+      },
+      "verb": null,
+      "adjective": "क्वांटम-प्रतिरोधक",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Translates to 'quantum-resistant'."
+    },
+    "contexts": {
+      "prose": {
+        "term": "क्वांटम प्रतिकार",
+        "example": "नवीन स्वाक्षरी योजना क्वांटम प्रतिकार प्रदान करते."
+      },
+      "heading": {
+        "term": "क्वांटम प्रतिकार"
+      },
+      "tag": {
+        "term": "क्वांटम प्रतिकार"
+      },
+      "ui": {
+        "term": "क्वांटम प्रतिकार"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "गूढलेखन तोडू शकणारा क्वांटम संगणक",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": "gūḍhalēkhan toḍū śakaṇārā kvāṇṭam saṅgaṇak",
+    "morphology": {
+      "noun": {
+        "singular": "गूढलेखन तोडू शकणारा क्वांटम संगणक"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "गूढलेखन तोडू शकणारा क्वांटम संगणक",
+        "example": "गूढलेखन तोडू शकणारा क्वांटम संगणक अस्तित्वात आल्यास सध्याची सुरक्षा धोक्यात येऊ शकते."
+      },
+      "heading": {
+        "term": "गूढलेखन तोडू शकणारा क्वांटम संगणक"
+      },
+      "tag": {
+        "term": "क्वांटम संगणक"
+      },
+      "ui": {
+        "term": "गूढलेखन तोडू शकणारा क्वांटम संगणक"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "गूढलेखन तोडू शकणारा क्वांटम संगणक",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "गूढलेखन तोडू शकणारे क्वांटम संगणक"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "Descriptive rendering: 'संबंधित' would read as merely 'related to cryptography'; the term means able to break cryptography in practice."
+  },
+  "q-day": {
+    "term": "Q-दिवस",
+    "aliases": [],
+    "transliteration": "Q-divas",
+    "morphology": {
+      "noun": {
+        "singular": "Q-दिवस"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q-दिवस",
+        "example": "Q-दिवस कधी येईल हे कोणालाही माहीत नाही."
+      },
+      "heading": {
+        "term": "Q-दिवस"
+      },
+      "tag": {
+        "term": "Q-दिवस"
+      },
+      "ui": {
+        "term": "Q-दिवस"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keeps 'Q' in Latin script per instructions."
+  },
+  "harvest now, decrypt later": {
+    "term": "आता गोळा करा, नंतर डिक्रिप्ट करा",
+    "aliases": [
+      "HNDL"
+    ],
+    "transliteration": "ātā goḷā karā, nantar ḍikripṭ karā",
+    "morphology": {
+      "noun": {
+        "singular": "आता गोळा करा, नंतर डिक्रिप्ट करा"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "आता गोळा करा, नंतर डिक्रिप्ट करा",
+        "example": "हॅकर 'आता गोळा करा, नंतर डिक्रिप्ट करा' या धोरणाचा वापर करू शकतात."
+      },
+      "heading": {
+        "term": "आता गोळा करा, नंतर डिक्रिप्ट करा"
+      },
+      "tag": {
+        "term": "आता गोळा करा"
+      },
+      "ui": {
+        "term": "आता गोळा करा, नंतर डिक्रिप्ट करा"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated as a natural two-part phrase."
+  },
+  "shor's algorithm": {
+    "term": "शोर् चे अल्गोरिदम",
+    "aliases": [
+      "Shor's algorithm"
+    ],
+    "transliteration": "śor cē algoridam",
+    "morphology": {
+      "noun": {
+        "singular": "शोर् चे अल्गोरिदम"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "शोर् चे अल्गोरिदम",
+        "example": "शोर् चे अल्गोरिदम वापरून क्वांटम संगणक RSA सुरक्षा तोडू शकतो."
+      },
+      "heading": {
+        "term": "शोर् चे अल्गोरिदम"
+      },
+      "tag": {
+        "term": "शोर् चे अल्गोरिदम"
+      },
+      "ui": {
+        "term": "शोर् चे अल्गोरिदम"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated name with halant per Indic group rules."
+  },
+  "grover's algorithm": {
+    "term": "ग्रोव्हर् चे अल्गोरिदम",
+    "aliases": [
+      "Grover's algorithm"
+    ],
+    "transliteration": "grovhar cē algoridam",
+    "morphology": {
+      "noun": {
+        "singular": "ग्रोव्हर् चे अल्गोरिदम"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ग्रोव्हर् चे अल्गोरिदम",
+        "example": "ग्रोव्हर् चे अल्गोरिदम हॅश फंक्शन्स कमकुवत करते."
+      },
+      "heading": {
+        "term": "ग्रोव्हर् चे अल्गोरिदम"
+      },
+      "tag": {
+        "term": "ग्रोव्हर् चे अल्गोरिदम"
+      },
+      "ui": {
+        "term": "ग्रोव्हर् चे अल्गोरिदम"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated name with halant per Indic group rules."
+  },
+  "cryptographic agility": {
+    "term": "क्रिप्टोग्राफिक चपळता",
+    "aliases": [],
+    "transliteration": "kripṭogrāphik capaḷatā",
+    "morphology": {
+      "noun": {
+        "singular": "क्रिप्टोग्राफिक चपळता"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "क्रिप्टोग्राफिक चपळता",
+        "example": "इथेरियम नेटवर्कसाठी क्रिप्टोग्राफिक चपळता अत्यंत महत्त्वाची आहे."
+      },
+      "heading": {
+        "term": "क्रिप्टोग्राफिक चपळता"
+      },
+      "tag": {
+        "term": "क्रिप्टोग्राफिक चपळता"
+      },
+      "ui": {
+        "term": "क्रिप्टोग्राफिक चपळता"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "hash-based signature": {
+    "term": "हॅश-आधारित स्वाक्षरी",
+    "aliases": [],
+    "transliteration": "hæś-ādhārit svākṣarī",
+    "morphology": {
+      "noun": {
+        "singular": "हॅश-आधारित स्वाक्षरी"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "हॅश-आधारित स्वाक्षरी",
+        "example": "पोस्ट-क्वांटम सुरक्षेसाठी हॅश-आधारित स्वाक्षरी वापरली जाते."
+      },
+      "heading": {
+        "term": "हॅश-आधारित स्वाक्षरी"
+      },
+      "tag": {
+        "term": "हॅश-आधारित स्वाक्षरी"
+      },
+      "ui": {
+        "term": "हॅश-आधारित स्वाक्षरी"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "हॅश-आधारित स्वाक्षरी",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "हॅश-आधारित स्वाक्षऱ्या"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reuses 'हॅश' and 'स्वाक्षरी' from reference entries."
+  },
+  "one-time signature": {
+    "term": "एक-वेळ स्वाक्षरी",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": "ēk-vēḷ svākṣarī",
+    "morphology": {
+      "noun": {
+        "singular": "एक-वेळ स्वाक्षरी"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "एक-वेळ स्वाक्षरी",
+        "example": "XMSS मध्ये एक-वेळ स्वाक्षरी वापरली जाते."
+      },
+      "heading": {
+        "term": "एक-वेळ स्वाक्षरी"
+      },
+      "tag": {
+        "term": "एक-वेळ स्वाक्षरी"
+      },
+      "ui": {
+        "term": "एक-वेळ स्वाक्षरी"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "एक-वेळ स्वाक्षरी",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "एक-वेळ स्वाक्षऱ्या"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "lattice-based cryptography": {
+    "term": "लॅटिस-आधारित गूढलेखन",
+    "aliases": [],
+    "transliteration": "læṭis-ādhārit gūḍhalēkhan",
+    "morphology": {
+      "noun": {
+        "singular": "लॅटिस-आधारित गूढलेखन"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "लॅटिस-आधारित गूढलेखन",
+        "example": "ML-DSA हे लॅटिस-आधारित गूढलेखन वापरते."
+      },
+      "heading": {
+        "term": "लॅटिस-आधारित गूढलेखन"
+      },
+      "tag": {
+        "term": "लॅटिस-आधारित गूढलेखन"
+      },
+      "ui": {
+        "term": "लॅटिस-आधारित गूढलेखन"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "signature aggregation": {
+    "term": "स्वाक्षरी एकत्रीकरण",
+    "aliases": [],
+    "transliteration": "svākṣarī ēkatrīkaraṇ",
+    "morphology": {
+      "noun": {
+        "singular": "स्वाक्षरी एकत्रीकरण"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "स्वाक्षरी एकत्रीकरण",
+        "example": "BLS स्वाक्षरी एकत्रीकरणामुळे नेटवर्कची कार्यक्षमता वाढते."
+      },
+      "heading": {
+        "term": "स्वाक्षरी एकत्रीकरण"
+      },
+      "tag": {
+        "term": "स्वाक्षरी एकत्रीकरण"
+      },
+      "ui": {
+        "term": "स्वाक्षरी एकत्रीकरण"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "इथेरियमचे नवीन व्हॅलिडेटर्स XMSS वापरू शकतात."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per rules."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST ने ML-DSA ला नवीन मानक म्हणून घोषित केले आहे."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per rules."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon ही एक लॅटिस-आधारित स्वाक्षरी योजना आहे."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per rules."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "शून्य-ज्ञान पुराव्यांमध्ये Poseidon हॅश फंक्शन वापरले जाते."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Always Latin per rules."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "zkVM मुळे प्रोग्रामची अंमलबजावणी सुरक्षितपणे तपासता येते."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "zkVM",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "zkVMs"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per rules."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "इथेरियम व्हॅलिडेटर्ससाठी leanSig विकसित केले जात आहे."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per rules."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "पोस्ट-क्वांटम स्वाक्षऱ्या एकत्रित करण्यासाठी leanVM वापरले जाईल."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Keep Latin per rules."
+  },
+  "lean ethereum": {
+    "term": "Lean इथेरियम",
+    "aliases": [],
+    "transliteration": "Lean ithēriyam",
+    "morphology": {
+      "noun": {
+        "singular": "Lean इथेरियम"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean इथेरियम",
+        "example": "Lean इथेरियम हा एक नवीन संशोधन कार्यक्रम आहे."
+      },
+      "heading": {
+        "term": "Lean इथेरियम"
+      },
+      "tag": {
+        "term": "Lean इथेरियम"
+      },
+      "ui": {
+        "term": "Lean इथेरियम"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'Lean' kept in Latin, 'Ethereum' transliterated per reference."
+  },
   "bytecode": {
     "term": "बाइटकोड",
     "aliases": [],

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "generated": "2026-03-26",
-    "total_confirmed": 522,
+    "total_confirmed": 542,
     "total_with_script_rule": 34,
     "total_with_morph_family": 36,
     "total_with_translation_note": 38,
@@ -2612,6 +2612,743 @@
       "casing": "standard",
       "aliases": [],
       "term_role": "concept"
+    },
+    "post-quantum cryptography": {
+      "id": "post-quantum-cryptography",
+      "uid": "cp2vcxyvpf",
+      "term": "post-quantum cryptography",
+      "category": "cryptography",
+      "definition": "Cryptography designed to stay secure against an attacker with a large quantum computer, while still running on the ordinary computers in use today. NIST published its first post-quantum standards in 2024, including ML-DSA for digital signatures.",
+      "references": [
+        {
+          "label": "Post-quantum cryptography",
+          "url": "https://pq.ethereum.org/glossary/#pqc"
+        },
+        {
+          "label": "Future-proofing Ethereum",
+          "url": "https://ethereum.org/roadmap/future-proofing/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "post-quantum cryptography",
+        "adjective": "post-quantum"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "PQC",
+          "status": "accepted",
+          "note": "Common acronym; expand on first use."
+        }
+      ],
+      "avoid": [
+        "post quantum cryptography",
+        "postquantum cryptography"
+      ],
+      "note": "Not the same as quantum cryptography, which uses quantum physics itself (for example quantum key distribution). The adjective is post-quantum: post-quantum signatures, post-quantum security.",
+      "translation_note": "'Post-' means built to withstand quantum computers, not 'after the quantum era' and not 'quantum-based'. Use the language's established term, and its matching adjective for 'post-quantum' on its own.",
+      "term_role": "concept"
+    },
+    "quantum resistance": {
+      "id": "quantum-resistance",
+      "uid": "25smrv39ov",
+      "term": "quantum resistance",
+      "category": "cryptography",
+      "definition": "The property of a system or scheme whose security does not rely on problems that a quantum computer can solve efficiently. Hash-based and lattice-based signatures are believed to be quantum-resistant; ECDSA and BLS signatures are not.",
+      "references": [
+        {
+          "label": "Future-proofing Ethereum",
+          "url": "https://ethereum.org/roadmap/future-proofing/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "quantum resistance",
+        "adjective": "quantum-resistant"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "quantum-safe",
+          "status": "accepted",
+          "note": "Same meaning; common in industry writing."
+        }
+      ],
+      "avoid": [
+        "quantum-proof",
+        "quantum proof"
+      ],
+      "note": "Avoid 'quantum-proof': no scheme is proven secure against every possible quantum attack, so the word overclaims.",
+      "translation_note": "Render it as resistance, not immunity or proof. Avoid words that mean 'quantum-proof' or 'immune to quantum computers'.",
+      "term_role": "concept"
+    },
+    "cryptographically relevant quantum computer": {
+      "id": "cryptographically-relevant-quantum-computer",
+      "uid": "7gdvabzhf3",
+      "term": "cryptographically relevant quantum computer",
+      "category": "cryptography",
+      "definition": "A quantum computer large and reliable enough to break the public-key cryptography in use today, such as the elliptic curve signatures on Ethereum accounts. None has been publicly demonstrated, and estimates of when one could exist differ widely.",
+      "references": [
+        {
+          "label": "Cryptographically relevant quantum computer",
+          "url": "https://pq.ethereum.org/glossary/#crqc"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "cryptographically relevant quantum computer",
+        "plural": "cryptographically relevant quantum computers"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "CRQC",
+          "status": "accepted",
+          "note": "Common acronym; expand on first use."
+        }
+      ],
+      "translation_note": "'Cryptographically relevant' means able to break cryptography in practical use, not merely 'related to cryptography'. Where the language's word for 'relevant' reads as 'related to', prefer a descriptive rendering such as 'able to break today's cryptography'.",
+      "term_role": "concept"
+    },
+    "q-day": {
+      "id": "q-day",
+      "uid": "j0k92qrc75",
+      "term": "Q-day",
+      "category": "cryptography",
+      "definition": "The day a cryptographically relevant quantum computer exists, so that the public-key cryptography in wide use, including the signatures that secure Ethereum accounts today, can be broken. Nobody knows when it will come.",
+      "references": [
+        {
+          "label": "Q-day",
+          "url": "https://pq.ethereum.org/glossary/#q-day"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "q-day"
+      },
+      "script_rule": "translate",
+      "casing": "fixed",
+      "aliases": [
+        {
+          "term": "Q-Day",
+          "status": "accepted",
+          "note": "Title-case spelling, common in the press."
+        }
+      ],
+      "avoid": [
+        "Q Day"
+      ],
+      "translation_note": "Keep the letter 'Q' in Latin script in every language, non-Latin scripts included. The 'day' part follows the language's established usage, which may be the English 'Q-Day'; do not force a calque.",
+      "term_role": "concept"
+    },
+    "harvest now, decrypt later": {
+      "id": "harvest-now-decrypt-later",
+      "uid": "m73ly904u5",
+      "term": "harvest now, decrypt later",
+      "category": "cryptography",
+      "definition": "Collecting encrypted data or public keys today in order to break them once a cryptographically relevant quantum computer exists. For Ethereum the related risk is to signatures: a public key revealed onchain today could later be used to forge signatures for that account.",
+      "references": [
+        {
+          "label": "Harvest now, decrypt later",
+          "url": "https://pq.ethereum.org/glossary/#hndl"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "harvest now, decrypt later"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "HNDL",
+          "status": "accepted",
+          "note": "Common acronym; expand on first use."
+        },
+        {
+          "term": "store now, decrypt later",
+          "status": "accepted"
+        },
+        {
+          "term": "SNDL",
+          "status": "accepted",
+          "note": "Acronym of store now, decrypt later."
+        },
+        {
+          "term": "harvest-now-decrypt-later",
+          "status": "accepted",
+          "note": "Hyphenated attributive form, as in 'harvest-now-decrypt-later attacks'."
+        }
+      ],
+      "translation_note": "A slogan: translate it as a natural two-part phrase that keeps the contrast between collecting now and decrypting later. The acronyms HNDL and SNDL stay in Latin script.",
+      "term_role": "concept"
+    },
+    "shor's algorithm": {
+      "id": "shors-algorithm",
+      "uid": "3stx2fhmh9",
+      "term": "Shor's algorithm",
+      "category": "cryptography",
+      "definition": "A quantum algorithm, published by Peter Shor in 1994, that factors integers and computes discrete logarithms efficiently. On a cryptographically relevant quantum computer it would break RSA and elliptic curve cryptography, including the ECDSA and BLS signatures Ethereum uses today.",
+      "references": [
+        {
+          "label": "Shor's algorithm",
+          "url": "https://pq.ethereum.org/glossary/#shor"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "shor's algorithm"
+      },
+      "script_rule": "translate",
+      "casing": "fixed",
+      "aliases": [
+        {
+          "term": "Shor algorithm",
+          "status": "accepted"
+        },
+        {
+          "term": "Shor’s algorithm",
+          "status": "accepted",
+          "note": "Curly-apostrophe spelling; /filter does not normalize apostrophes."
+        }
+      ],
+      "avoid": [
+        "Shor's Algorithm"
+      ],
+      "translation_note": "Named after Peter Shor. The name follows the person-name rule: transliterate it where the language transliterates personal names, keep it in Latin where that is the established technical usage (Chinese writes 'Shor 算法'). Translate 'algorithm'.",
+      "term_role": "concept"
+    },
+    "grover's algorithm": {
+      "id": "grovers-algorithm",
+      "uid": "5zhsrzcksy",
+      "term": "Grover's algorithm",
+      "category": "cryptography",
+      "definition": "A quantum search algorithm, published by Lov Grover in 1996, that finds a target among N possibilities in about the square root of N steps. It weakens hash functions and symmetric ciphers but does not break them: longer outputs and keys restore the security margin.",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "grover's algorithm"
+      },
+      "script_rule": "translate",
+      "casing": "fixed",
+      "aliases": [
+        {
+          "term": "Grover algorithm",
+          "status": "accepted"
+        },
+        {
+          "term": "Grover’s algorithm",
+          "status": "accepted",
+          "note": "Curly-apostrophe spelling; /filter does not normalize apostrophes."
+        }
+      ],
+      "avoid": [
+        "Grover's Algorithm"
+      ],
+      "translation_note": "Named after Lov Grover. The name follows the person-name rule: transliterate it where the language transliterates personal names, keep it in Latin where that is the established technical usage (Chinese writes 'Grover 算法'). Translate 'algorithm'.",
+      "term_role": "concept"
+    },
+    "cryptographic agility": {
+      "id": "cryptographic-agility",
+      "uid": "u59k70m60i",
+      "term": "cryptographic agility",
+      "category": "cryptography",
+      "definition": "The ability to replace a cryptographic scheme, such as a signature algorithm, without redesigning or halting the system that uses it. For Ethereum it means being able to move to post-quantum schemes, and away from any scheme later found to be broken, through ordinary upgrades.",
+      "references": [
+        {
+          "label": "Cryptographic agility",
+          "url": "https://pq.ethereum.org/glossary/#agility"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "cryptographic agility"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "crypto-agility",
+          "status": "accepted"
+        }
+      ],
+      "translation_note": "Agility here is the ability to swap algorithms, not speed. Use the language's established term for the security concept.",
+      "term_role": "concept"
+    },
+    "hash-based signature": {
+      "id": "hash-based-signature",
+      "uid": "qu8z2mj6bf",
+      "term": "hash-based signature",
+      "category": "cryptography",
+      "definition": "A digital signature scheme whose security rests only on the properties of a hash function. Because quantum computers are not known to break hash functions, these schemes are a leading candidate for post-quantum Ethereum; XMSS and leanSig are examples.",
+      "references": [
+        {
+          "label": "Hash-based signatures",
+          "url": "https://pq.ethereum.org/glossary/#hash-based"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "hash-based signature",
+        "plural": "hash-based signatures"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [],
+      "translation_note": "Reuse the language's renderings of 'hash' and 'signature' from those entries.",
+      "term_role": "concept"
+    },
+    "one-time signature": {
+      "id": "one-time-signature",
+      "uid": "h5aanj49tg",
+      "term": "one-time signature",
+      "category": "cryptography",
+      "definition": "A signature scheme in which each key pair may safely sign only one message; signing a second message reveals enough to allow forgeries. One-time signatures such as Winternitz signatures are the building blocks of hash-based schemes like XMSS.",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "one-time signature",
+        "plural": "one-time signatures"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "OTS",
+          "status": "accepted",
+          "note": "Common acronym; expand on first use."
+        }
+      ],
+      "translation_note": "'One-time' means a key that may sign a single message. Not a one-time password, a temporary signature, or a signature made once.",
+      "term_role": "concept"
+    },
+    "lattice-based cryptography": {
+      "id": "lattice-based-cryptography",
+      "uid": "gqovpcmb48",
+      "term": "lattice-based cryptography",
+      "category": "cryptography",
+      "definition": "Cryptography built on hard problems about lattices, regular grids of points in many dimensions, which no known quantum algorithm solves efficiently. ML-DSA and Falcon are lattice-based signature schemes.",
+      "references": [
+        {
+          "label": "Lattice-based cryptography",
+          "url": "https://pq.ethereum.org/glossary/#lattice"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "lattice-based cryptography"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "lattice cryptography",
+          "status": "accepted"
+        }
+      ],
+      "translation_note": "'Lattice' is the mathematical lattice. Use the language's mathematical term, not a word for a fence, trellis, mesh or computer network.",
+      "term_role": "concept"
+    },
+    "signature aggregation": {
+      "id": "signature-aggregation",
+      "uid": "b7zfnp3ajm",
+      "term": "signature aggregation",
+      "category": "cryptography",
+      "definition": "Combining many signatures into one short signature or proof that verifies them all at once. Ethereum's consensus layer relies on BLS aggregation today; post-quantum signatures cannot be aggregated that way, so they are expected to be aggregated with SNARKs, for example in leanVM.",
+      "references": [
+        {
+          "label": "SNARK aggregation",
+          "url": "https://pq.ethereum.org/glossary/#snark-aggregation"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "signature aggregation"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [],
+      "translation_note": "Use the same word for 'aggregate' that the language uses for BLS signature aggregation.",
+      "term_role": "concept"
+    },
+    "xmss": {
+      "id": "xmss",
+      "uid": "2zjkf395th",
+      "term": "XMSS",
+      "category": "cryptography",
+      "definition": "eXtended Merkle Signature Scheme, a stateful hash-based signature scheme standardized in RFC 8391. Each key can sign a limited number of messages, and the signer must keep track of which one-time keys it has used. Ethereum's proposed validator signatures build on it.",
+      "references": [
+        {
+          "label": "RFC 8391",
+          "url": "https://www.rfc-editor.org/rfc/rfc8391"
+        },
+        {
+          "label": "XMSS, leanXMSS and leanSig",
+          "url": "https://pq.ethereum.org/glossary/#xmss"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "xmss"
+      },
+      "script_rule": "always_latin",
+      "casing": "uppercase",
+      "aliases": [
+        {
+          "term": "eXtended Merkle Signature Scheme",
+          "status": "accepted"
+        }
+      ],
+      "note": "Generally not spelled out -- \"XMSS\" alone is recognized. The variant being developed for Ethereum validators is called leanXMSS.",
+      "term_role": "ticker-or-standard"
+    },
+    "ml-dsa": {
+      "id": "ml-dsa",
+      "uid": "cq1wnejxrj",
+      "term": "ML-DSA",
+      "category": "cryptography",
+      "definition": "Module-Lattice-Based Digital Signature Algorithm, the lattice-based signature standard NIST published in 2024 as FIPS 204. It is derived from the CRYSTALS-Dilithium submission.",
+      "references": [
+        {
+          "label": "FIPS 204",
+          "url": "https://csrc.nist.gov/pubs/fips/204/final"
+        },
+        {
+          "label": "ML-DSA (Dilithium)",
+          "url": "https://pq.ethereum.org/glossary/#ml-dsa"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "ml-dsa"
+      },
+      "script_rule": "always_latin",
+      "casing": "uppercase",
+      "aliases": [
+        {
+          "term": "Dilithium",
+          "status": "accepted",
+          "note": "Name of the submission ML-DSA was standardized from."
+        },
+        {
+          "term": "CRYSTALS-Dilithium",
+          "status": "accepted",
+          "note": "Full name of the submission ML-DSA was standardized from."
+        }
+      ],
+      "avoid": [
+        "MLDSA",
+        "ML DSA"
+      ],
+      "term_role": "ticker-or-standard"
+    },
+    "falcon": {
+      "id": "falcon",
+      "uid": "93g3i7fgm3",
+      "term": "Falcon",
+      "category": "cryptography",
+      "definition": "A compact lattice-based signature scheme selected by NIST, with smaller signatures than ML-DSA. NIST is standardizing it as FN-DSA.",
+      "references": [
+        {
+          "label": "Falcon specification",
+          "url": "https://falcon-sign.info/"
+        },
+        {
+          "label": "Falcon",
+          "url": "https://pq.ethereum.org/glossary/#falcon"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "falcon"
+      },
+      "script_rule": "always_latin",
+      "casing": "proper",
+      "aliases": [
+        {
+          "term": "FN-DSA",
+          "status": "accepted",
+          "note": "NIST's name for the standardized version."
+        }
+      ],
+      "translation_note": "A scheme name. Keep 'Falcon' in Latin script; never translate it as the bird.",
+      "term_role": "ticker-or-standard"
+    },
+    "poseidon": {
+      "id": "poseidon",
+      "uid": "u0q6gud6wq",
+      "term": "Poseidon",
+      "category": "cryptography",
+      "definition": "A family of hash functions designed to be cheap to compute inside zero-knowledge proof systems, where general-purpose hashes such as Keccak-256 are expensive. Poseidon2 is a faster successor.",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "poseidon"
+      },
+      "script_rule": "always_latin",
+      "casing": "proper",
+      "aliases": [
+        {
+          "term": "Poseidon2",
+          "status": "accepted",
+          "note": "Successor design; same handling."
+        }
+      ],
+      "translation_note": "A hash function name. Keep 'Poseidon' in Latin script; never substitute the language's name for the Greek god.",
+      "term_role": "cryptographic-primitive"
+    },
+    "zkvm": {
+      "id": "zkvm",
+      "uid": "zpqtrnh25h",
+      "term": "zkVM",
+      "category": "scaling",
+      "definition": "A virtual machine whose execution can be proved with a zero-knowledge proof, so anyone can check that a program ran correctly without running it again. A zkEVM is a zkVM that runs EVM bytecode.",
+      "references": [
+        {
+          "label": "zkVM and leanVM",
+          "url": "https://pq.ethereum.org/glossary/#zkvm"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "zkVM"
+      },
+      "script_rule": "keep_latin",
+      "note": "Zero-knowledge virtual machine. Technical identifier, keep Latin.",
+      "casing": "fixed",
+      "avoid": [
+        "ZK-VM",
+        "zk-vm",
+        "ZKVM"
+      ],
+      "aliases": [],
+      "term_role": "concept"
+    },
+    "leansig": {
+      "id": "leansig",
+      "uid": "9bxtxjspj7",
+      "term": "leanSig",
+      "category": "cryptography",
+      "definition": "The hash-based signature scheme being developed for Ethereum validators as part of Lean Ethereum, an XMSS-style construction meant to replace BLS signatures. The name also refers to the repository that implements it.",
+      "references": [
+        {
+          "label": "XMSS, leanXMSS and leanSig",
+          "url": "https://pq.ethereum.org/glossary/#xmss"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "leanSig"
+      },
+      "script_rule": "keep_latin",
+      "casing": "fixed",
+      "aliases": [],
+      "avoid": [
+        "LeanSig",
+        "Lean Sig"
+      ],
+      "note": "Project name: keep the lowercase 'l', even at the start of a sentence.",
+      "term_role": "brand-or-project"
+    },
+    "leanvm": {
+      "id": "leanvm",
+      "uid": "76z2zjm76r",
+      "term": "leanVM",
+      "category": "scaling",
+      "definition": "A minimal zkVM being built to aggregate post-quantum signatures for Ethereum: validators' hash-based signatures on the consensus layer first, and later transaction signatures on the execution layer.",
+      "references": [
+        {
+          "label": "zkVM and leanVM",
+          "url": "https://pq.ethereum.org/glossary/#zkvm"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "leanVM"
+      },
+      "script_rule": "keep_latin",
+      "casing": "fixed",
+      "aliases": [],
+      "avoid": [
+        "LeanVM",
+        "Lean VM"
+      ],
+      "note": "Project name: keep the lowercase 'l', even at the start of a sentence.",
+      "term_role": "brand-or-project"
+    },
+    "lean ethereum": {
+      "id": "lean-ethereum",
+      "uid": "r2a0smukeb",
+      "term": "Lean Ethereum",
+      "category": "protocol-upgrades",
+      "definition": "A research program to redesign Ethereum's consensus, data and execution layers, with post-quantum security among its core goals. Its consensus work was formerly called the Beam Chain.",
+      "references": [
+        {
+          "label": "Lean Ethereum",
+          "url": "https://pq.ethereum.org/glossary/#lean"
+        },
+        {
+          "label": "Lean Ethereum roadmap",
+          "url": "https://leanroadmap.org/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "lean ethereum"
+      },
+      "script_rule": "translate",
+      "casing": "proper",
+      "aliases": [
+        {
+          "term": "Beam Chain",
+          "status": "deprecated",
+          "note": "Former name of its consensus work."
+        }
+      ],
+      "note": "Program name. 'Lean' is part of the name and is shared with leanSig and leanVM.",
+      "translation_note": "'Ethereum' is spelled exactly as in the language's Ethereum entry; languages that keep 'Ethereum' Latin inside organization names (as ru and uk do in their Ethereum Foundation entries) keep the whole name Latin. 'Lean' is part of the program name: keep it in Latin unless the language's crypto community has an established rendering, and never translate it as a word for thin, meagre or slanted.",
+      "term_role": "brand-or-project"
     },
     "dagger-hashimoto": {
       "id": "dagger-hashimoto",

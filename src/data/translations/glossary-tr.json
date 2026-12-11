@@ -7691,6 +7691,862 @@
     "confidence": "high",
     "notes": null
   },
+  "post-quantum cryptography": {
+    "term": "post-kuantum kriptografi",
+    "aliases": [
+      "kuantum sonrası kriptografi",
+      "PQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "post-kuantum kriptografi"
+      },
+      "verb": null,
+      "adjective": "post-kuantum",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Turkish adjectives do not inflect for gender or number."
+    },
+    "contexts": {
+      "prose": {
+        "term": "post-kuantum kriptografi",
+        "example": "NIST, dijital imzalar için yeni post-kuantum kriptografi standartlarını yayımladı."
+      },
+      "heading": {
+        "term": "Post-kuantum kriptografi"
+      },
+      "tag": {
+        "term": "Post-kuantum kriptografi"
+      },
+      "ui": {
+        "term": "Post-kuantum kriptografi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Both 'post-kuantum' and 'kuantum sonrası' are used in Turkish academia, but 'post-kuantum' is highly prevalent in technical contexts."
+  },
+  "quantum resistance": {
+    "term": "kuantum direnci",
+    "aliases": [
+      "quantum-safe"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kuantum direnci"
+      },
+      "verb": null,
+      "adjective": "kuantum dirençli",
+      "agent": null,
+      "negation": null,
+      "compounds": null,
+      "adjective_note": "Turkish adjectives do not inflect for gender or number."
+    },
+    "contexts": {
+      "prose": {
+        "term": "kuantum direnci",
+        "example": "Hash tabanlı imzaların yüksek bir kuantum direnci sağladığına inanılmaktadır."
+      },
+      "heading": {
+        "term": "Kuantum direnci"
+      },
+      "tag": {
+        "term": "Kuantum direnci"
+      },
+      "ui": {
+        "term": "Kuantum direnci"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographically relevant quantum computer": {
+    "term": "kriptografik açıdan anlamlı kuantum bilgisayarı",
+    "aliases": [
+      "CRQC"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kriptografik açıdan anlamlı kuantum bilgisayarı"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kriptografik açıdan anlamlı kuantum bilgisayarı",
+        "example": "Henüz kriptografik açıdan anlamlı kuantum bilgisayarı inşa edilmemiştir."
+      },
+      "heading": {
+        "term": "Kriptografik açıdan anlamlı kuantum bilgisayarı"
+      },
+      "tag": {
+        "term": "kuantum bilgisayarı"
+      },
+      "ui": {
+        "term": "Kriptografik açıdan anlamlı kuantum bilgisayarı"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "kriptografik açıdan anlamlı kuantum bilgisayarı",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "kriptografik açıdan anlamlı kuantum bilgisayarları"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "q-day": {
+    "term": "Q günü",
+    "aliases": [
+      "Q-Day"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Q günü"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Q günü",
+        "example": "Araştırmacılar Q günü geldiğinde mevcut şifreleme yöntemlerinin kırılabileceğini öngörüyor."
+      },
+      "heading": {
+        "term": "Q günü"
+      },
+      "tag": {
+        "term": "Q günü"
+      },
+      "ui": {
+        "term": "Q günü"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Q kept in Latin script as requested."
+  },
+  "harvest now, decrypt later": {
+    "term": "şimdi topla, sonra şifresini çöz",
+    "aliases": [
+      "HNDL",
+      "SNDL",
+      "şimdi depola, sonra şifresini çöz"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "şimdi topla, sonra şifresini çöz"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "şimdi topla, sonra şifresini çöz",
+        "example": "Saldırganlar, şimdi topla, sonra şifresini çöz stratejisiyle şifreli verileri biriktiriyor."
+      },
+      "heading": {
+        "term": "Şimdi topla, sonra şifresini çöz"
+      },
+      "tag": {
+        "term": "Şimdi topla, sonra şifresini çöz"
+      },
+      "ui": {
+        "term": "Şimdi topla, sonra şifresini çöz"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "shor's algorithm": {
+    "term": "Shor algoritması",
+    "aliases": [
+      "Shor'un algoritması"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Shor algoritması"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Shor algoritması",
+        "example": "Shor algoritması, yeterince büyük bir kuantum bilgisayarında RSA şifrelemesini kırabilir."
+      },
+      "heading": {
+        "term": "Shor algoritması"
+      },
+      "tag": {
+        "term": "Shor algoritması"
+      },
+      "ui": {
+        "term": "Shor algoritması"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Turkish typically uses uninflected proper noun + noun compounds for algorithms (e.g., Shor algoritması)."
+  },
+  "grover's algorithm": {
+    "term": "Grover algoritması",
+    "aliases": [
+      "Grover'ın algoritması"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Grover algoritması"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Grover algoritması",
+        "example": "Grover algoritması, hash fonksiyonlarının güvenliğini zayıflatır ancak tamamen kırmaz."
+      },
+      "heading": {
+        "term": "Grover algoritması"
+      },
+      "tag": {
+        "term": "Grover algoritması"
+      },
+      "ui": {
+        "term": "Grover algoritması"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "cryptographic agility": {
+    "term": "kriptografik çeviklik",
+    "aliases": [
+      "kripto çevikliği"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kriptografik çeviklik"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kriptografik çeviklik",
+        "example": "Ethereum'un post-kuantum şemalara geçebilmesi için kriptografik çeviklik gereklidir."
+      },
+      "heading": {
+        "term": "Kriptografik çeviklik"
+      },
+      "tag": {
+        "term": "Kriptografik çeviklik"
+      },
+      "ui": {
+        "term": "Kriptografik çeviklik"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "hash-based signature": {
+    "term": "hash tabanlı imza",
+    "aliases": [
+      "özet tabanlı imza"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "hash tabanlı imza"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "hash tabanlı imza",
+        "example": "XMSS, durum bilgisi tutan bir hash tabanlı imza şemasıdır."
+      },
+      "heading": {
+        "term": "Hash tabanlı imza"
+      },
+      "tag": {
+        "term": "Hash tabanlı imza"
+      },
+      "ui": {
+        "term": "Hash tabanlı imza"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "hash tabanlı imza",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "hash tabanlı imzalar"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Reuses 'hash' and 'imza' from reference entries."
+  },
+  "one-time signature": {
+    "term": "tek kullanımlık imza",
+    "aliases": [
+      "OTS"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tek kullanımlık imza"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tek kullanımlık imza",
+        "example": "Winternitz imzaları gibi tek kullanımlık imza şemaları, XMSS'in temel yapı taşlarıdır."
+      },
+      "heading": {
+        "term": "Tek kullanımlık imza"
+      },
+      "tag": {
+        "term": "Tek kullanımlık imza"
+      },
+      "ui": {
+        "term": "Tek kullanımlık imza"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "tek kullanımlık imza",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "tek kullanımlık imzalar"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "lattice-based cryptography": {
+    "term": "kafes tabanlı kriptografi",
+    "aliases": [
+      "örgü tabanlı kriptografi"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kafes tabanlı kriptografi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kafes tabanlı kriptografi",
+        "example": "ML-DSA ve Falcon, kafes tabanlı kriptografi kullanan imza şemalarıdır."
+      },
+      "heading": {
+        "term": "Kafes tabanlı kriptografi"
+      },
+      "tag": {
+        "term": "Kafes tabanlı kriptografi"
+      },
+      "ui": {
+        "term": "Kafes tabanlı kriptografi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'Kafes' is the standard mathematical term for lattice in Turkish."
+  },
+  "signature aggregation": {
+    "term": "imza birleştirme",
+    "aliases": [
+      "imza toplulaştırma"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "imza birleştirme"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "imza birleştirme",
+        "example": "Ethereum'un fikir birliği katmanı, doğrulayıcıların onaylarını ucuzlatmak için BLS imza birleştirme yöntemini kullanır."
+      },
+      "heading": {
+        "term": "İmza birleştirme"
+      },
+      "tag": {
+        "term": "İmza birleştirme"
+      },
+      "ui": {
+        "term": "İmza birleştirme"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": null
+  },
+  "xmss": {
+    "term": "XMSS",
+    "aliases": [
+      "eXtended Merkle Signature Scheme"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "XMSS"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "XMSS",
+        "example": "Ethereum doğrulayıcıları için önerilen imzalar XMSS üzerine inşa edilmektedir."
+      },
+      "heading": {
+        "term": "XMSS"
+      },
+      "tag": {
+        "term": "XMSS"
+      },
+      "ui": {
+        "term": "XMSS"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin rule applied."
+  },
+  "ml-dsa": {
+    "term": "ML-DSA",
+    "aliases": [
+      "Dilithium",
+      "CRYSTALS-Dilithium"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ML-DSA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ML-DSA",
+        "example": "NIST, kafes tabanlı imza standardı olarak ML-DSA şemasını yayımladı."
+      },
+      "heading": {
+        "term": "ML-DSA"
+      },
+      "tag": {
+        "term": "ML-DSA"
+      },
+      "ui": {
+        "term": "ML-DSA"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin rule applied."
+  },
+  "falcon": {
+    "term": "Falcon",
+    "aliases": [
+      "FN-DSA"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Falcon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Falcon",
+        "example": "Falcon, ML-DSA şemasına kıyasla daha küçük imzalar üreten bir şemadır."
+      },
+      "heading": {
+        "term": "Falcon"
+      },
+      "tag": {
+        "term": "Falcon"
+      },
+      "ui": {
+        "term": "Falcon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin rule applied."
+  },
+  "poseidon": {
+    "term": "Poseidon",
+    "aliases": [
+      "Poseidon2"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Poseidon"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Poseidon",
+        "example": "Poseidon, sıfır bilgi ispatı sistemleri içinde hesaplanması ucuz olacak şekilde tasarlanmıştır."
+      },
+      "heading": {
+        "term": "Poseidon"
+      },
+      "tag": {
+        "term": "Poseidon"
+      },
+      "ui": {
+        "term": "Poseidon"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "always_latin rule applied."
+  },
+  "zkvm": {
+    "term": "zkVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zkVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zkVM",
+        "example": "Geliştiriciler, programın doğru çalıştığını kanıtlamak için bir zkVM kullanabilir."
+      },
+      "heading": {
+        "term": "zkVM"
+      },
+      "tag": {
+        "term": "zkVM"
+      },
+      "ui": {
+        "term": "zkVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "abbreviation",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin rule applied."
+  },
+  "leansig": {
+    "term": "leanSig",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanSig"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanSig",
+        "example": "Ethereum doğrulayıcıları için geliştirilen hash tabanlı imza şemasına leanSig adı verilir."
+      },
+      "heading": {
+        "term": "leanSig"
+      },
+      "tag": {
+        "term": "leanSig"
+      },
+      "ui": {
+        "term": "leanSig"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin rule applied."
+  },
+  "leanvm": {
+    "term": "leanVM",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "leanVM"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "leanVM",
+        "example": "Post-kuantum imzaları birleştirmek amacıyla minimal bir zkVM olan leanVM inşa edilmektedir."
+      },
+      "heading": {
+        "term": "leanVM"
+      },
+      "tag": {
+        "term": "leanVM"
+      },
+      "ui": {
+        "term": "leanVM"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "keep_latin rule applied."
+  },
+  "lean ethereum": {
+    "term": "Lean Ethereum",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Lean Ethereum"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Lean Ethereum",
+        "example": "Lean Ethereum araştırma programı, ağın post-kuantum güvenliğini sağlamayı hedefler."
+      },
+      "heading": {
+        "term": "Lean Ethereum"
+      },
+      "tag": {
+        "term": "Lean Ethereum"
+      },
+      "ui": {
+        "term": "Lean Ethereum"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Lean kept in Latin, Ethereum kept as Ethereum per instructions."
+  },
   "bytecode": {
     "term": "baytkod",
     "aliases": [
