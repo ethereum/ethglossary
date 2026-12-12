@@ -7106,6 +7106,48 @@
     "confidence": "high",
     "notes": "Translates 'resistance' as 'kháng' or 'tính kháng'."
   },
+  "ai resilience": {
+    "term": "khả năng chống chịu AI",
+    "aliases": [
+      "khả năng kháng AI"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "khả năng chống chịu AI"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "khả năng chống chịu AI",
+        "example": "Khả năng chống chịu AI giúp mạng lưới duy trì tính bảo mật trước các cuộc tấn công tinh vi do trí tuệ nhân tạo hỗ trợ."
+      },
+      "heading": {
+        "term": "Khả năng chống chịu AI"
+      },
+      "tag": {
+        "term": "Khả năng chống chịu AI"
+      },
+      "ui": {
+        "term": "Khả năng chống chịu AI"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Departed from site usage 'khả năng phục hồi trước AI' because 'phục hồi' implies recovery/elasticity rather than withstanding attacks (resilience). 'Chống chịu' better captures the intended meaning of staying secure under attack."
+  },
   "cryptographically relevant quantum computer": {
     "term": "máy tính lượng tử có khả năng phá vỡ mật mã",
     "aliases": [
@@ -8636,10 +8678,7 @@
   },
   "seed phrase": {
     "term": "cụm từ hạt giống",
-    "aliases": [
-      "cụm từ khôi phục",
-      "chuỗi từ khôi phục bí mật"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -8676,6 +8715,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Terminology requires strict and precise translation due to high security relevance."
+  },
+  "recovery phrase": {
+    "term": "cụm từ khôi phục",
+    "aliases": [
+      "chuỗi từ khôi phục bí mật"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "cụm từ khôi phục"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "cụm từ khôi phục",
+        "example": "Hãy viết cụm từ khôi phục của bạn ra giấy và cất giữ ở nơi an toàn để không bị mất quyền truy cập vào ví."
+      },
+      "heading": {
+        "term": "Cụm từ khôi phục"
+      },
+      "tag": {
+        "term": "Cụm từ khôi phục"
+      },
+      "ui": {
+        "term": "Cụm từ khôi phục"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Distinct from 'cụm từ hạt giống' (seed phrase) as requested, aligning with current site usage."
   },
   "committee": {
     "term": "ủy ban",
@@ -13893,7 +13974,7 @@
         "term": "Keccak-256"
       },
       "tag": {
-        "term": "keccak-256"
+        "term": "Keccak-256"
       },
       "ui": {
         "term": "Keccak-256"
@@ -18885,7 +18966,7 @@
         "term": "Eth1"
       },
       "tag": {
-        "term": "eth1"
+        "term": "Eth1"
       },
       "ui": {
         "term": "Eth1"
@@ -18927,7 +19008,7 @@
         "term": "Eth2"
       },
       "tag": {
-        "term": "eth2"
+        "term": "Eth2"
       },
       "ui": {
         "term": "Eth2"
@@ -23149,5 +23230,130 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "trình rút ruột ví",
+    "aliases": [
+      "mã độc rút ruột ví"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "trình rút ruột ví"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "trình rút ruột ví",
+        "example": "Kẻ gian sử dụng trình rút ruột ví để đánh cắp toàn bộ tài sản khi bạn vô tình ký một giao dịch độc hại."
+      },
+      "heading": {
+        "term": "Trình rút ruột ví"
+      },
+      "tag": {
+        "term": "Trình rút ruột ví"
+      },
+      "ui": {
+        "term": "Trình rút ruột ví"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Aligns with site usage. 'Trình' implies a program or script, which fits the definition of malicious code."
+  },
+  "phishing": {
+    "term": "tấn công giả mạo",
+    "aliases": [
+      "phishing",
+      "lừa đảo giả mạo"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tấn công giả mạo"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tấn công giả mạo",
+        "example": "Bạn có thể mất toàn bộ tài sản nếu nhấp vào liên kết độc hại trong một email tấn công giả mạo."
+      },
+      "heading": {
+        "term": "Tấn công giả mạo"
+      },
+      "tag": {
+        "term": "Tấn công giả mạo"
+      },
+      "ui": {
+        "term": "Tấn công giả mạo"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'Tấn công giả mạo' is the standard Vietnamese translation for phishing, though 'phishing' is also widely used as a loanword (as seen in site usage)."
+  },
+  "address poisoning": {
+    "term": "đầu độc địa chỉ",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "đầu độc địa chỉ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "đầu độc địa chỉ",
+        "example": "Kẻ tấn công sử dụng kỹ thuật đầu độc địa chỉ để làm ô nhiễm lịch sử giao dịch của bạn bằng các địa chỉ trông giống hệt nhau."
+      },
+      "heading": {
+        "term": "Đầu độc địa chỉ"
+      },
+      "tag": {
+        "term": "Đầu độc địa chỉ"
+      },
+      "ui": {
+        "term": "Đầu độc địa chỉ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Aligns with site usage."
   }
 }

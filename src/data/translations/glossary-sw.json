@@ -7753,6 +7753,54 @@
     "confidence": "high",
     "notes": "Direct translation of the concept."
   },
+  "ai resilience": {
+    "term": "ustahimilivu dhidi ya akili bandia",
+    "aliases": [
+      "ustahimilivu dhidi ya AI"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ustahimilivu dhidi ya akili bandia"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ustahimilivu dhidi ya akili bandia",
+        "example": "Mtandao wa Ethereum unalenga kujenga ustahimilivu dhidi ya akili bandia ili kuzuia mashambulizi mapya."
+      },
+      "heading": {
+        "term": "Ustahimilivu dhidi ya akili bandia"
+      },
+      "tag": {
+        "term": "Ustahimilivu dhidi ya akili bandia"
+      },
+      "ui": {
+        "term": "Ustahimilivu dhidi ya akili bandia"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ustahimilivu dhidi ya akili bandia",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ustahimilivu dhidi ya akili bandia"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'dhidi ya' (against) makes it resilience against AI-assisted attacks, not the resilience of AI systems; 'akili bandia' as in 'ai agent'."
+  },
   "cryptographically relevant quantum computer": {
     "term": "kompyuta ya kwanta yenye umuhimu wa kikriptografia",
     "aliases": [
@@ -9380,7 +9428,6 @@
   "seed phrase": {
     "term": "kirai cha mbegu",
     "aliases": [
-      "maneno ya uokoaji",
       "fumbo la siri"
     ],
     "transliteration": null,
@@ -9427,6 +9474,55 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL. Translated literally as phrase (kirai) of seed (mbegu) to maintain exact equivalence in crypto-contexts."
+  },
+  "recovery phrase": {
+    "term": "kirai cha kurejesha",
+    "aliases": [
+      "kifungu cha maneno cha kurejesha",
+      "maneno ya uokoaji"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kirai cha kurejesha"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kirai cha kurejesha",
+        "example": "Andika kirai chako cha kurejesha kwenye karatasi na ukiweke mahali salama."
+      },
+      "heading": {
+        "term": "Kirai cha kurejesha"
+      },
+      "tag": {
+        "term": "Kirai cha kurejesha"
+      },
+      "ui": {
+        "term": "Kirai cha kurejesha"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "kirai cha kurejesha",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "virai vya kurejesha"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Aligns with 'kirai cha mbegu' (seed phrase) while using 'kurejesha' (recover) as seen in site usage."
   },
   "committee": {
     "term": "kamati",
@@ -15234,7 +15330,7 @@
         "term": "Keccak-256"
       },
       "ui": {
-        "term": "Heshi ya Keccak-256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -20708,9 +20804,7 @@
   },
   "eth1": {
     "term": "Eth1",
-    "aliases": [
-      "safu ya utekelezaji"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -20750,9 +20844,7 @@
   },
   "eth2": {
     "term": "Eth2",
-    "aliases": [
-      "safu ya mwafaka"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -25383,5 +25475,149 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "kifyonza mkoba",
+    "aliases": [
+      "kifyonza waleti"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kifyonza mkoba"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kifyonza mkoba",
+        "example": "Kifyonza mkoba kinaweza kuiba tokeni zako zote ukisaini muamala wa hadaa."
+      },
+      "heading": {
+        "term": "Kifyonza mkoba"
+      },
+      "tag": {
+        "term": "Kifyonza mkoba"
+      },
+      "ui": {
+        "term": "Kifyonza mkoba"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "kifyonza mkoba",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "vifyonza mikoba"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Derived from site usage 'vifyonza mikoba' (plural). 'Kifyonza' means sucker/drainer, 'mkoba' is wallet."
+  },
+  "phishing": {
+    "term": "hadaa",
+    "aliases": [
+      "hadaa ya mtandaoni"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "hadaa"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "hadaa",
+        "example": "Kuwa mwangalifu na viungo vya hadaa vinavyojaribu kuiba ufunguo wako wa siri."
+      },
+      "heading": {
+        "term": "Hadaa"
+      },
+      "tag": {
+        "term": "Hadaa"
+      },
+      "ui": {
+        "term": "Hadaa"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "hadaa",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "hadaa"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard Swahili term for phishing/deception, matching site usage."
+  },
+  "address poisoning": {
+    "term": "utiaji sumu wa anwani",
+    "aliases": [
+      "kuweka sumu kwenye anwani"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "utiaji sumu wa anwani"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "utiaji sumu wa anwani",
+        "example": "Utiaji sumu wa anwani ni mbinu ambapo mlaghai hutuma kiasi kidogo sana cha tokeni kwenye mkoba wako."
+      },
+      "heading": {
+        "term": "Utiaji sumu wa anwani"
+      },
+      "tag": {
+        "term": "Utiaji sumu wa anwani"
+      },
+      "ui": {
+        "term": "Utiaji sumu wa anwani"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "utiaji sumu wa anwani",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "utiaji sumu wa anwani"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Formalized noun phrase for 'address poisoning'. Site usage 'kuweka sumu kwenye anwani' is included as an alias."
   }
 }

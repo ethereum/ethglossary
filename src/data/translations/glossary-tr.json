@@ -7778,6 +7778,54 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "yapay zeka direnci",
+    "aliases": [
+      "YZ direnci"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "yapay zeka direnci"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "yapay zeka direncini",
+        "example": "Ethereum ağı, yapay zeka destekli saldırılara karşı yapay zeka direncini artırmayı hedefler."
+      },
+      "heading": {
+        "term": "Yapay zeka direnci"
+      },
+      "tag": {
+        "term": "Yapay zeka direnci"
+      },
+      "ui": {
+        "term": "Yapay zeka direnci"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "yapay zeka direnci",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "yapay zeka direnci"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage and aligns with the established translation pattern of 'kuantum direnci' (quantum resistance)."
+  },
   "cryptographically relevant quantum computer": {
     "term": "kriptografik açıdan anlamlı kuantum bilgisayarı",
     "aliases": [
@@ -9457,10 +9505,57 @@
     "notes": null
   },
   "seed phrase": {
-    "term": "kurtarma ifadesi",
+    "term": "tohum ifadesi",
     "aliases": [
       "tohum ifade",
-      "anahtar kelimeler",
+      "seed phrase"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "tohum ifadesi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "tohum ifadesini",
+        "example": "Cüzdanınızı kurtarmak için tohum ifadesini güvenli bir yerde saklayın."
+      },
+      "heading": {
+        "term": "Tohum İfadesi"
+      },
+      "tag": {
+        "term": "Tohum ifadesi"
+      },
+      "ui": {
+        "term": "Tohum İfadesi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": null,
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "tohum ifadesi",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "tohum ifadeleri"
+    },
+    "source": "llm",
+    "confidence": "high",
+    "notes": "SECURITY-CRITICAL. 'tohum ifadesi' keeps seed phrase apart from 'kurtarma ifadesi', the recovery phrase entry; both name the same 12 or 24 words."
+  },
+  "recovery phrase": {
+    "term": "kurtarma ifadesi",
+    "aliases": [
       "gizli kurtarma ifadesi"
     ],
     "transliteration": null,
@@ -9477,21 +9572,21 @@
     "contexts": {
       "prose": {
         "term": "kurtarma ifadesini",
-        "example": "Cüzdanınızı geri yüklemek için 12 veya 24 kelimelik kurtarma ifadesini güvenli bir yerde saklayın."
+        "example": "Cüzdanınızı başka bir cihaza taşımak için 12 kelimelik kurtarma ifadesini girmeniz gerekir."
       },
       "heading": {
-        "term": "Kurtarma İfadesi"
+        "term": "Kurtarma ifadesi"
       },
       "tag": {
-        "term": "kurtarma-ifadesi"
+        "term": "Kurtarma ifadesi"
       },
       "ui": {
-        "term": "Kurtarma İfadesi"
+        "term": "Kurtarma ifadesi"
       }
     },
     "grammar": {
       "gender": null,
-      "animacy": null,
+      "animacy": "inanimate",
       "part_of_speech": "noun",
       "formality": "neutral"
     },
@@ -9502,9 +9597,9 @@
       "many": null,
       "other": "kurtarma ifadeleri"
     },
-    "source": "llm",
+    "source": "gemini-3.1-pro-2026-12-11",
     "confidence": "high",
-    "notes": "SECURITY-CRITICAL. 'Kurtarma ifadesi' (recovery phrase) is the most widely understood and secure translation in Turkish ecosystem to prevent user error."
+    "notes": "'kurtarma ifadesi' is the most widely understood Turkish wallet term for these 12 or 24 words; seed phrase has its own entry ('tohum ifadesi') so each string maps to one entry."
   },
   "committee": {
     "term": "komite",
@@ -20776,8 +20871,7 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "Ethereum 1.0",
-      "yürütme katmanı"
+      "Ethereum 1.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -20825,8 +20919,7 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "Ethereum 2.0",
-      "fikir birliği katmanı"
+      "Ethereum 2.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -25437,5 +25530,148 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "cüzdan boşaltıcı",
+    "aliases": [
+      "drainer"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "cüzdan boşaltıcı"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "cüzdan boşaltıcı",
+        "example": "Kötü niyetli bir bağlantıya tıklamak, varlıklarınızı çalmak için tasarlanmış bir cüzdan boşaltıcı sözleşmeye onay vermenize neden olabilir."
+      },
+      "heading": {
+        "term": "Cüzdan boşaltıcı"
+      },
+      "tag": {
+        "term": "Cüzdan boşaltıcı"
+      },
+      "ui": {
+        "term": "Cüzdan boşaltıcı"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "cüzdan boşaltıcı",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "cüzdan boşaltıcılar"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Derived from the plural site usage 'cüzdan boşaltıcılar'."
+  },
+  "phishing": {
+    "term": "kimlik avı",
+    "aliases": [
+      "oltalama",
+      "phishing"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "kimlik avı"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "kimlik avı",
+        "example": "Dolandırıcılar, sahte web siteleri aracılığıyla kurtarma ifadenizi çalmak için kimlik avı yöntemlerini kullanır."
+      },
+      "heading": {
+        "term": "Kimlik avı"
+      },
+      "tag": {
+        "term": "Kimlik avı"
+      },
+      "ui": {
+        "term": "Kimlik avı"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "kimlik avı",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "kimlik avları"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Both 'kimlik avı' and 'oltalama' are widely used in Turkish cybersecurity. 'Kimlik avı' matches current ethereum.org site usage."
+  },
+  "address poisoning": {
+    "term": "adres zehirlenmesi",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "adres zehirlenmesi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "adres zehirlenmesi",
+        "example": "İşlem geçmişinizdeki sahte adresleri kopyalamanızı sağlamaya çalışan adres zehirlenmesi saldırılarına karşı dikkatli olun."
+      },
+      "heading": {
+        "term": "Adres zehirlenmesi"
+      },
+      "tag": {
+        "term": "Adres zehirlenmesi"
+      },
+      "ui": {
+        "term": "Adres zehirlenmesi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "adres zehirlenmesi",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "adres zehirlenmeleri"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage."
   }
 }

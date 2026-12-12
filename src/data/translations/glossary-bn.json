@@ -3225,7 +3225,7 @@
         "term": "ওয়েব৩"
       },
       "tag": {
-        "term": "ওয়েব৩"
+        "term": "ওয়েব3"
       },
       "ui": {
         "term": "ওয়েব3"
@@ -4240,10 +4240,10 @@
         "term": "লেয়ার ২ (L2)"
       },
       "tag": {
-        "term": "লেয়ার ২ (L2)"
+        "term": "লেয়ার 2 (L2)"
       },
       "ui": {
-        "term": "লেয়ার ২ (L2)"
+        "term": "লেয়ার 2 (L2)"
       }
     },
     "grammar": {
@@ -4260,7 +4260,8 @@
       "other": "লেয়ার ২ (L2) গুলো"
     },
     "source": "llm",
-    "confidence": "high"
+    "confidence": "high",
+    "notes": "Native digits in prose and headings, Western digits in tag and ui (policy 6.1, bn)."
   },
   "zk": {
     "term": "ZK",
@@ -4436,10 +4437,10 @@
         "term": "লেয়ার ১ (L1)"
       },
       "tag": {
-        "term": "লেয়ার ১ (L1)"
+        "term": "লেয়ার 1 (L1)"
       },
       "ui": {
-        "term": "লেয়ার ১ (L1)"
+        "term": "লেয়ার 1 (L1)"
       }
     },
     "grammar": {
@@ -4456,7 +4457,8 @@
       "other": "লেয়ার ১ (L1) গুলো"
     },
     "source": "llm",
-    "confidence": "high"
+    "confidence": "high",
+    "notes": "Native digits in prose and headings, Western digits in tag and ui (policy 6.1, bn)."
   },
   "maximal extractable value (mev)": {
     "term": "সর্বাধিক নিষ্কাশনযোগ্য মান (MEV)",
@@ -7419,6 +7421,49 @@
     "confidence": "high",
     "notes": "Translated literally as quantum resistance."
   },
+  "ai resilience": {
+    "term": "AI প্রতিরোধ",
+    "aliases": [
+      "AI দৃঢ়তা",
+      "এআই দৃঢ়তা"
+    ],
+    "transliteration": "AI pratirodh",
+    "morphology": {
+      "noun": {
+        "singular": "AI প্রতিরোধ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "AI প্রতিরোধ",
+        "example": "ইথেরিয়ামের AI প্রতিরোধ নিশ্চিত করে যে এটি উন্নত AI আক্রমণের বিরুদ্ধে সুরক্ষিত থাকে।"
+      },
+      "heading": {
+        "term": "AI প্রতিরোধ"
+      },
+      "tag": {
+        "term": "AI প্রতিরোধ"
+      },
+      "ui": {
+        "term": "AI প্রতিরোধ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "AI stays Latin (policy 7.2). 'প্রতিরোধ' mirrors the quantum-resistance term 'কোয়ান্টাম প্রতিরোধ'; in a security context 'AI প্রতিরোধ' reads as resistance against AI-assisted attacks, not flexibility."
+  },
   "cryptographically relevant quantum computer": {
     "term": "ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার",
     "aliases": [
@@ -9015,8 +9060,7 @@
   "seed phrase": {
     "term": "সিড ফ্রেজ",
     "aliases": [
-      "বীজ শব্দগুচ্ছ",
-      "রিকভারি ফ্রেজ"
+      "বীজ শব্দগুচ্ছ"
     ],
     "transliteration": "sid frez",
     "morphology": {
@@ -9054,6 +9098,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Security critical. Translated to the highly recognized transliterated form to avoid user confusion."
+  },
+  "recovery phrase": {
+    "term": "রিকভারি ফ্রেজ",
+    "aliases": [
+      "পুনরুদ্ধার শব্দগুচ্ছ"
+    ],
+    "transliteration": "rikovari frez",
+    "morphology": {
+      "noun": {
+        "singular": "রিকভারি ফ্রেজ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "রিকভারি ফ্রেজ",
+        "example": "আপনার ওয়ালেট সুরক্ষিত রাখতে রিকভারি ফ্রেজটি অফলাইনে লিখে রাখুন।"
+      },
+      "heading": {
+        "term": "রিকভারি ফ্রেজ"
+      },
+      "tag": {
+        "term": "রিকভারি ফ্রেজ"
+      },
+      "ui": {
+        "term": "রিকভারি ফ্রেজ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "রিকভারি ফ্রেজ",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "রিকভারি ফ্রেজগুলো"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated form is widely used and matches site usage. 'পুনরুদ্ধার শব্দগুচ্ছ' is added as a literal alias."
   },
   "committee": {
     "term": "কমিটি",
@@ -14679,12 +14771,14 @@
     "notes": null
   },
   "keccak-256": {
-    "term": "কেক্যাক-২৫৬",
-    "aliases": [],
-    "transliteration": "kekyak-256",
+    "term": "Keccak-256",
+    "aliases": [
+      "কেক্যাক-২৫৬"
+    ],
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "কেক্যাক-২৫৬"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
@@ -14694,17 +14788,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "কেক্যাক-২৫৬",
-        "example": "ইথেরিয়াম তার হ্যাশিং অ্যালগরিদম হিসেবে কেক্যাক-২৫৬ ব্যবহার করে।"
+        "term": "Keccak-256",
+        "example": "ইথেরিয়াম তার হ্যাশিং অ্যালগরিদম হিসেবে Keccak-256 ব্যবহার করে।"
       },
       "heading": {
-        "term": "কেক্যাক-২৫৬"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "কেক্যাক-২৫৬"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "কেক্যাক-২৫৬"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -14716,7 +14810,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "ইতিহাসের মেয়াদোত্তীর্ণতা",
@@ -19839,14 +19933,14 @@
     "notes": "Retained phonetic transliteration as it is most accurate for DeFi contexts without being conflated with price impact."
   },
   "eth1": {
-    "term": "ইথ১",
+    "term": "Eth1",
     "aliases": [
-      "Eth1"
+      "ইথ১"
     ],
-    "transliteration": "ith1",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ইথ১"
+        "singular": "Eth1"
       },
       "verb": null,
       "adjective": null,
@@ -19856,17 +19950,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ইথ১",
-        "example": "ইথ১ বলতে সাধারণত ইথেরিয়ামের পূর্ববর্তী প্রুফ-অফ-ওয়ার্ক চেইনকে বোঝানো হতো।"
+        "term": "Eth1",
+        "example": "Eth1 বলতে সাধারণত ইথেরিয়ামের পূর্ববর্তী প্রুফ-অফ-ওয়ার্ক চেইনকে বোঝানো হতো।"
       },
       "heading": {
-        "term": "ইথ১"
+        "term": "Eth1"
       },
       "tag": {
-        "term": "ইথ১"
+        "term": "Eth1"
       },
       "ui": {
-        "term": "ইথ১"
+        "term": "Eth1"
       }
     },
     "grammar": {
@@ -19878,17 +19972,17 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Deprecated legacy term; preferred term is 'একজিকিউশন লেয়ার' (execution layer)."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "eth2": {
-    "term": "ইথ২",
+    "term": "Eth2",
     "aliases": [
-      "Eth2"
+      "ইথ২"
     ],
-    "transliteration": "ith2",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ইথ২"
+        "singular": "Eth2"
       },
       "verb": null,
       "adjective": null,
@@ -19898,17 +19992,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ইথ২",
-        "example": "ইথ২ এখন একটি পরিত্যক্ত শব্দ, যার পরিবর্তে 'কনসেনসাস লেয়ার' ব্যবহৃত হয়।"
+        "term": "Eth2",
+        "example": "Eth2 এখন একটি পরিত্যক্ত শব্দ, যার পরিবর্তে 'কনসেনসাস লেয়ার' ব্যবহৃত হয়।"
       },
       "heading": {
-        "term": "ইথ২"
+        "term": "Eth2"
       },
       "tag": {
-        "term": "ইথ২"
+        "term": "Eth2"
       },
       "ui": {
-        "term": "ইথ২"
+        "term": "Eth2"
       }
     },
     "grammar": {
@@ -19920,7 +20014,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Deprecated legacy term; preferred term is 'কনসেনসাস লেয়ার' (consensus layer)."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "51% attack": {
     "term": "৫১% আক্রমণ",
@@ -19950,10 +20044,10 @@
         "term": "৫১% আক্রমণ"
       },
       "tag": {
-        "term": "৫১% আক্রমণ"
+        "term": "51% আক্রমণ"
       },
       "ui": {
-        "term": "৫১% আক্রমণ"
+        "term": "51% আক্রমণ"
       }
     },
     "grammar": {
@@ -19965,7 +20059,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Native digits in prose and headings, Western digits in tag and ui (policy 6.1, bn)."
   },
   "anonymity set": {
     "term": "বেনামী সেট",
@@ -21920,7 +22014,7 @@
         "term": "ওয়েব১"
       },
       "tag": {
-        "term": "ওয়েব১"
+        "term": "ওয়েব1"
       },
       "ui": {
         "term": "ওয়েব1"
@@ -21968,7 +22062,7 @@
         "term": "ওয়েব২"
       },
       "tag": {
-        "term": "ওয়েব২"
+        "term": "ওয়েব2"
       },
       "ui": {
         "term": "ওয়েব2"
@@ -24419,5 +24513,133 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "ওয়ালেট ড্রেইনার",
+    "aliases": [],
+    "transliteration": "oyaleṭ ḍreinar",
+    "morphology": {
+      "noun": {
+        "singular": "ওয়ালেট ড্রেইনার"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ওয়ালেট ড্রেইনার",
+        "example": "স্ক্যামাররা আপনার ফান্ড চুরি করতে ক্ষতিকারক ওয়ালেট ড্রেইনার ব্যবহার করতে পারে।"
+      },
+      "heading": {
+        "term": "ওয়ালেট ড্রেইনার"
+      },
+      "tag": {
+        "term": "ওয়ালেট ড্রেইনার"
+      },
+      "ui": {
+        "term": "ওয়ালেট ড্রেইনার"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ওয়ালেট ড্রেইনার",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ওয়ালেট ড্রেইনারগুলো"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard transliteration used in Bengali tech and crypto communities."
+  },
+  "phishing": {
+    "term": "ফিশিং",
+    "aliases": [],
+    "transliteration": "fishing",
+    "morphology": {
+      "noun": {
+        "singular": "ফিশিং"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ফিশিং",
+        "example": "ফিশিং আক্রমণ থেকে বাঁচতে অজানা লিঙ্কে ক্লিক করা থেকে বিরত থাকুন।"
+      },
+      "heading": {
+        "term": "ফিশিং"
+      },
+      "tag": {
+        "term": "ফিশিং"
+      },
+      "ui": {
+        "term": "ফিশিং"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Universally accepted transliteration for this cybersecurity term in Bengali."
+  },
+  "address poisoning": {
+    "term": "অ্যাড্রেস পয়জনিং",
+    "aliases": [
+      "ঠিকানা পয়জনিং"
+    ],
+    "transliteration": "aḍres poyjoning",
+    "morphology": {
+      "noun": {
+        "singular": "অ্যাড্রেস পয়জনিং"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "অ্যাড্রেস পয়জনিং",
+        "example": "অ্যাড্রেস পয়জনিং স্ক্যাম এড়াতে ট্রানজ্যাকশন করার আগে ঠিকানাটি ভালোভাবে মিলিয়ে নিন।"
+      },
+      "heading": {
+        "term": "অ্যাড্রেস পয়জনিং"
+      },
+      "tag": {
+        "term": "অ্যাড্রেস পয়জনিং"
+      },
+      "ui": {
+        "term": "অ্যাড্রেস পয়জনিং"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept as transliteration per site usage, as translating 'poisoning' literally to 'বিষাক্তকরণ' sounds unnatural in this context."
   }
 }

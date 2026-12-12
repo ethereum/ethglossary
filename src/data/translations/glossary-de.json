@@ -8050,6 +8050,48 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "Resilienz gegenüber KI",
+    "aliases": [
+      "KI-Resilienz"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Resilienz gegenüber KI"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Resilienz gegenüber KI",
+        "example": "Die Entwickler arbeiten kontinuierlich an der Resilienz des Netzwerks gegenüber KI, um zukünftige, durch künstliche Intelligenz unterstützte Angriffe abzuwehren."
+      },
+      "heading": {
+        "term": "Resilienz gegenüber KI"
+      },
+      "tag": {
+        "term": "Resilienz gegenüber KI"
+      },
+      "ui": {
+        "term": "Resilienz gegenüber KI"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'gegenüber KI' makes it resilience against AI; the site label 'KI-Resilienz' can read as the resilience of AI systems, so it is only an alias."
+  },
   "cryptographically relevant quantum computer": {
     "term": "kryptographisch relevanter Quantencomputer",
     "aliases": [
@@ -9777,7 +9819,6 @@
   "seed phrase": {
     "term": "Seed-Phrase",
     "aliases": [
-      "Wiederherstellungsphrase",
       "Mnemonic-Phrase"
     ],
     "transliteration": null,
@@ -9824,6 +9865,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL. Must be translated accurately. 'Seed-Phrase' is standard in German crypto communities."
+  },
+  "recovery phrase": {
+    "term": "Wiederherstellungsphrase",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Wiederherstellungsphrase"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Wiederherstellungsphrase",
+        "example": "Geben Sie Ihre Wiederherstellungsphrase niemals auf einer Website ein, da Betrüger so vollen Zugriff auf Ihre Wallet erhalten."
+      },
+      "heading": {
+        "term": "Wiederherstellungsphrase"
+      },
+      "tag": {
+        "term": "Wiederherstellungsphrase"
+      },
+      "ui": {
+        "term": "Wiederherstellungsphrase"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Wiederherstellungsphrase",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Wiederherstellungsphrasen"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept distinct from 'Seed-Phrase' as requested, matching current ethereum.org site usage."
   },
   "committee": {
     "term": "Komitee",
@@ -21352,9 +21439,7 @@
   },
   "eth1": {
     "term": "Eth1",
-    "aliases": [
-      "Ausführungsschicht"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -21400,9 +21485,7 @@
   },
   "eth2": {
     "term": "Eth2",
-    "aliases": [
-      "Konsensschicht"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -26149,5 +26232,135 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "Wallet-Drainer",
+    "aliases": [
+      "Drainer"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Wallet-Drainer"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Wallet-Drainer",
+        "example": "Ein bösartiger Wallet-Drainer kann Ihr gesamtes Guthaben stehlen, wenn Sie eine betrügerische Transaktion signieren."
+      },
+      "heading": {
+        "term": "Wallet-Drainer"
+      },
+      "tag": {
+        "term": "Wallet-Drainer"
+      },
+      "ui": {
+        "term": "Wallet-Drainer"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Wallet-Drainer",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Wallet-Drainer"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Hyphenated compound noun following German orthography rules for English loanwords."
+  },
+  "phishing": {
+    "term": "Phishing",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Phishing"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Phishing",
+        "example": "Seien Sie vorsichtig bei unerwarteten Nachrichten, da diese oft für Phishing genutzt werden, um Ihre privaten Schlüssel zu stehlen."
+      },
+      "heading": {
+        "term": "Phishing"
+      },
+      "tag": {
+        "term": "Phishing"
+      },
+      "ui": {
+        "term": "Phishing"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard loanword in German cybersecurity."
+  },
+  "address poisoning": {
+    "term": "Address-Poisoning",
+    "aliases": [
+      "Address Poisoning"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Address-Poisoning"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Address-Poisoning",
+        "example": "Beim Address-Poisoning senden Betrüger kleine Beträge von einer ähnlich aussehenden Adresse, um Ihren Transaktionsverlauf zu manipulieren."
+      },
+      "heading": {
+        "term": "Address-Poisoning"
+      },
+      "tag": {
+        "term": "Address-Poisoning"
+      },
+      "ui": {
+        "term": "Address-Poisoning"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Hyphenated form is preferred in strict German orthography for compound loanwords, though unhyphenated is also common in site usage."
   }
 }

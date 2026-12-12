@@ -1,7 +1,7 @@
 {
   "metadata": {
     "generated": "2026-03-26",
-    "total_confirmed": 542,
+    "total_confirmed": 547,
     "total_with_script_rule": 34,
     "total_with_morph_family": 36,
     "total_with_translation_note": 38,
@@ -546,9 +546,47 @@
         "base": "seed phrase"
       },
       "script_rule": "translate",
-      "translation_note": "12 or 24 word sequence to recover a wallet. SECURITY-CRITICAL: must be translated precisely.",
+      "translation_note": "12 or 24 word sequence to recover a wallet. Keep it distinct from the language's rendering of 'recovery phrase' (its own entry) and from words for password or passphrase, so each string resolves to one entry. SECURITY-CRITICAL: must be translated precisely.",
       "casing": "standard",
       "aliases": [],
+      "note": "Same thing as a recovery phrase, the term ethereum.org prefers for newcomers. Both have entries so a translation can keep the English wording apart.",
+      "term_role": "concept"
+    },
+    "recovery phrase": {
+      "id": "recovery-phrase",
+      "uid": "j8lt0s3u21",
+      "term": "recovery phrase",
+      "category": "accounts-keys",
+      "definition": "A list of 12 or 24 words that a wallet shows you when it creates your account. Typing it into a wallet app brings back your private keys on any device, so anyone who has it controls your funds. It is the same thing as a seed phrase.",
+      "references": [
+        {
+          "label": "Ethereum security and scam prevention",
+          "url": "https://ethereum.org/security/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "recovery phrase",
+        "plural": "recovery phrases"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "secret recovery phrase",
+          "status": "accepted",
+          "note": "MetaMask's name for it."
+        }
+      ],
+      "note": "Same thing as a seed phrase. ethereum.org prefers 'recovery phrase' for newcomers because it says what the words are for. Not a password or passphrase.",
+      "translation_note": "Translate by meaning: the phrase that restores (recovers) a wallet. Keep it distinct from the language's word for 'seed phrase' where the two exist, and from words for password or passphrase. SECURITY-CRITICAL: must be translated precisely.",
       "term_role": "concept"
     },
     "self-custody": {
@@ -2699,6 +2737,36 @@
       "translation_note": "Render it as resistance, not immunity or proof. Avoid words that mean 'quantum-proof' or 'immune to quantum computers'.",
       "term_role": "concept"
     },
+    "ai resilience": {
+      "id": "ai-resilience",
+      "uid": "zv9zn5gwoe",
+      "term": "AI resilience",
+      "category": "general",
+      "definition": "Ethereum's ability to stay secure as AI makes bugs in software, and possibly weaknesses in cryptography, faster to find. It is pursued through hardening: conservative hash-based cryptography, formal verification and many independent client teams.",
+      "references": [
+        {
+          "label": "Preparing Ethereum for advanced AI",
+          "url": "https://ethereum.org/roadmap/security/ai-resilience/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "ai resilience"
+      },
+      "script_rule": "translate",
+      "casing": "fixed",
+      "aliases": [],
+      "note": "Name of an ethereum.org roadmap topic, paired with quantum resistance. Resilience here means staying secure under attack, not flexibility.",
+      "translation_note": "Render 'AI' with the language's standard abbreviation for artificial intelligence. 'Resilience' is resilience against AI-assisted attacks: use the word for withstanding attacks and staying secure, not flexibility or elasticity, and not the resilience of AI systems themselves.",
+      "term_role": "concept"
+    },
     "cryptographically relevant quantum computer": {
       "id": "cryptographically-relevant-quantum-computer",
       "uid": "7gdvabzhf3",
@@ -3632,11 +3700,12 @@
       "forms": {
         "base": "keccak-256"
       },
-      "script_rule": "keep_latin",
+      "script_rule": "always_latin",
       "casing": "fixed",
       "note": "\"Keccak\" capitalized in copy (proper noun). In code: `keccak256` (lowercase, no hyphen).",
       "aliases": [],
-      "term_role": "cryptographic-primitive"
+      "term_role": "cryptographic-primitive",
+      "translation_note": "Cryptographic primitive: always Latin script in every language (translation policy 7.1). Never transliterate it."
     },
     "kzg": {
       "id": "kzg",
@@ -5315,7 +5384,7 @@
     "eth1": {
       "id": "eth1",
       "uid": "7wpd9nm89t",
-      "term": "eth1",
+      "term": "Eth1",
       "category": "ether",
       "definition": "'Eth1' is a term that referred to Mainnet Ethereum, the existing proof-of-work blockchain. This term has since been deprecated in favor of the 'execution layer'.",
       "references": [
@@ -5337,15 +5406,16 @@
       },
       "deprecated": true,
       "note": "Legacy term. Preferred: 'execution layer'. Deprecated by ecosystem consensus; only used in historical context.",
-      "script_rule": "translate",
-      "casing": "standard",
+      "script_rule": "keep_latin",
+      "casing": "proper",
       "aliases": [],
-      "term_role": "concept"
+      "term_role": "concept",
+      "translation_note": "Deprecated name, kept in Latin script in every language, like the ETH ticker it comes from. Prefer 'execution layer' in new text; keep Eth1 only where the old name itself is meant."
     },
     "eth2": {
       "id": "eth2",
       "uid": "y7w3zfc2i0",
-      "term": "eth2",
+      "term": "Eth2",
       "category": "ether",
       "definition": "'Eth2' is a term that referred to a set of Ethereum protocol upgrades, including Ethereum's transition to proof-of-stake. This term has since been deprecated in favor of the 'consensus layer'.",
       "references": [
@@ -5367,10 +5437,17 @@
       },
       "deprecated": true,
       "note": "Legacy term. Preferred: 'consensus layer'. Deprecated by ecosystem consensus; only used in historical context.",
-      "script_rule": "translate",
-      "casing": "standard",
-      "aliases": [],
-      "term_role": "concept"
+      "script_rule": "keep_latin",
+      "casing": "proper",
+      "aliases": [
+        {
+          "term": "ETH2",
+          "status": "deprecated",
+          "note": "Spelling used by fake 'ETH2' token scams. There was never an ETH2 token."
+        }
+      ],
+      "term_role": "concept",
+      "translation_note": "Deprecated name, kept in Latin script in every language, like the ETH ticker it comes from. Prefer 'consensus layer' in new text; keep Eth2 only where the old name itself is meant."
     },
     "ether": {
       "id": "ether",
@@ -13761,6 +13838,96 @@
       "casing": "fixed",
       "aliases": [],
       "translation_note": "Major consumer-tier brand or project with officially adopted or widely established native-script forms."
+    },
+    "wallet drainer": {
+      "id": "wallet-drainer",
+      "uid": "l42qgi3iam",
+      "term": "wallet drainer",
+      "category": "general",
+      "definition": "Malicious code built to empty a victim's wallet, usually by tricking them into signing an approval, permit signature or transaction on a fake site. Drainers are often sold as ready-made kits to other scammers.",
+      "references": [
+        {
+          "label": "Ethereum security and scam prevention",
+          "url": "https://ethereum.org/security/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "wallet drainer"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [
+        {
+          "term": "drainer",
+          "status": "accepted"
+        }
+      ],
+      "term_role": "concept"
+    },
+    "phishing": {
+      "id": "phishing",
+      "uid": "dkeix5htlu",
+      "term": "phishing",
+      "category": "general",
+      "definition": "A scam that impersonates a trusted site, app, support agent or person to trick you into revealing your seed phrase or signing something that hands over your assets. In Ethereum it usually ends in a malicious approval or signature rather than a stolen password.",
+      "references": [
+        {
+          "label": "Ethereum security and scam prevention",
+          "url": "https://ethereum.org/security/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "phishing"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [],
+      "term_role": "concept"
+    },
+    "address poisoning": {
+      "id": "address-poisoning",
+      "uid": "vg5flgbu9u",
+      "term": "address poisoning",
+      "category": "general",
+      "definition": "A scam that sends you tiny or zero-value transfers from an address made to look like one you use, so it shows up in your transaction history. The attacker hopes you will later copy the lookalike address and send funds to it.",
+      "references": [
+        {
+          "label": "Ethereum security and scam prevention",
+          "url": "https://ethereum.org/security/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 0,
+      "content_files": 0,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "address poisoning"
+      },
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [],
+      "translation_note": "'Poisoning' refers to contaminating your transaction history, not to toxins.",
+      "term_role": "concept"
     }
   },
   "term_families": {

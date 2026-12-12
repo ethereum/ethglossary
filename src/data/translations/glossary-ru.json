@@ -8055,6 +8055,46 @@
     "confidence": "high",
     "notes": "Translates the concept of resistance to quantum attacks."
   },
+  "ai resilience": {
+    "term": "устойчивость к ИИ",
+    "aliases": [],
+    "transliteration": "ustoychivost' k II",
+    "morphology": {
+      "noun": {
+        "singular": "устойчивость к ИИ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "устойчивость к ИИ",
+        "example": "Разработчики протокола постоянно работают над тем, чтобы повысить устойчивость к ИИ и защитить сеть от новых векторов атак."
+      },
+      "heading": {
+        "term": "Устойчивость к ИИ"
+      },
+      "tag": {
+        "term": "устойчивость к ИИ"
+      },
+      "ui": {
+        "term": "Устойчивость к ИИ"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage and the established pattern of 'квантовая устойчивость'. 'ИИ' is the standard Russian abbreviation for AI."
+  },
   "cryptographically relevant quantum computer": {
     "term": "криптографически значимый квантовый компьютер",
     "aliases": [
@@ -9736,7 +9776,6 @@
   "seed phrase": {
     "term": "сид-фраза",
     "aliases": [
-      "секретная фраза восстановления",
       "мнемоническая фраза"
     ],
     "transliteration": "sid-fraza",
@@ -9781,6 +9820,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL. 'сид-фраза' is the universally understood and preferred term in Russian UI to avoid user confusion."
+  },
+  "recovery phrase": {
+    "term": "фраза восстановления",
+    "aliases": [
+      "секретная фраза восстановления"
+    ],
+    "transliteration": "fraza vosstanovleniya",
+    "morphology": {
+      "noun": {
+        "singular": "фраза восстановления"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "фразу восстановления",
+        "example": "Никогда не вводите свою фразу восстановления на сомнительных сайтах, чтобы не потерять доступ к средствам."
+      },
+      "heading": {
+        "term": "Фраза восстановления"
+      },
+      "tag": {
+        "term": "фраза восстановления"
+      },
+      "ui": {
+        "term": "Фраза восстановления"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "фраза восстановления",
+      "two": "фразы восстановления",
+      "few": "фразы восстановления",
+      "many": "фраз восстановления",
+      "other": "фраз восстановления"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated to emphasize the recovery function, keeping it distinct from 'сид-фраза' as requested, while aligning with current site usage."
   },
   "committee": {
     "term": "комитет",
@@ -15722,13 +15809,13 @@
         "example": "Ethereum использует криптографическую хеш-функцию Keccak-256."
       },
       "heading": {
-        "term": "Алгоритм Keccak-256"
+        "term": "Keccak-256"
       },
       "tag": {
         "term": "Keccak-256"
       },
       "ui": {
-        "term": "Хеш Keccak-256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -21397,7 +21484,6 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "уровень исполнения",
       "Ethereum 1.0"
     ],
     "transliteration": null,
@@ -21440,7 +21526,6 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "уровень консенсуса",
       "Ethereum 2.0"
     ],
     "transliteration": null,
@@ -26158,5 +26243,135 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "дрейнер кошельков",
+    "aliases": [
+      "дрейнер"
+    ],
+    "transliteration": "dreyner koshel'kov",
+    "morphology": {
+      "noun": {
+        "singular": "дрейнер кошельков"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "дрейнер кошельков",
+        "example": "Злоумышленники использовали дрейнер кошельков, чтобы украсть все токены пользователя после подписания вредоносной транзакции."
+      },
+      "heading": {
+        "term": "Дрейнер кошельков"
+      },
+      "tag": {
+        "term": "дрейнер кошельков"
+      },
+      "ui": {
+        "term": "Дрейнер кошельков"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "дрейнер кошельков",
+      "two": "дрейнера кошельков",
+      "few": "дрейнера кошельков",
+      "many": "дрейнеров кошельков",
+      "other": "дрейнеров кошельков"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'Дрейнер' is a widely accepted loanword in the Russian crypto community for this specific type of malware."
+  },
+  "phishing": {
+    "term": "фишинг",
+    "aliases": [],
+    "transliteration": "fishing",
+    "morphology": {
+      "noun": {
+        "singular": "фишинг"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "фишинг",
+        "example": "Фишинг является одной из самых распространенных угроз, направленных на кражу вашей сид-фразы или подписание вредоносных транзакций."
+      },
+      "heading": {
+        "term": "Фишинг"
+      },
+      "tag": {
+        "term": "фишинг"
+      },
+      "ui": {
+        "term": "Фишинг"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard cybersecurity term in Russian."
+  },
+  "address poisoning": {
+    "term": "отравление адреса",
+    "aliases": [
+      "address poisoning"
+    ],
+    "transliteration": "otravleniye adresa",
+    "morphology": {
+      "noun": {
+        "singular": "отравление адреса"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "отравление адреса",
+        "example": "Чтобы не стать жертвой отравления адреса, всегда копируйте адреса из надежных источников, а не из истории транзакций."
+      },
+      "heading": {
+        "term": "Отравление адреса"
+      },
+      "tag": {
+        "term": "отравление адреса"
+      },
+      "ui": {
+        "term": "Отравление адреса"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Site usage currently keeps this in Latin, but as a concept term with script_rule 'translate', 'отравление адреса' is the correct and widely understood calque in Russian crypto security."
   }
 }

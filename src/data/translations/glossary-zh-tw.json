@@ -460,7 +460,7 @@
     "contexts": {
       "prose": {
         "term": "部署",
-        "example": "合約的部署需要花費少量的燃料費。"
+        "example": "合約的部署需要花費少量的 Gas 費。"
       },
       "heading": {
         "term": "部署"
@@ -1805,7 +1805,7 @@
     "contexts": {
       "prose": {
         "term": "鑄造",
-        "example": "代幣的鑄造過程需要消耗少量的燃料費。"
+        "example": "代幣的鑄造過程需要消耗少量的 Gas 費。"
       },
       "heading": {
         "term": "鑄造"
@@ -2790,40 +2790,38 @@
     "notes": null
   },
   "gas": {
-    "term": "燃料",
+    "term": "Gas",
     "aliases": [
-      "Gas",
-      "手續費",
-      "礦工費"
+      "燃料"
     ],
-    "transliteration": "ránliào",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "燃料"
+        "singular": "Gas"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "gas-fee": "燃料費",
-        "gas-limit": "燃料限制",
-        "gas-price": "燃料價格"
+        "gas-fee": "Gas 費",
+        "gas-limit": "Gas 限制",
+        "gas-price": "Gas 價格"
       }
     },
     "contexts": {
       "prose": {
-        "term": "燃料",
-        "example": "網路擁塞時，交易所需的燃料費會隨之上漲。"
+        "term": "Gas",
+        "example": "網路擁塞時，交易所需的 Gas 費會隨之上漲。"
       },
       "heading": {
-        "term": "燃料"
+        "term": "Gas"
       },
       "tag": {
-        "term": "燃料"
+        "term": "Gas"
       },
       "ui": {
-        "term": "設定燃料限制"
+        "term": "Gas"
       }
     },
     "grammar": {
@@ -2835,7 +2833,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "While 'Gas' is overwhelmingly used as-is in conversational settings, '燃料' satisfies the explicit translation rule."
+    "notes": "Per-term keep_latin override (policy 6.5): Taiwanese crypto writing and wallets use Gas, and so do the compounds (Gas 費, Gas 價格, Gas 限制). 燃料 is an alias."
   },
   "rollup": {
     "term": "匯總",
@@ -2902,7 +2900,7 @@
     "contexts": {
       "prose": {
         "term": "以太坊改進提案",
-        "example": "開發者提交了一份新的以太坊改進提案來優化燃料消耗。"
+        "example": "開發者提交了一份新的以太坊改進提案來優化 Gas 消耗。"
       },
       "heading": {
         "term": "以太坊改進提案"
@@ -6120,8 +6118,7 @@
   "gas fee": {
     "term": "Gas 費",
     "aliases": [
-      "燃料費",
-      "交易手續費"
+      "燃料費"
     ],
     "transliteration": "Gas fei",
     "morphology": {
@@ -7058,6 +7055,48 @@
     "source": "gemini-3.1-pro-2026-12-11",
     "confidence": "high",
     "notes": "Translates the property of being resistant to quantum attacks."
+  },
+  "ai resilience": {
+    "term": "抗 AI 韌性",
+    "aliases": [
+      "AI 韌性"
+    ],
+    "transliteration": "kàng AI rènxìng",
+    "morphology": {
+      "noun": {
+        "singular": "抗 AI 韌性"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "抗 AI 韌性",
+        "example": "以太坊的抗 AI 韌性確保其在面對進階 AI 攻擊時依然安全。"
+      },
+      "heading": {
+        "term": "抗 AI 韌性"
+      },
+      "tag": {
+        "term": "抗 AI 韌性"
+      },
+      "ui": {
+        "term": "抗 AI 韌性"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "抗 AI 韌性 parallels 抗量子性 and reads as resilience against AI; the site label AI 韌性 stays an alias. ASCII spaces around the Latin AI."
   },
   "cryptographically relevant quantum computer": {
     "term": "密碼學相關量子電腦",
@@ -8629,8 +8668,8 @@
     "term": "助記詞",
     "aliases": [
       "種子短語",
-      "恢復短語",
-      "助記密語"
+      "助記密語",
+      "助憶詞"
     ],
     "transliteration": "Zhùjìcí",
     "morphology": {
@@ -8670,6 +8709,51 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL term. '助記詞' is the universally accepted standard translation in Traditional Chinese crypto wallets."
+  },
+  "recovery phrase": {
+    "term": "恢復詞",
+    "aliases": [
+      "復原詞組",
+      "恢復詞組",
+      "復原片語",
+      "恢復短語"
+    ],
+    "transliteration": "huīfùcí",
+    "morphology": {
+      "noun": {
+        "singular": "恢復詞"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "恢復詞",
+        "example": "請妥善保管您的恢復詞，一旦遺失，您將永遠無法存取錢包內的加密資產。"
+      },
+      "heading": {
+        "term": "恢復詞"
+      },
+      "tag": {
+        "term": "恢復詞"
+      },
+      "ui": {
+        "term": "恢復詞"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "Same thing as 助記詞 (seed phrase). 恢復詞 is the Taiwan wording ethereum.org zh-tw already uses; 恢復短語 was a mechanical conversion of zh 恢复短语."
   },
   "committee": {
     "term": "委員會",
@@ -13431,7 +13515,7 @@
     "contexts": {
       "prose": {
         "term": "柏林",
-        "example": "柏林升級對以太坊的燃料費機制進行了多項重要的優化。"
+        "example": "柏林升級對以太坊的 Gas 費機制進行了多項重要的優化。"
       },
       "heading": {
         "term": "柏林"
@@ -13474,7 +13558,7 @@
     "contexts": {
       "prose": {
         "term": "待處理交易",
-        "example": "您可以透過支付更高的 gas 費用來加速待處理交易。"
+        "example": "您可以透過支付更高的 Gas 費用來加速待處理交易。"
       },
       "heading": {
         "term": "待處理交易"
@@ -14169,7 +14253,7 @@
     "contexts": {
       "prose": {
         "term": "代付合約",
-        "example": "代付合約允許應用程式為其用戶贊助交易燃料費。"
+        "example": "代付合約允許應用程式為其用戶贊助交易 Gas 費。"
       },
       "heading": {
         "term": "代付合約"
@@ -16271,7 +16355,7 @@
     "contexts": {
       "prose": {
         "term": "伊斯坦堡",
-        "example": "伊斯坦堡升級引入了多項旨在優化燃料費用的以太坊改進提案。"
+        "example": "伊斯坦堡升級引入了多項旨在優化 Gas 費用的以太坊改進提案。"
       },
       "heading": {
         "term": "伊斯坦堡"
@@ -16390,7 +16474,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "max fee per gas": "每單位燃料最高費用"
+        "max fee per gas": "每單位 Gas 最高費用"
       }
     },
     "contexts": {
@@ -18889,8 +18973,7 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "以太坊 1.0",
-      "執行層"
+      "以太坊 1.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -18932,8 +19015,7 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "以太坊 2.0",
-      "共識層"
+      "以太坊 2.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -21838,7 +21920,7 @@
     "contexts": {
       "prose": {
         "term": "Solidity 內嵌組合語言",
-        "example": "開發者可以使用 Solidity 內嵌組合語言來進行低階記憶體操作並優化合約的燃料消耗。"
+        "example": "開發者可以使用 Solidity 內嵌組合語言來進行低階記憶體操作並優化合約的 Gas 消耗。"
       },
       "heading": {
         "term": "Solidity 內嵌組合語言"
@@ -23233,5 +23315,133 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "錢包清空器",
+    "aliases": [
+      "盜幣程式",
+      "錢包抽乾器"
+    ],
+    "transliteration": "Qiánbāo qīngkōngqì",
+    "morphology": {
+      "noun": {
+        "singular": "錢包清空器"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "錢包清空器",
+        "example": "點擊不明連結可能會觸發錢包清空器，導致您的資產被全數盜走。"
+      },
+      "heading": {
+        "term": "錢包清空器"
+      },
+      "tag": {
+        "term": "錢包清空器"
+      },
+      "ui": {
+        "term": "錢包清空器"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. '清空器' conveys the draining action, while '盜幣程式' is also commonly used in the community."
+  },
+  "phishing": {
+    "term": "網路釣魚",
+    "aliases": [
+      "釣魚攻擊",
+      "釣魚"
+    ],
+    "transliteration": "Wǎnglù diàoyú",
+    "morphology": {
+      "noun": {
+        "singular": "網路釣魚"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "網路釣魚",
+        "example": "詐騙者常透過網路釣魚網站來騙取使用者的私鑰或簽章。"
+      },
+      "heading": {
+        "term": "網路釣魚"
+      },
+      "tag": {
+        "term": "網路釣魚"
+      },
+      "ui": {
+        "term": "網路釣魚"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard cybersecurity term in Taiwan."
+  },
+  "address poisoning": {
+    "term": "地址投毒",
+    "aliases": [
+      "地址中毒"
+    ],
+    "transliteration": "Dìzhǐ tóudú",
+    "morphology": {
+      "noun": {
+        "singular": "地址投毒"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "地址投毒",
+        "example": "發送交易前請務必核對完整地址，以免落入地址投毒的詐騙陷阱。"
+      },
+      "heading": {
+        "term": "地址投毒"
+      },
+      "tag": {
+        "term": "地址投毒"
+      },
+      "ui": {
+        "term": "地址投毒"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard translation in the crypto community for this specific attack vector."
   }
 }

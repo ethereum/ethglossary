@@ -6956,6 +6956,48 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "ketahanan terhadap AI",
+    "aliases": [
+      "ketahanan AI"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "ketahanan terhadap AI"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ketahanan terhadap AI",
+        "example": "Ketahanan terhadap AI pada Ethereum memastikan jaringan tetap aman dari serangan yang didorong oleh AI."
+      },
+      "heading": {
+        "term": "Ketahanan terhadap AI"
+      },
+      "tag": {
+        "term": "Ketahanan terhadap AI"
+      },
+      "ui": {
+        "term": "Ketahanan terhadap AI"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'terhadap' makes it resilience against AI; the site label 'Ketahanan AI' stays an alias."
+  },
   "cryptographically relevant quantum computer": {
     "term": "komputer kuantum yang relevan secara kriptografis",
     "aliases": [
@@ -8489,10 +8531,7 @@
   },
   "seed phrase": {
     "term": "frasa benih",
-    "aliases": [
-      "frasa pemulihan",
-      "frasa sandi"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -8529,6 +8568,46 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL: 'Frasa benih' is the literal and accepted term, alongside 'frasa pemulihan' (recovery phrase)."
+  },
+  "recovery phrase": {
+    "term": "frasa pemulihan",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "frasa pemulihan"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "frasa pemulihan",
+        "example": "Dompet akan menampilkan frasa pemulihan yang harus Anda simpan di tempat yang aman untuk mengembalikan akses ke dana Anda."
+      },
+      "heading": {
+        "term": "Frasa pemulihan"
+      },
+      "tag": {
+        "term": "Frasa pemulihan"
+      },
+      "ui": {
+        "term": "Frasa pemulihan"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Distinct from 'frasa benih' (seed phrase) as requested, aligning with current site usage."
   },
   "committee": {
     "term": "komite",
@@ -13666,7 +13745,7 @@
         "term": "Keccak-256"
       },
       "tag": {
-        "term": "keccak-256"
+        "term": "Keccak-256"
       },
       "ui": {
         "term": "Keccak-256"
@@ -18538,8 +18617,7 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "Ethereum 1.0",
-      "lapisan eksekusi"
+      "Ethereum 1.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -18561,7 +18639,7 @@
         "term": "Eth1"
       },
       "tag": {
-        "term": "eth1"
+        "term": "Eth1"
       },
       "ui": {
         "term": "Eth1"
@@ -18581,8 +18659,7 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "Ethereum 2.0",
-      "lapisan konsensus"
+      "Ethereum 2.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -18604,7 +18681,7 @@
         "term": "Eth2"
       },
       "tag": {
-        "term": "eth2"
+        "term": "Eth2"
       },
       "ui": {
         "term": "Eth2"
@@ -22801,5 +22878,131 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "penguras dompet",
+    "aliases": [
+      "drainer"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "penguras dompet"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "penguras dompet",
+        "example": "Berhati-hatilah saat menandatangani transaksi di situs yang tidak dikenal untuk menghindari serangan penguras dompet."
+      },
+      "heading": {
+        "term": "Penguras dompet"
+      },
+      "tag": {
+        "term": "Penguras dompet"
+      },
+      "ui": {
+        "term": "Penguras dompet"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage."
+  },
+  "phishing": {
+    "term": "phishing",
+    "aliases": [
+      "pengelabuan"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "phishing"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "phishing",
+        "example": "Jangan pernah membagikan frasa benih Anda kepada siapa pun untuk menghindari penipuan phishing."
+      },
+      "heading": {
+        "term": "Phishing"
+      },
+      "tag": {
+        "term": "Phishing"
+      },
+      "ui": {
+        "term": "Phishing"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept as 'phishing' per site usage, though 'pengelabuan' is the official Indonesian equivalent."
+  },
+  "address poisoning": {
+    "term": "peracunan alamat",
+    "aliases": [
+      "address poisoning"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "peracunan alamat"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "peracunan alamat",
+        "example": "Penipu menggunakan teknik peracunan alamat agar Anda tidak sengaja menyalin alamat yang salah dari riwayat transaksi."
+      },
+      "heading": {
+        "term": "Peracunan alamat"
+      },
+      "tag": {
+        "term": "Peracunan alamat"
+      },
+      "ui": {
+        "term": "Peracunan alamat"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage."
   }
 }

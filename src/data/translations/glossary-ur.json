@@ -7705,6 +7705,48 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "AI مزاحمت",
+    "aliases": [
+      "اے آئی مزاحمت"
+    ],
+    "transliteration": "AI muzāhamat",
+    "morphology": {
+      "noun": {
+        "singular": "AI مزاحمت"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "AI مزاحمت",
+        "example": "ایتھریم کا نیٹ ورک AI مزاحمت کو بہتر بنانے کے لیے مسلسل کام کر رہا ہے تاکہ نئے حملوں سے محفوظ رہا جا سکے۔"
+      },
+      "heading": {
+        "term": "AI مزاحمت"
+      },
+      "tag": {
+        "term": "AI مزاحمت"
+      },
+      "ui": {
+        "term": "AI مزاحمت"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "AI stays Latin (policy 7.2). 'مزاحمت' mirrors the quantum-resistance term 'کوانٹم مزاحمت'; in a security context 'AI مزاحمت' reads as resistance against AI-assisted attacks, not flexibility."
+  },
   "cryptographically relevant quantum computer": {
     "term": "تشفیر توڑنے کے قابل کوانٹم کمپیوٹر",
     "aliases": [
@@ -9323,7 +9365,6 @@
   "seed phrase": {
     "term": "سیڈ فریز",
     "aliases": [
-      "ریکوری فریز",
       "بنیادی الفاظ",
       "خفیہ الفاظ"
     ],
@@ -9369,6 +9410,55 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Highly security-critical. 'سیڈ فریز' is standard terminology in Urdu crypto communities."
+  },
+  "recovery phrase": {
+    "term": "ریکوری فریز",
+    "aliases": [
+      "بحالی کے الفاظ",
+      "بحالی کا فقرہ"
+    ],
+    "transliteration": "Recovery phrase",
+    "morphology": {
+      "noun": {
+        "singular": "ریکوری فریز"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ریکوری فریز",
+        "example": "اپنا ریکوری فریز کسی محفوظ جگہ پر لکھ کر رکھیں تاکہ ضرورت پڑنے پر آپ اپنا والیٹ بحال کر سکیں۔"
+      },
+      "heading": {
+        "term": "ریکوری فریز"
+      },
+      "tag": {
+        "term": "ریکوری فریز"
+      },
+      "ui": {
+        "term": "ریکوری فریز"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "ریکوری فریز",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "ریکوری فریزز"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated as it is the established term in Urdu crypto communities, distinct from 'سیڈ فریز' but serving the same purpose."
   },
   "committee": {
     "term": "کمیٹی",
@@ -15021,14 +15111,14 @@
     "notes": null
   },
   "keccak-256": {
-    "term": "کیچاک-۲۵۶",
+    "term": "Keccak-256",
     "aliases": [
-      "Keccak-256"
+      "کیچاک-۲۵۶"
     ],
-    "transliteration": "keccak-256",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "کیچاک-۲۵۶"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
@@ -15038,17 +15128,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "کیچاک-۲۵۶",
-        "example": "ایتھریم کرپٹوگرافی اور ہیشنگ کے لیے کیچاک-۲۵۶ الگورتھم کا استعمال کرتا ہے۔"
+        "term": "Keccak-256",
+        "example": "ایتھریم کرپٹوگرافی اور ہیشنگ کے لیے Keccak-256 الگورتھم کا استعمال کرتا ہے۔"
       },
       "heading": {
-        "term": "کیچاک-۲۵۶"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "کیچاک-۲۵۶"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "کیچاک-۲۵۶"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -15058,15 +15148,15 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "کیچاک-۲۵۶",
+      "one": "Keccak-256",
       "two": null,
       "few": null,
       "many": null,
-      "other": "کیچاک-۲۵۶"
+      "other": "Keccak-256"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "ہسٹری ایکسپائری",
@@ -20466,14 +20556,16 @@
     "notes": "Transliterated to preserve technical accuracy, avoiding conflation with simple 'sliding' or 'price impact'."
   },
   "eth1": {
-    "term": "ایتھ ۱",
+    "term": "Eth1",
     "aliases": [
-      "ایتھریم ۱"
+      "ایتھریم ۱",
+      "ایتھ ۱",
+      "ایتھ-۱"
     ],
-    "transliteration": "eth aik",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ایتھ ۱"
+        "singular": "Eth1"
       },
       "verb": null,
       "adjective": null,
@@ -20483,17 +20575,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ایتھ ۱",
-        "example": "ایتھ ۱ دراصل ایگزیکیوشن لیئر کا پرانا اور اب متروک نام ہے۔"
+        "term": "Eth1",
+        "example": "Eth1 دراصل ایگزیکیوشن لیئر کا پرانا اور اب متروک نام ہے۔"
       },
       "heading": {
-        "term": "ایتھ ۱"
+        "term": "Eth1"
       },
       "tag": {
-        "term": "ایتھ-۱"
+        "term": "Eth1"
       },
       "ui": {
-        "term": "ایتھ ۱"
+        "term": "Eth1"
       }
     },
     "grammar": {
@@ -20503,25 +20595,27 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "ایتھ ۱",
+      "one": "Eth1",
       "two": null,
       "few": null,
       "many": null,
-      "other": "ایتھ ۱"
+      "other": "Eth1"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Legacy term. Uses native Urdu numeral ۱."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "eth2": {
-    "term": "ایتھ ۲",
+    "term": "Eth2",
     "aliases": [
-      "ایتھریم ۲"
+      "ایتھریم ۲",
+      "ایتھ ۲",
+      "ایتھ-۲"
     ],
-    "transliteration": "eth do",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ایتھ ۲"
+        "singular": "Eth2"
       },
       "verb": null,
       "adjective": null,
@@ -20531,17 +20625,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ایتھ ۲",
-        "example": "ایتھ ۲ کو اب اتفاقِ رائے کی تہہ (کنسینس لیئر) کہا جاتا ہے۔"
+        "term": "Eth2",
+        "example": "Eth2 کو اب اتفاقِ رائے کی تہہ (کنسینس لیئر) کہا جاتا ہے۔"
       },
       "heading": {
-        "term": "ایتھ ۲"
+        "term": "Eth2"
       },
       "tag": {
-        "term": "ایتھ-۲"
+        "term": "Eth2"
       },
       "ui": {
-        "term": "ایتھ ۲"
+        "term": "Eth2"
       }
     },
     "grammar": {
@@ -20551,15 +20645,15 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "ایتھ ۲",
+      "one": "Eth2",
       "two": null,
       "few": null,
       "many": null,
-      "other": "ایتھ ۲"
+      "other": "Eth2"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Legacy term. Uses native Urdu numeral ۲."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "51% attack": {
     "term": "۵۱٪ حملہ",
@@ -25139,5 +25233,138 @@
     "confidence": "high",
     "notes": null,
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "والیٹ ڈرینر",
+    "aliases": [
+      "والیٹ خالی کرنے والا پروگرام"
+    ],
+    "transliteration": "Wallet drainer",
+    "morphology": {
+      "noun": {
+        "singular": "والیٹ ڈرینر"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "والیٹ ڈرینر",
+        "example": "کسی بھی نامعلوم لنک پر کلک کرنے سے گریز کریں، کیونکہ یہ ایک والیٹ ڈرینر ہو سکتا ہے جو آپ کے فنڈز چرا لے۔"
+      },
+      "heading": {
+        "term": "والیٹ ڈرینر"
+      },
+      "tag": {
+        "term": "والیٹ ڈرینر"
+      },
+      "ui": {
+        "term": "والیٹ ڈرینر"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "والیٹ ڈرینر",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "والیٹ ڈرینرز"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated as it is a specific technical attack vector with no concise native equivalent."
+  },
+  "phishing": {
+    "term": "فشنگ حملہ",
+    "aliases": [
+      "فِشنگ",
+      "دھوکہ دہی پر مبنی فشنگ"
+    ],
+    "transliteration": "Phishing",
+    "morphology": {
+      "noun": {
+        "singular": "فشنگ حملہ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "فشنگ حملے",
+        "example": "سائبر حملہ آور اکثر فشنگ حملے کے ذریعے صارفین کا سیڈ فریز چرانے کی کوشش کرتے ہیں۔"
+      },
+      "heading": {
+        "term": "فشنگ حملہ"
+      },
+      "tag": {
+        "term": "فشنگ حملہ"
+      },
+      "ui": {
+        "term": "فشنگ حملہ"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'فشنگ حملہ' (phishing attack): bare 'فشنگ' is also the Urdu word for a cartridge, so the attack noun disambiguates."
+  },
+  "address poisoning": {
+    "term": "ایڈریس پوائزننگ",
+    "aliases": [
+      "پتہ زہر آلود کرنا"
+    ],
+    "transliteration": "Address poisoning",
+    "morphology": {
+      "noun": {
+        "singular": "ایڈریس پوائزننگ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ایڈریس پوائزننگ",
+        "example": "ایڈریس پوائزننگ سے بچنے کے لیے ہمیشہ ٹرانزیکشن کرنے سے پہلے وصول کنندہ کا پتہ احتیاط سے چیک کریں۔"
+      },
+      "heading": {
+        "term": "ایڈریس پوائزننگ"
+      },
+      "tag": {
+        "term": "ایڈریس پوائزننگ"
+      },
+      "ui": {
+        "term": "ایڈریس پوائزننگ"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated as it is a highly specific crypto scam technique. 'ایڈریس' is used here instead of 'پتہ' to match the English compound term naturally."
   }
 }
