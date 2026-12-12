@@ -7841,6 +7841,46 @@
     "confidence": "high",
     "notes": "Direct translation of 'quantum resistance'."
   },
+  "ai resilience": {
+    "term": "résilience à l'IA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "résilience à l'IA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "résilience à l'IA",
+        "example": "La résilience à l'IA garantit que le réseau reste sécurisé face aux attaques assistées par l'intelligence artificielle."
+      },
+      "heading": {
+        "term": "Résilience à l'IA"
+      },
+      "tag": {
+        "term": "Résilience à l'IA"
+      },
+      "ui": {
+        "term": "Résilience à l'IA"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. 'IA' is the standard French abbreviation for AI."
+  },
   "cryptographically relevant quantum computer": {
     "term": "ordinateur quantique cryptographiquement pertinent",
     "aliases": [
@@ -9437,38 +9477,37 @@
     "notes": null
   },
   "seed phrase": {
-    "term": "phrase secrète",
+    "term": "phrase mnémonique",
     "aliases": [
-      "phrase de récupération",
-      "phrase mnémonique",
-      "phrase graine"
+      "phrase graine",
+      "seed phrase"
     ],
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "phrase secrète"
+        "singular": "phrase mnémonique"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "seed-phrase-backup": "sauvegarde de la phrase secrète"
+        "seed-phrase-backup": "sauvegarde de la phrase mnémonique"
       }
     },
     "contexts": {
       "prose": {
-        "term": "phrase secrète",
-        "example": "Ne partagez jamais votre phrase secrète, car elle donne un accès total à vos fonds."
+        "term": "phrase mnémonique",
+        "example": "Conservez toujours votre phrase mnémonique dans un endroit sûr."
       },
       "heading": {
-        "term": "Phrase Secrète"
+        "term": "Phrase mnémonique"
       },
       "tag": {
-        "term": "Phrase secrète"
+        "term": "Phrase mnémonique"
       },
       "ui": {
-        "term": "Phrase secrète"
+        "term": "Phrase mnémonique"
       }
     },
     "grammar": {
@@ -9478,15 +9517,61 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "phrase secrète",
+      "one": "phrase mnémonique",
       "two": null,
       "few": null,
       "many": null,
-      "other": "phrases secrètes"
+      "other": "phrases mnémoniques"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Often referred to as 'phrase de récupération secrète' in standard wallet UIs like MetaMask."
+    "notes": "'phrase mnémonique' keeps seed phrase apart from 'phrase de récupération' (recovery phrase entry); 'phrase secrète' is avoided because French wallets also use it for a BIP-39 passphrase."
+  },
+  "recovery phrase": {
+    "term": "phrase de récupération",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "phrase de récupération"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "phrase de récupération",
+        "example": "Votre portefeuille affichera une phrase de récupération de 12 mots lors de sa création."
+      },
+      "heading": {
+        "term": "Phrase de récupération"
+      },
+      "tag": {
+        "term": "Phrase de récupération"
+      },
+      "ui": {
+        "term": "Phrase de récupération"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "phrase de récupération",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "phrases de récupération"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept distinct from 'phrase mnémonique' (seed phrase) to align with ethereum.org's newcomer-friendly terminology."
   },
   "committee": {
     "term": "comité",
@@ -15371,7 +15456,7 @@
         "term": "Keccak-256"
       },
       "tag": {
-        "term": "keccak-256"
+        "term": "Keccak-256"
       },
       "ui": {
         "term": "Keccak-256"
@@ -20897,9 +20982,7 @@
   },
   "eth1": {
     "term": "Eth1",
-    "aliases": [
-      "couche d'exécution"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -20946,7 +21029,6 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "couche de consensus",
       "Ethereum 2.0"
     ],
     "transliteration": null,
@@ -25610,5 +25692,147 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "siphonneur de portefeuille",
+    "aliases": [
+      "drainer"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "siphonneur de portefeuille"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "siphonneur de portefeuille",
+        "example": "Méfiez-vous des faux sites web qui cachent un siphonneur de portefeuille conçu pour voler vos jetons."
+      },
+      "heading": {
+        "term": "Siphonneur de portefeuille"
+      },
+      "tag": {
+        "term": "Siphonneur de portefeuille"
+      },
+      "ui": {
+        "term": "Siphonneur de portefeuille"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "siphonneur de portefeuille",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "siphonneurs de portefeuille"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. 'Drainer' is also frequently used as an anglicism in the community."
+  },
+  "phishing": {
+    "term": "hameçonnage",
+    "aliases": [
+      "phishing"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "hameçonnage"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "hameçonnage",
+        "example": "L'hameçonnage est une technique courante pour vous inciter à révéler votre phrase de récupération."
+      },
+      "heading": {
+        "term": "Hameçonnage"
+      },
+      "tag": {
+        "term": "Hameçonnage"
+      },
+      "ui": {
+        "term": "Hameçonnage"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "hameçonnage",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "hameçonnages"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Official and widely understood French term, as seen in site usage. 'Phishing' is kept as a common alias."
+  },
+  "address poisoning": {
+    "term": "empoisonnement d'adresse",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "empoisonnement d'adresse"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "empoisonnement d'adresse",
+        "example": "Vérifiez toujours l'adresse complète avant d'envoyer des fonds pour éviter l'empoisonnement d'adresse."
+      },
+      "heading": {
+        "term": "Empoisonnement d'adresse"
+      },
+      "tag": {
+        "term": "Empoisonnement d'adresse"
+      },
+      "ui": {
+        "term": "Empoisonnement d'adresse"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "empoisonnement d'adresse",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "empoisonnements d'adresse"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage."
   }
 }

@@ -20,7 +20,7 @@
     "contexts": {
       "prose": {
         "term": "ధృవీకరణను",
-        "example": "వాలిడేటర్లు నెట్‌వర్క్ స్థితిపై తమ ధృవీకరణను అందిస్తారు."
+        "example": "ధృవీకర్తలు నెట్‌వర్క్ స్థితిపై తమ ధృవీకరణను అందిస్తారు."
       },
       "heading": {
         "term": "ధృవీకరణ"
@@ -1655,7 +1655,7 @@
     "contexts": {
       "prose": {
         "term": "స్టేకింగ్ డిపాజిట్",
-        "example": "నెట్‌వర్క్ వ్యాలిడేటర్ కావడానికి ప్రారంభ స్టేకింగ్ డిపాజిట్ పంపడం అవసరం."
+        "example": "నెట్‌వర్క్ ధృవీకర్త కావడానికి ప్రారంభ స్టేకింగ్ డిపాజిట్ పంపడం అవసరం."
       },
       "heading": {
         "term": "స్టేకింగ్ డిపాజిట్"
@@ -2038,7 +2038,7 @@
     "contexts": {
       "prose": {
         "term": "స్లాషింగ్",
-        "example": "నిబంధనలు ఉల్లంఘించిన వాలిడేటర్లకు స్లాషింగ్ వర్తిస్తుంది."
+        "example": "నిబంధనలు ఉల్లంఘించిన ధృవీకర్తలకు స్లాషింగ్ వర్తిస్తుంది."
       },
       "heading": {
         "term": "స్లాషింగ్"
@@ -2262,7 +2262,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "In crypto contexts, the English loanword 'వ్యాలిడేటర్' is also highly prevalent."
+    "notes": "Use ధృవీకర్త everywhere, including compounds (validator lifecycle, DVT). Do not use వాలిడేటర్ / వ్యాలిడేటర్."
   },
   "block validation": {
     "term": "బ్లాక్ ధృవీకరణ",
@@ -3712,7 +3712,7 @@
     "contexts": {
       "prose": {
         "term": "ఉపసంహరణ",
-        "example": "మీరు వాలిడేటర్ నుండి మీ ఈథర్ (ETH) ఉపసంహరణ చేయవచ్చు."
+        "example": "మీరు ధృవీకర్త నుండి మీ ఈథర్ (ETH) ఉపసంహరణ చేయవచ్చు."
       },
       "heading": {
         "term": "ఉపసంహరణ"
@@ -4661,10 +4661,10 @@
     "contexts": {
       "prose": {
         "term": "నిష్క్రమణ",
-        "example": "వ్యాలిడేటర్ యాక్టివ్ సెట్ నుండి నిష్క్రమణను ప్రారంభించింది."
+        "example": "ధృవీకర్త యాక్టివ్ సెట్ నుండి నిష్క్రమణను ప్రారంభించింది."
       },
       "heading": {
-        "term": "వ్యాలిడేటర్ నిష్క్రమణ"
+        "term": "ధృవీకర్త నిష్క్రమణ"
       },
       "tag": {
         "term": "నిష్క్రమణ"
@@ -5402,7 +5402,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "beacon_chain_validator": "బీకన్ చైన్ వాలిడేటర్"
+        "beacon_chain_validator": "బీకన్ చైన్ ధృవీకర్త"
       }
     },
     "contexts": {
@@ -6176,52 +6176,53 @@
     "notes": null
   },
   "verifier": {
-    "term": "ధృవీకర్త",
+    "term": "వెరిఫైయర్",
     "aliases": [
-      "నిర్ధారకుడు"
+      "నిర్ధారకుడు",
+      "ధృవీకరణకర్త"
     ],
-    "transliteration": "Dhr̥vīkarta",
+    "transliteration": "veriphaiyar",
     "morphology": {
       "noun": {
-        "singular": "ధృవీకర్త"
+        "singular": "వెరిఫైయర్"
       },
       "verb": null,
       "adjective": null,
-      "agent": "ధృవీకర్త",
+      "agent": "వెరిఫైయర్",
       "negation": null,
       "compounds": null
     },
     "contexts": {
       "prose": {
-        "term": "ధృవీకర్త",
-        "example": "బ్లాక్‌చెయిన్‌లో లావాదేవీలను ధృవీకర్త నిర్ధారిస్తాడు."
+        "term": "వెరిఫైయర్",
+        "example": "వెరిఫైయర్ శూన్య-జ్ఞాన నిరూపణ సరైనదో కాదో తనిఖీ చేస్తుంది."
       },
       "heading": {
-        "term": "ధృవీకర్త"
+        "term": "వెరిఫైయర్"
       },
       "tag": {
-        "term": "ధృవీకర్త"
+        "term": "వెరిఫైయర్"
       },
       "ui": {
-        "term": "ధృవీకర్త"
+        "term": "వెరిఫైయర్"
       }
     },
     "grammar": {
-      "gender": "masculine",
-      "animacy": "animate",
+      "gender": "neuter",
+      "animacy": "inanimate",
       "part_of_speech": "noun",
       "formality": "neutral"
     },
     "plurals": {
-      "one": "ధృవీకర్త",
+      "one": "వెరిఫైయర్",
       "two": null,
       "few": null,
       "many": null,
-      "other": "ధృవీకర్తలు"
+      "other": "వెరిఫైయర్‌లు"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Transliteration pairs with prover ప్రూవర్ and suits a contract; ధృవీకర్త belongs to validator, so the verifier entry never uses it."
   },
   "builder": {
     "term": "నిర్మాత",
@@ -6807,7 +6808,7 @@
     "contexts": {
       "prose": {
         "term": "టిప్",
-        "example": "మీ లావాదేవీ త్వరగా ప్రాసెస్ కావడానికి మీరు వాలిడేటర్లకు టిప్ చెల్లించవచ్చు."
+        "example": "మీ లావాదేవీ త్వరగా ప్రాసెస్ కావడానికి మీరు ధృవీకర్తలకు టిప్ చెల్లించవచ్చు."
       },
       "heading": {
         "term": "టిప్"
@@ -7655,6 +7656,49 @@
     "confidence": "high",
     "notes": "Translated as resistance."
   },
+  "ai resilience": {
+    "term": "AI నిరోధకత",
+    "aliases": [
+      "కృత్రిమ మేధ నిరోధకత",
+      "ఏఐ నిరోధకత"
+    ],
+    "transliteration": "AI nirōdhakata",
+    "morphology": {
+      "noun": {
+        "singular": "AI నిరోధకత"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "AI నిరోధకత",
+        "example": "ఎథిరియం భద్రతను కాపాడటంలో AI నిరోధకత చాలా ముఖ్యం."
+      },
+      "heading": {
+        "term": "AI నిరోధకత"
+      },
+      "tag": {
+        "term": "AI నిరోధకత"
+      },
+      "ui": {
+        "term": "AI నిరోధకత"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "AI stays Latin (policy 7.2); the resilience word means withstanding attacks, not flexibility."
+  },
   "cryptographically relevant quantum computer": {
     "term": "గూఢలిపిని ఛేదించగల క్వాంటమ్ కంప్యూటర్",
     "aliases": [
@@ -8096,7 +8140,7 @@
     "contexts": {
       "prose": {
         "term": "XMSS",
-        "example": "ఎథీరియం ప్రతిపాదిత వాలిడేటర్ సంతకాలు XMSS పై ఆధారపడి ఉంటాయి."
+        "example": "ఎథీరియం ప్రతిపాదిత ధృవీకర్త సంతకాలు XMSS పై ఆధారపడి ఉంటాయి."
       },
       "heading": {
         "term": "XMSS"
@@ -8296,7 +8340,7 @@
     "contexts": {
       "prose": {
         "term": "leanSig",
-        "example": "leanSig అనేది ఎథీరియం వాలిడేటర్ల కోసం అభివృద్ధి చేయబడుతున్న హాష్-ఆధారిత సంతకం పథకం."
+        "example": "leanSig అనేది ఎథీరియం ధృవీకర్తల కోసం అభివృద్ధి చేయబడుతున్న హాష్-ఆధారిత సంతకం పథకం."
       },
       "heading": {
         "term": "leanSig"
@@ -9278,8 +9322,7 @@
   "seed phrase": {
     "term": "బీజ పదబంధం",
     "aliases": [
-      "సీడ్ ఫ్రేజ్",
-      "రికవరీ పదబంధం"
+      "సీడ్ ఫ్రేజ్"
     ],
     "transliteration": "bīja padabandhaṁ",
     "morphology": {
@@ -9324,6 +9367,52 @@
     "confidence": "high",
     "notes": "Highly security-critical. 'బీజ' means seed and 'పదబంధం' means phrase. This is the precise translation."
   },
+  "recovery phrase": {
+    "term": "రికవరీ పదబంధం",
+    "aliases": [],
+    "transliteration": "rikavarī padabandhaṁ",
+    "morphology": {
+      "noun": {
+        "singular": "రికవరీ పదబంధం"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "రికవరీ పదబంధాన్ని",
+        "example": "మీ ఖాతాను తిరిగి పొందడానికి మీ రికవరీ పదబంధాన్ని సురక్షితంగా ఉంచండి."
+      },
+      "heading": {
+        "term": "రికవరీ పదబంధం"
+      },
+      "tag": {
+        "term": "రికవరీ పదబంధం"
+      },
+      "ui": {
+        "term": "రికవరీ పదబంధం"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "రికవరీ పదబంధం",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "రికవరీ పదబంధాలు"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. Kept distinct from 'బీజ పదబంధం' (seed phrase) as requested."
+  },
   "committee": {
     "term": "కమిటీ",
     "aliases": [
@@ -9345,7 +9434,7 @@
     "contexts": {
       "prose": {
         "term": "కమిటీ",
-        "example": "బ్లాక్‌లను ప్రతిపాదించడానికి మరియు ధృవీకరించడానికి వాలిడేటర్ల కమిటీ ఎంపిక చేయబడుతుంది."
+        "example": "బ్లాక్‌లను ప్రతిపాదించడానికి మరియు ధృవీకరించడానికి ధృవీకర్తల కమిటీ ఎంపిక చేయబడుతుంది."
       },
       "heading": {
         "term": "కమిటీ"
@@ -9575,7 +9664,7 @@
     "contexts": {
       "prose": {
         "term": "ప్రభావవంతమైన నిల్వను",
-        "example": "వాలిడేటర్ రాబడిని లెక్కించడానికి ప్రభావవంతమైన నిల్వను ఉపయోగిస్తారు."
+        "example": "ధృవీకర్త రాబడిని లెక్కించడానికి ప్రభావవంతమైన నిల్వను ఉపయోగిస్తారు."
       },
       "heading": {
         "term": "ప్రభావవంతమైన నిల్వ"
@@ -10084,14 +10173,15 @@
     "notes": null
   },
   "distributed validator technology (dvt)": {
-    "term": "పంపిణీ చేయబడిన వాలిడేటర్ సాంకేతికత (DVT)",
+    "term": "పంపిణీ చేయబడిన ధృవీకర్త సాంకేతికత (DVT)",
     "aliases": [
-      "డిస్ట్రిబ్యూటెడ్ వాలిడేటర్ టెక్నాలజీ (DVT)"
+      "డిస్ట్రిబ్యూటెడ్ వాలిడేటర్ టెక్నాలజీ (DVT)",
+      "పంపిణీ చేయబడిన వాలిడేటర్ సాంకేతికత (DVT)"
     ],
-    "transliteration": "pampiṇī cēyabaḍina vāliḍēṭar sāṅkētikata (dvt)",
+    "transliteration": "pampiṇī cēyabaḍina dhruvīkarta sāṅkētikata (DVT)",
     "morphology": {
       "noun": {
-        "singular": "పంపిణీ చేయబడిన వాలిడేటర్ సాంకేతికత"
+        "singular": "పంపిణీ చేయబడిన ధృవీకర్త సాంకేతికత"
       },
       "verb": null,
       "adjective": null,
@@ -10101,11 +10191,11 @@
     },
     "contexts": {
       "prose": {
-        "term": "పంపిణీ చేయబడిన వాలిడేటర్ సాంకేతికతను",
-        "example": "ఈ నెట్‌వర్క్ పంపిణీ చేయబడిన వాలిడేటర్ సాంకేతికతను ఉపయోగిస్తుంది."
+        "term": "పంపిణీ చేయబడిన ధృవీకర్త సాంకేతికతను",
+        "example": "ఈ నెట్‌వర్క్ పంపిణీ చేయబడిన ధృవీకర్త సాంకేతికతను ఉపయోగిస్తుంది."
       },
       "heading": {
-        "term": "పంపిణీ చేయబడిన వాలిడేటర్ సాంకేతికత (DVT)"
+        "term": "పంపిణీ చేయబడిన ధృవీకర్త సాంకేతికత (DVT)"
       },
       "tag": {
         "term": "DVT"
@@ -10121,15 +10211,15 @@
       "formality": "formal"
     },
     "plurals": {
-      "one": "పంపిణీ చేయబడిన వాలిడేటర్ సాంకేతికత",
+      "one": "పంపిణీ చేయబడిన ధృవీకర్త సాంకేతికత",
       "two": null,
       "few": null,
       "many": null,
-      "other": "పంపిణీ చేయబడిన వాలిడేటర్ సాంకేతికతలు"
+      "other": "పంపిణీ చేయబడిన ధృవీకర్త సాంకేతికతలు"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Uses ధృవీకర్త, the validator entry's form. DVT stays Latin."
   },
   "decentralized exchange (dex)": {
     "term": "వికేంద్రీకృత ఎక్స్ఛేంజ్ (DEX)",
@@ -10336,7 +10426,7 @@
     "contexts": {
       "prose": {
         "term": "ప్రిజమ్",
-        "example": "చాలా మంది వాలిడేటర్లు ప్రిజమ్ క్లయింట్‌ను నడుపుతారు."
+        "example": "చాలా మంది ధృవీకర్తలు ప్రిజమ్ క్లయింట్‌ను నడుపుతారు."
       },
       "heading": {
         "term": "ప్రిజమ్"
@@ -12798,7 +12888,7 @@
     "contexts": {
       "prose": {
         "term": "MEV-Boost",
-        "example": "MEV-Boost వాడటం ద్వారా వాలిడేటర్లు అదనపు రివార్డులను పొందవచ్చు."
+        "example": "MEV-Boost వాడటం ద్వారా ధృవీకర్తలు అదనపు రివార్డులను పొందవచ్చు."
       },
       "heading": {
         "term": "MEV-Boost"
@@ -13018,7 +13108,7 @@
     "contexts": {
       "prose": {
         "term": "రహస్య నాయకుడి ఎన్నిక",
-        "example": "రహస్య నాయకుడి ఎన్నిక ప్రక్రియ వాలిడేటర్ల గోప్యతను కాపాడుతుంది."
+        "example": "రహస్య నాయకుడి ఎన్నిక ప్రక్రియ ధృవీకర్తల గోప్యతను కాపాడుతుంది."
       },
       "heading": {
         "term": "రహస్య నాయకుడి ఎన్నిక"
@@ -15025,12 +15115,14 @@
     "notes": null
   },
   "keccak-256": {
-    "term": "కేకాక్-256",
-    "aliases": [],
-    "transliteration": "kēkāk-256",
+    "term": "Keccak-256",
+    "aliases": [
+      "కేకాక్-256"
+    ],
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "కేకాక్-256"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
@@ -15040,17 +15132,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "కేకాక్-256",
-        "example": "ఎథీరియం కేకాక్-256 హ్యాషింగ్ అల్గారిథమ్‌ను ఉపయోగిస్తుంది."
+        "term": "Keccak-256",
+        "example": "ఎథీరియం Keccak-256 హ్యాషింగ్ అల్గారిథమ్‌ను ఉపయోగిస్తుంది."
       },
       "heading": {
-        "term": "కేకాక్-256"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "కేకాక్-256"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "కేకాక్-256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -15062,7 +15154,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "చరిత్ర గడువు ముగింపు",
@@ -15413,7 +15505,7 @@
     "contexts": {
       "prose": {
         "term": "బీకన్ నోడ్",
-        "example": "వాలిడేటర్లు బీకన్ నోడ్‌తో కనెక్ట్ అవ్వాలి."
+        "example": "ధృవీకర్తలు బీకన్ నోడ్‌తో కనెక్ట్ అవ్వాలి."
       },
       "heading": {
         "term": "బీకన్ నోడ్"
@@ -17219,7 +17311,7 @@
     "contexts": {
       "prose": {
         "term": "BLS సంతకాలను",
-        "example": "వాలిడేటర్లు లావాదేవీలను ధృవీకరించేందుకు BLS సంతకాలను ఉపయోగిస్తారు."
+        "example": "ధృవీకర్తలు లావాదేవీలను ధృవీకరించేందుకు BLS సంతకాలను ఉపయోగిస్తారు."
       },
       "heading": {
         "term": "BLS సంతకం"
@@ -17592,7 +17684,7 @@
     "contexts": {
       "prose": {
         "term": "ముందుగా అమలు చేయడం",
-        "example": "వాలిడేటర్లు లావాదేవీలను ముందుగా అమలు చేయడం ద్వారా అదనపు లాభాలను పొందుతారు."
+        "example": "ధృవీకర్తలు లావాదేవీలను ముందుగా అమలు చేయడం ద్వారా అదనపు లాభాలను పొందుతారు."
       },
       "heading": {
         "term": "ముందుగా అమలు చేయడం"
@@ -17913,7 +18005,7 @@
     "contexts": {
       "prose": {
         "term": "సామాజిక కోత",
-        "example": "ప్రోటోకాల్ వెలుపల తప్పు చేసిన వాలిడేటర్లపై నెట్‌వర్క్ సామాజిక కోత విధిస్తుంది."
+        "example": "ప్రోటోకాల్ వెలుపల తప్పు చేసిన ధృవీకర్తలపై నెట్‌వర్క్ సామాజిక కోత విధిస్తుంది."
       },
       "heading": {
         "term": "సామాజిక కోత విధానం"
@@ -17959,7 +18051,7 @@
     "contexts": {
       "prose": {
         "term": "SSLE",
-        "example": "SSLE ఎంపిక ప్రక్రియలో వాలిడేటర్ల గోప్యతను పెంచుతుంది."
+        "example": "SSLE ఎంపిక ప్రక్రియలో ధృవీకర్తల గోప్యతను పెంచుతుంది."
       },
       "heading": {
         "term": "SSLE"
@@ -18001,7 +18093,7 @@
     "contexts": {
       "prose": {
         "term": "స్టేక్ గ్రైండింగ్‌ను",
-        "example": "వాలిడేటర్లు యాదృచ్ఛికతను మార్చడం ద్వారా బ్లాక్ ప్రతిపాదనలో ప్రయోజనం పొందడానికి చేసే దాడిని, నెట్‌వర్క్ స్టేక్ గ్రైండింగ్‌ను నిరోధించేలా డిజైన్ చేయబడింది."
+        "example": "ధృవీకర్తలు యాదృచ్ఛికతను మార్చడం ద్వారా బ్లాక్ ప్రతిపాదనలో ప్రయోజనం పొందడానికి చేసే దాడిని, నెట్‌వర్క్ స్టేక్ గ్రైండింగ్‌ను నిరోధించేలా డిజైన్ చేయబడింది."
       },
       "heading": {
         "term": "స్టేక్ గ్రైండింగ్"
@@ -18490,36 +18582,37 @@
     "notes": null
   },
   "validator lifecycle": {
-    "term": "వ్యాలిడేటర్ జీవితచక్రం",
+    "term": "ధృవీకర్త జీవితచక్రం",
     "aliases": [
-      "నిర్ధారకుని జీవితచక్రం"
+      "నిర్ధారకుని జీవితచక్రం",
+      "వ్యాలిడేటర్ జీవితచక్రం"
     ],
-    "transliteration": "vyāliḍēṭar jīvitacakraṁ",
+    "transliteration": "dhruvīkarta jīvitacakraṁ",
     "morphology": {
       "noun": {
-        "singular": "వ్యాలిడేటర్ జీవితచక్రం"
+        "singular": "ధృవీకర్త జీవితచక్రం"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "validator-lifecycle-stages": "వ్యాలిడేటర్ జీవితచక్రం దశలు"
+        "validator-lifecycle-stages": "ధృవీకర్త జీవితచక్రం దశలు"
       }
     },
     "contexts": {
       "prose": {
-        "term": "వ్యాలిడేటర్ జీవితచక్రం",
-        "example": "నెట్‌వర్క్ భద్రతను అర్థం చేసుకోవడానికి వ్యాలిడేటర్ జీవితచక్రం తెలుసుకోవడం ముఖ్యం."
+        "term": "ధృవీకర్త జీవితచక్రం",
+        "example": "నెట్‌వర్క్ భద్రతను అర్థం చేసుకోవడానికి ధృవీకర్త జీవితచక్రం తెలుసుకోవడం ముఖ్యం."
       },
       "heading": {
-        "term": "వ్యాలిడేటర్ జీవితచక్రం"
+        "term": "ధృవీకర్త జీవితచక్రం"
       },
       "tag": {
         "term": "జీవితచక్రం"
       },
       "ui": {
-        "term": "వ్యాలిడేటర్ జీవితచక్రం"
+        "term": "ధృవీకర్త జీవితచక్రం"
       }
     },
     "grammar": {
@@ -18531,7 +18624,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Uses ధృవీకర్త, the validator entry's form."
   },
   "modular blockchain": {
     "term": "మాడ్యులర్ బ్లాక్‌చెయిన్",
@@ -19356,7 +19449,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "validator-churn-limit": "వాలిడేటర్ చర్న్ పరిమితి"
+        "validator-churn-limit": "ధృవీకర్త చర్న్ పరిమితి"
       }
     },
     "contexts": {
@@ -19412,7 +19505,7 @@
     "contexts": {
       "prose": {
         "term": "ఏకాభిప్రాయ నియమాలను",
-        "example": "ప్రతి వాలిడేటర్ నోడ్ తప్పనిసరిగా ఏకాభిప్రాయ నియమాలను పాటించాలి."
+        "example": "ప్రతి ధృవీకర్త నోడ్ తప్పనిసరిగా ఏకాభిప్రాయ నియమాలను పాటించాలి."
       },
       "heading": {
         "term": "ఏకాభిప్రాయ నియమాలు"
@@ -19463,7 +19556,7 @@
     "contexts": {
       "prose": {
         "term": "సందిగ్ధతకు",
-        "example": "సందిగ్ధతకు పాల్పడిన వాలిడేటర్లు తీవ్రమైన జరిమానాను ఎదుర్కొంటారు."
+        "example": "సందిగ్ధతకు పాల్పడిన ధృవీకర్తలు తీవ్రమైన జరిమానాను ఎదుర్కొంటారు."
       },
       "heading": {
         "term": "సందిగ్ధత"
@@ -19561,7 +19654,7 @@
     "contexts": {
       "prose": {
         "term": "నిష్క్రియాత్మకత క్షీణత",
-        "example": "దీర్ఘకాలం ఆఫ్‌లైన్‌లో ఉండే వాలిడేటర్ల బ్యాలెన్స్ నిష్క్రియాత్మకత క్షీణత వలన క్రమంగా తగ్గుతుంది."
+        "example": "దీర్ఘకాలం ఆఫ్‌లైన్‌లో ఉండే ధృవీకర్తల బ్యాలెన్స్ నిష్క్రియాత్మకత క్షీణత వలన క్రమంగా తగ్గుతుంది."
       },
       "heading": {
         "term": "నిష్క్రియాత్మకత క్షీణత"
@@ -19666,7 +19759,7 @@
     "contexts": {
       "prose": {
         "term": "సూపర్ మెజారిటీ",
-        "example": "బ్లాక్‌ను ఖరారు చేయడానికి వాలిడేటర్ల సూపర్ మెజారిటీ ఆమోదం అవసరం."
+        "example": "బ్లాక్‌ను ఖరారు చేయడానికి ధృవీకర్తల సూపర్ మెజారిటీ ఆమోదం అవసరం."
       },
       "heading": {
         "term": "సూపర్ మెజారిటీ"
@@ -20532,14 +20625,14 @@
     "notes": "Using transliteration as 'sliding' or similar literal translations fail conceptually in Telugu finance."
   },
   "eth1": {
-    "term": "ఇత్1",
+    "term": "Eth1",
     "aliases": [
-      "ఎగ్జిక్యూషన్ లేయర్"
+      "ఇత్1"
     ],
-    "transliteration": "it1",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ఇత్1"
+        "singular": "Eth1"
       },
       "verb": null,
       "adjective": null,
@@ -20549,17 +20642,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ఇత్1",
-        "example": "ఇత్1 అనేది పాత పేరు, ఇప్పుడు దీన్ని ఎగ్జిక్యూషన్ లేయర్ అని పిలుస్తున్నారు."
+        "term": "Eth1",
+        "example": "Eth1 అనేది పాత పేరు, ఇప్పుడు దీన్ని ఎగ్జిక్యూషన్ లేయర్ అని పిలుస్తున్నారు."
       },
       "heading": {
-        "term": "ఇత్1"
+        "term": "Eth1"
       },
       "tag": {
-        "term": "ఇత్1"
+        "term": "Eth1"
       },
       "ui": {
-        "term": "ఇత్1"
+        "term": "Eth1"
       }
     },
     "grammar": {
@@ -20569,7 +20662,7 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "ఇత్1",
+      "one": "Eth1",
       "two": null,
       "few": null,
       "many": null,
@@ -20577,17 +20670,17 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Deprecated legacy term. Retained phonetically for historical context."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "eth2": {
-    "term": "ఇత్2",
+    "term": "Eth2",
     "aliases": [
-      "కాన్సెన్సస్ లేయర్"
+      "ఇత్2"
     ],
-    "transliteration": "it2",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ఇత్2"
+        "singular": "Eth2"
       },
       "verb": null,
       "adjective": null,
@@ -20597,17 +20690,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ఇత్2",
-        "example": "నెట్‌వర్క్ అప్‌గ్రేడ్ సమయంలో ఇత్2 అనే పదాన్ని వాడారు."
+        "term": "Eth2",
+        "example": "నెట్‌వర్క్ అప్‌గ్రేడ్ సమయంలో Eth2 అనే పదాన్ని వాడారు."
       },
       "heading": {
-        "term": "ఇత్2"
+        "term": "Eth2"
       },
       "tag": {
-        "term": "ఇత్2"
+        "term": "Eth2"
       },
       "ui": {
-        "term": "ఇత్2"
+        "term": "Eth2"
       }
     },
     "grammar": {
@@ -20617,7 +20710,7 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "ఇత్2",
+      "one": "Eth2",
       "two": null,
       "few": null,
       "many": null,
@@ -20625,7 +20718,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Deprecated legacy term. Retained phonetically for historical context."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "51% attack": {
     "term": "51% దాడి",
@@ -22095,7 +22188,7 @@
     "contexts": {
       "prose": {
         "term": "ప్రతిఫలాన్ని",
-        "example": "ఒక కొత్త బ్లాక్‌ని విజయవంతంగా ధృవీకరించినందుకు వాలిడేటర్ ప్రతిఫలాన్ని పొందుతాడు."
+        "example": "ఒక కొత్త బ్లాక్‌ని విజయవంతంగా ధృవీకరించినందుకు ధృవీకర్త ప్రతిఫలాన్ని పొందుతాడు."
       },
       "heading": {
         "term": "ప్రతిఫలం"
@@ -25274,5 +25367,133 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "వాలెట్ డ్రైనర్",
+    "aliases": [],
+    "transliteration": "vāleṭ ḍrainar",
+    "morphology": {
+      "noun": {
+        "singular": "వాలెట్ డ్రైనర్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "వాలెట్ డ్రైనర్",
+        "example": "స్కామర్లు మీ నిధులను దొంగిలించడానికి వాలెట్ డ్రైనర్‌ను ఉపయోగిస్తారు."
+      },
+      "heading": {
+        "term": "వాలెట్ డ్రైనర్"
+      },
+      "tag": {
+        "term": "వాలెట్ డ్రైనర్"
+      },
+      "ui": {
+        "term": "వాలెట్ డ్రైనర్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "వాలెట్ డ్రైనర్",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "వాలెట్ డ్రైనర్లు"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated as per site usage."
+  },
+  "phishing": {
+    "term": "ఫిషింగ్",
+    "aliases": [],
+    "transliteration": "phiṣiṅg",
+    "morphology": {
+      "noun": {
+        "singular": "ఫిషింగ్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ఫిషింగ్",
+        "example": "నకిలీ వెబ్‌సైట్‌ల ద్వారా మీ ప్రైవేట్ కీని దొంగిలించే ఫిషింగ్ దాడుల పట్ల జాగ్రత్తగా ఉండండి."
+      },
+      "heading": {
+        "term": "ఫిషింగ్"
+      },
+      "tag": {
+        "term": "ఫిషింగ్"
+      },
+      "ui": {
+        "term": "ఫిషింగ్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard transliteration used in Telugu cybersecurity contexts."
+  },
+  "address poisoning": {
+    "term": "అడ్రస్ పాయిజనింగ్",
+    "aliases": [
+      "చిరునామా పాయిజనింగ్"
+    ],
+    "transliteration": "aḍras pāyijaniṅg",
+    "morphology": {
+      "noun": {
+        "singular": "అడ్రస్ పాయిజనింగ్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "అడ్రస్ పాయిజనింగ్",
+        "example": "అడ్రస్ పాయిజనింగ్ స్కామ్‌ను నివారించడానికి లావాదేవీ చేసే ముందు చిరునామాను ఒకటికి రెండుసార్లు తనిఖీ చేయండి."
+      },
+      "heading": {
+        "term": "అడ్రస్ పాయిజనింగ్"
+      },
+      "tag": {
+        "term": "అడ్రస్ పాయిజనింగ్"
+      },
+      "ui": {
+        "term": "అడ్రస్ పాయిజనింగ్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. 'అడ్రస్' is commonly used alongside 'చిరునామా' in technical contexts."
   }
 }

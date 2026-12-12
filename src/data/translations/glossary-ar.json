@@ -1203,7 +1203,7 @@
     "contexts": {
       "prose": {
         "term": "دالة تجزئة",
-        "example": "تستخدم إيثيريوم دالة تجزئة كيكاك لتأمين البيانات."
+        "example": "تستخدم إيثيريوم دالة تجزئة Keccak-256 لتأمين البيانات."
       },
       "heading": {
         "term": "دالة التجزئة"
@@ -7977,6 +7977,48 @@
     "confidence": "high",
     "notes": "Translated as resistance to quantum computers."
   },
+  "ai resilience": {
+    "term": "الصمود أمام الذكاء الاصطناعي",
+    "aliases": [
+      "مقاومة الذكاء الاصطناعي"
+    ],
+    "transliteration": "Al-Sumud Amam Al-Thakaa Al-Istinaai",
+    "morphology": {
+      "noun": {
+        "singular": "الصمود أمام الذكاء الاصطناعي"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "الصمود أمام الذكاء الاصطناعي",
+        "example": "يعمل المطورون على تعزيز الصمود أمام الذكاء الاصطناعي لضمان أمان الشبكة ضد الهجمات المتطورة."
+      },
+      "heading": {
+        "term": "الصمود أمام الذكاء الاصطناعي"
+      },
+      "tag": {
+        "term": "الصمود أمام الذكاء الاصطناعي"
+      },
+      "ui": {
+        "term": "الصمود أمام الذكاء الاصطناعي"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'الصمود أمام' (holding firm against) keeps the against-AI-attacks sense; 'مقاومة الذكاء الاصطناعي' can read as opposing AI, so it is only an alias."
+  },
   "cryptographically relevant quantum computer": {
     "term": "حاسوب كمي قادر على كسر التشفير",
     "aliases": [
@@ -9615,9 +9657,59 @@
     "notes": null
   },
   "seed phrase": {
-    "term": "عبارة الاسترداد",
+    "term": "عبارة أولية",
     "aliases": [
       "العبارة الأولية",
+      "عبارة البذور"
+    ],
+    "transliteration": "Ibara Awwaliyya",
+    "morphology": {
+      "noun": {
+        "singular": "عبارة أولية"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "العبارة الأولية",
+        "example": "احتفظ دائمًا بنسخة احتياطية من العبارة الأولية في مكان آمن."
+      },
+      "heading": {
+        "term": "العبارة الأولية"
+      },
+      "tag": {
+        "term": "عبارة أولية"
+      },
+      "ui": {
+        "term": "العبارة الأولية"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "formal"
+    },
+    "plurals": {
+      "zero": "عبارة أولية",
+      "one": "عبارة أولية",
+      "two": "عبارتان أوليتان",
+      "few": "عبارات أولية",
+      "many": "عبارة أولية",
+      "other": "عبارة أولية"
+    },
+    "source": "llm",
+    "confidence": "high",
+    "notes": "SECURITY-CRITICAL. 'عبارة أولية' keeps seed phrase apart from 'عبارة الاسترداد', the recovery phrase entry; both name the same 12 or 24 words."
+  },
+  "recovery phrase": {
+    "term": "عبارة الاسترداد",
+    "aliases": [
+      "عبارة الاسترجاع",
       "كلمات الاسترداد"
     ],
     "transliteration": "Ibaarat Al-Istirdad",
@@ -9634,13 +9726,13 @@
     "contexts": {
       "prose": {
         "term": "عبارة الاسترداد",
-        "example": "تتكون عبارة الاسترداد عادةً من 12 أو 24 كلمة، وتُعد ضرورية لاسترجاع محفظتك."
+        "example": "تأكد من كتابة عبارة الاسترداد الخاصة بك وحفظها في مكان آمن غير متصل بالإنترنت."
       },
       "heading": {
         "term": "عبارة الاسترداد"
       },
       "tag": {
-        "term": "عبارة-الاسترداد"
+        "term": "عبارة الاسترداد"
       },
       "ui": {
         "term": "عبارة الاسترداد"
@@ -9650,18 +9742,19 @@
       "gender": "feminine",
       "animacy": "inanimate",
       "part_of_speech": "noun",
-      "formality": "formal"
+      "formality": "neutral"
     },
     "plurals": {
+      "zero": "عبارة استرداد",
       "one": "عبارة استرداد",
       "two": "عبارتا استرداد",
       "few": "عبارات استرداد",
       "many": "عبارة استرداد",
       "other": "عبارة استرداد"
     },
-    "source": "llm",
+    "source": "gemini-3.1-pro-2026-12-11",
     "confidence": "high",
-    "notes": "SECURITY-CRITICAL. 'عبارة الاسترداد' (recovery phrase) is the standard and safest translation in Arabic crypto UI for seed phrase to ensure users understand its purpose."
+    "notes": "'عبارة الاسترداد' is the usual Arabic wallet word for these 12 or 24 words; seed phrase has its own rendering ('عبارة أولية') so each string maps to one entry."
   },
   "committee": {
     "term": "لجنة",
@@ -15491,12 +15584,14 @@
     "notes": null
   },
   "keccak-256": {
-    "term": "كيكاك-256",
-    "aliases": [],
-    "transliteration": "kīkāk-256",
+    "term": "Keccak-256",
+    "aliases": [
+      "كيكاك-256"
+    ],
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "كيكاك-256"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
@@ -15506,17 +15601,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "كيكاك-256",
-        "example": "تستخدم إيثريوم خوارزمية كيكاك-256 لحساب تجزئات الكتل."
+        "term": "Keccak-256",
+        "example": "تستخدم إيثريوم خوارزمية Keccak-256 لحساب تجزئات الكتل."
       },
       "heading": {
-        "term": "كيكاك-256"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "كيكاك-256"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "كيكاك-256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -15528,7 +15623,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Western Arabic numerals are retained as per instructions."
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "انتهاء صلاحية السجل",
@@ -21092,15 +21187,15 @@
     "notes": "'Inzilaq si'ri' specifically means 'price slippage' and is standard in Arabic trading platforms."
   },
   "eth1": {
-    "term": "إيث 1",
+    "term": "Eth1",
     "aliases": [
       "إيثيريوم 1",
-      "طبقة التنفيذ"
+      "إيث 1"
     ],
-    "transliteration": "īth 1",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "إيث 1"
+        "singular": "Eth1"
       },
       "verb": null,
       "adjective": null,
@@ -21110,17 +21205,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "إيث 1",
-        "example": "تم التخلي عن مصطلح إيث 1 لصالح طبقة التنفيذ في التحديثات الجديدة."
+        "term": "Eth1",
+        "example": "تم التخلي عن مصطلح Eth1 لصالح طبقة التنفيذ في التحديثات الجديدة."
       },
       "heading": {
-        "term": "إيث 1"
+        "term": "Eth1"
       },
       "tag": {
-        "term": "إيث 1"
+        "term": "Eth1"
       },
       "ui": {
-        "term": "إيث 1"
+        "term": "Eth1"
       }
     },
     "grammar": {
@@ -21132,18 +21227,18 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Deprecated legacy term. Retains Western Arabic numerals as requested."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "eth2": {
-    "term": "إيث 2",
+    "term": "Eth2",
     "aliases": [
       "إيثيريوم 2",
-      "طبقة الإجماع"
+      "إيث 2"
     ],
-    "transliteration": "īth 2",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "إيث 2"
+        "singular": "Eth2"
       },
       "verb": null,
       "adjective": null,
@@ -21153,17 +21248,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "إيث 2",
-        "example": "تم استبدال اسم إيث 2 وتغييره إلى طبقة الإجماع بعد الدمج."
+        "term": "Eth2",
+        "example": "تم استبدال اسم Eth2 وتغييره إلى طبقة الإجماع بعد الدمج."
       },
       "heading": {
-        "term": "إيث 2"
+        "term": "Eth2"
       },
       "tag": {
-        "term": "إيث 2"
+        "term": "Eth2"
       },
       "ui": {
-        "term": "إيث 2"
+        "term": "Eth2"
       }
     },
     "grammar": {
@@ -21175,7 +21270,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Deprecated legacy term. Retains Western Arabic numerals as requested."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "51% attack": {
     "term": "هجوم 51%",
@@ -25900,5 +25995,136 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "مستنزف المحفظة",
+    "aliases": [
+      "برمجية استنزاف المحفظة"
+    ],
+    "transliteration": "Mustanzif Al-Mahfadha",
+    "morphology": {
+      "noun": {
+        "singular": "مستنزف المحفظة"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "مستنزف المحفظة",
+        "example": "احذر من التوقيع على معاملات مشبوهة لتجنب الوقوع ضحية لمستنزف المحفظة."
+      },
+      "heading": {
+        "term": "مستنزف المحفظة"
+      },
+      "tag": {
+        "term": "مستنزف المحفظة"
+      },
+      "ui": {
+        "term": "مستنزف المحفظة"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "zero": "مستنزف محفظة",
+      "one": "مستنزف محفظة",
+      "two": "مستنزفا محفظة",
+      "few": "مستنزفي محافظ",
+      "many": "مستنزف محفظة",
+      "other": "مستنزف محفظة"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Derived from the site usage 'مستنزفات المحافظ' (plural)."
+  },
+  "phishing": {
+    "term": "تصيد احتيالي",
+    "aliases": [
+      "التصيد الاحتيالي"
+    ],
+    "transliteration": "Tasayyud Ihtiyali",
+    "morphology": {
+      "noun": {
+        "singular": "تصيد احتيالي"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "التصيد الاحتيالي",
+        "example": "تعتبر هجمات التصيد الاحتيالي من أكثر الطرق شيوعاً لسرقة الأصول المشفرة."
+      },
+      "heading": {
+        "term": "التصيد الاحتيالي"
+      },
+      "tag": {
+        "term": "تصيد احتيالي"
+      },
+      "ui": {
+        "term": "التصيد الاحتيالي"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard Arabic term for phishing."
+  },
+  "address poisoning": {
+    "term": "تسميم العنوان",
+    "aliases": [],
+    "transliteration": "Tasmeem Al-Unwan",
+    "morphology": {
+      "noun": {
+        "singular": "تسميم العنوان"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "تسميم العنوان",
+        "example": "يعتمد هجوم تسميم العنوان على خداعك لنسخ عنوان مشابه لعنوانك من سجل المعاملات."
+      },
+      "heading": {
+        "term": "تسميم العنوان"
+      },
+      "tag": {
+        "term": "تسميم العنوان"
+      },
+      "ui": {
+        "term": "تسميم العنوان"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. 'تسميم' accurately conveys the contamination of the transaction history."
   }
 }
