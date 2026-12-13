@@ -7821,6 +7821,46 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "resilienza all'IA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "resilienza all'IA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "resilienza all'IA",
+        "example": "La resilienza all'IA di Ethereum garantisce che la rete rimanga sicura anche contro attacchi informatici avanzati."
+      },
+      "heading": {
+        "term": "Resilienza all'IA"
+      },
+      "tag": {
+        "term": "Resilienza all'IA"
+      },
+      "ui": {
+        "term": "Resilienza all'IA"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Uses 'IA' as the standard Italian abbreviation for AI. 'Resilienza' correctly conveys the ability to withstand attacks in Italian cybersecurity contexts."
+  },
   "cryptographically relevant quantum computer": {
     "term": "computer quantistico crittograficamente rilevante",
     "aliases": [
@@ -9475,8 +9515,7 @@
   "seed phrase": {
     "term": "frase seme",
     "aliases": [
-      "frase mnemonica",
-      "frase di recupero"
+      "frase mnemonica"
     ],
     "transliteration": null,
     "morphology": {
@@ -9522,6 +9561,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL term. 'Frase seme' or 'frase mnemonica' are the standardized terms in Italian to avoid confusion."
+  },
+  "recovery phrase": {
+    "term": "frase di recupero",
+    "aliases": [
+      "frase di ripristino"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "frase di recupero"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "frase di recupero",
+        "example": "Inserisci la tua frase di recupero per ripristinare l'accesso al portafoglio su un nuovo dispositivo."
+      },
+      "heading": {
+        "term": "Frase di recupero"
+      },
+      "tag": {
+        "term": "Frase di recupero"
+      },
+      "ui": {
+        "term": "Frase di recupero"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "frase di recupero",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "frasi di recupero"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Distinct from 'frase seme' as requested, aligning with current ethereum.org site usage."
   },
   "committee": {
     "term": "comitato",
@@ -20822,8 +20909,7 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "Ethereum 1.0",
-      "livello di esecuzione"
+      "Ethereum 1.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -20845,7 +20931,7 @@
         "term": "Eth1"
       },
       "tag": {
-        "term": "eth1"
+        "term": "Eth1"
       },
       "ui": {
         "term": "Eth1"
@@ -20871,8 +20957,7 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "Ethereum 2.0",
-      "livello di consenso"
+      "Ethereum 2.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -20894,7 +20979,7 @@
         "term": "Eth2"
       },
       "tag": {
-        "term": "eth2"
+        "term": "Eth2"
       },
       "ui": {
         "term": "Eth2"
@@ -25527,5 +25612,142 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "svuota-portafogli",
+    "aliases": [
+      "drainer",
+      "wallet drainer"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "svuota-portafogli"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "svuota-portafogli",
+        "example": "Fai attenzione ai siti falsi che nascondono uno svuota-portafogli nel codice per rubare i tuoi fondi."
+      },
+      "heading": {
+        "term": "Svuota-portafogli"
+      },
+      "tag": {
+        "term": "Svuota-portafogli"
+      },
+      "ui": {
+        "term": "Svuota-portafogli"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "svuota-portafogli",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "svuota-portafogli"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Aligns with site usage. 'Svuota-portafogli' is an invariable compound noun in Italian. The English 'drainer' is also widely understood."
+  },
+  "phishing": {
+    "term": "phishing",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "phishing"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "phishing",
+        "example": "Non firmare mai transazioni su siti sospetti per evitare attacchi di phishing."
+      },
+      "heading": {
+        "term": "Phishing"
+      },
+      "tag": {
+        "term": "Phishing"
+      },
+      "ui": {
+        "term": "Phishing"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "English loanword universally used in Italian cybersecurity."
+  },
+  "address poisoning": {
+    "term": "avvelenamento dell'indirizzo",
+    "aliases": [
+      "address poisoning"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "avvelenamento dell'indirizzo"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "avvelenamento dell'indirizzo",
+        "example": "L'avvelenamento dell'indirizzo ti inganna facendoti copiare un indirizzo truffaldino dalla tua cronologia delle transazioni."
+      },
+      "heading": {
+        "term": "Avvelenamento dell'indirizzo"
+      },
+      "tag": {
+        "term": "Avvelenamento dell'indirizzo"
+      },
+      "ui": {
+        "term": "Avvelenamento dell'indirizzo"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "avvelenamento dell'indirizzo",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "avvelenamenti dell'indirizzo"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Aligns with site usage. The English term is kept as an alias since it is common among technical users."
   }
 }

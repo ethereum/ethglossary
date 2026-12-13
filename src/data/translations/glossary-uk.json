@@ -7934,6 +7934,46 @@
     "confidence": "high",
     "notes": "Standard translation for quantum resistance."
   },
+  "ai resilience": {
+    "term": "стійкість до ШІ",
+    "aliases": [],
+    "transliteration": "stiikist do ShI",
+    "morphology": {
+      "noun": {
+        "singular": "стійкість до ШІ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "стійкість до ШІ",
+        "example": "Розробники Ethereum постійно працюють над тим, щоб забезпечити стійкість до ШІ та захистити мережу від нових векторів атак."
+      },
+      "heading": {
+        "term": "Стійкість до ШІ"
+      },
+      "tag": {
+        "term": "стійкість до ШІ"
+      },
+      "ui": {
+        "term": "Стійкість до ШІ"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Uses the standard Ukrainian abbreviation for AI (ШІ) and 'стійкість' for resilience/resistance, matching site usage."
+  },
   "cryptographically relevant quantum computer": {
     "term": "криптографічно релевантний квантовий комп'ютер",
     "aliases": [
@@ -9584,8 +9624,6 @@
   "seed phrase": {
     "term": "сід-фраза",
     "aliases": [
-      "фраза відновлення",
-      "секретна фраза",
       "мнемонічна фраза"
     ],
     "transliteration": "sid-fraza",
@@ -9632,6 +9670,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Security-critical term. 'Сід-фраза' is the most widely recognized term among Ukrainian crypto users."
+  },
+  "recovery phrase": {
+    "term": "фраза відновлення",
+    "aliases": [
+      "секретна фраза відновлення"
+    ],
+    "transliteration": "fraza vidnovlennia",
+    "morphology": {
+      "noun": {
+        "singular": "фраза відновлення"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "фразу відновлення",
+        "example": "Запишіть свою фразу відновлення на папері та зберігайте її в безпечному місці, щоб не втратити доступ до гаманця."
+      },
+      "heading": {
+        "term": "Фраза відновлення"
+      },
+      "tag": {
+        "term": "фраза відновлення"
+      },
+      "ui": {
+        "term": "Фраза відновлення"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "фраза відновлення",
+      "two": null,
+      "few": "фрази відновлення",
+      "many": "фраз відновлення",
+      "other": "фраз відновлення"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept distinct from 'сід-фраза' (seed phrase) as requested, aligning with current site usage."
   },
   "committee": {
     "term": "комітет",
@@ -15438,14 +15524,14 @@
     "notes": "Термін зазвичай використовується виключно у множині (pluralis tantum), оскільки слово 'дані' в українській мові має форму множини."
   },
   "keccak-256": {
-    "term": "Кеччак-256",
+    "term": "Keccak-256",
     "aliases": [
-      "Keccak-256"
+      "Кеччак-256"
     ],
-    "transliteration": "Kechchak-256",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "Кеччак-256"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
@@ -15455,17 +15541,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "Кеччак-256",
-        "example": "Ethereum використовує криптографічну геш-функцію Кеччак-256 для багатьох ключових операцій."
+        "term": "Keccak-256",
+        "example": "Ethereum використовує криптографічну геш-функцію Keccak-256 для багатьох ключових операцій."
       },
       "heading": {
-        "term": "Кеччак-256"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "Кеччак-256"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "Кеччак-256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -15475,15 +15561,15 @@
       "formality": "formal"
     },
     "plurals": {
-      "one": "Кеччак-256",
-      "two": "Кеччак-256",
-      "few": "Кеччак-256",
-      "many": "Кеччак-256",
-      "other": "Кеччак-256"
+      "one": "Keccak-256",
+      "two": "Keccak-256",
+      "few": "Keccak-256",
+      "many": "Keccak-256",
+      "other": "Keccak-256"
     },
     "source": "llm",
     "confidence": "medium",
-    "notes": "У технічній документації часто залишають оригінальну латинську назву Keccak-256."
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "експірація історії",
@@ -21055,8 +21141,7 @@
     "term": "Eth1",
     "aliases": [
       "Ethereum 1",
-      "Ефір 1",
-      "рівень виконання"
+      "Ефір 1"
     ],
     "transliteration": null,
     "morphology": {
@@ -21107,8 +21192,7 @@
     "term": "Eth2",
     "aliases": [
       "Ethereum 2.0",
-      "Ефір 2",
-      "рівень консенсусу"
+      "Ефір 2"
     ],
     "transliteration": null,
     "morphology": {
@@ -25779,5 +25863,133 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "дрейнер гаманців",
+    "aliases": [
+      "дрейнер"
+    ],
+    "transliteration": "dreiner hamantsiv",
+    "morphology": {
+      "noun": {
+        "singular": "дрейнер гаманців"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "дрейнер гаманців",
+        "example": "Шахраї використовують дрейнер гаманців, щоб автоматично вивести всі токени після того, як жертва підпише шкідливу транзакцію."
+      },
+      "heading": {
+        "term": "Дрейнер гаманців"
+      },
+      "tag": {
+        "term": "дрейнер гаманців"
+      },
+      "ui": {
+        "term": "Дрейнер гаманців"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "дрейнер гаманців",
+      "two": null,
+      "few": "дрейнери гаманців",
+      "many": "дрейнерів гаманців",
+      "other": "дрейнерів гаманців"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliterated loanword 'дрейнер' is the established term in the Ukrainian crypto community."
+  },
+  "phishing": {
+    "term": "фішинг",
+    "aliases": [],
+    "transliteration": "fishynh",
+    "morphology": {
+      "noun": {
+        "singular": "фішинг"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "фішинг",
+        "example": "Фішинг є одним із найпоширеніших способів викрадення сід-фраз у недосвідчених користувачів."
+      },
+      "heading": {
+        "term": "Фішинг"
+      },
+      "tag": {
+        "term": "фішинг"
+      },
+      "ui": {
+        "term": "Фішинг"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard cybersecurity term in Ukrainian."
+  },
+  "address poisoning": {
+    "term": "отруєння адреси",
+    "aliases": [],
+    "transliteration": "otruiennia adresy",
+    "morphology": {
+      "noun": {
+        "singular": "отруєння адреси"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "отруєння адреси",
+        "example": "Щоб уникнути отруєння адреси, ніколи не копіюйте адреси безпосередньо з історії транзакцій вашого гаманця."
+      },
+      "heading": {
+        "term": "Отруєння адреси"
+      },
+      "tag": {
+        "term": "отруєння адреси"
+      },
+      "ui": {
+        "term": "Отруєння адреси"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Direct translation matching current site usage. Treated as an uncountable concept."
   }
 }

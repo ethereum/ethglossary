@@ -7023,6 +7023,48 @@
     "confidence": "high",
     "notes": "Translated as resistance (抗性) rather than proof (免疫/绝对安全)."
   },
+  "ai resilience": {
+    "term": "抗 AI 韧性",
+    "aliases": [
+      "AI 韧性"
+    ],
+    "transliteration": "kàng AI rènxìng",
+    "morphology": {
+      "noun": {
+        "singular": "抗 AI 韧性"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "抗 AI 韧性",
+        "example": "以太坊的抗 AI 韧性确保其在面对高级 AI 攻击时依然安全。"
+      },
+      "heading": {
+        "term": "抗 AI 韧性"
+      },
+      "tag": {
+        "term": "抗 AI 韧性"
+      },
+      "ui": {
+        "term": "抗 AI 韧性"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "抗 AI 韧性 parallels 抗量子性 and reads as resilience against AI; the site label AI 韧性 stays an alias. ASCII spaces around the Latin AI."
+  },
   "cryptographically relevant quantum computer": {
     "term": "密码学相关量子计算机",
     "aliases": [
@@ -8583,7 +8625,6 @@
   "seed phrase": {
     "term": "助记词",
     "aliases": [
-      "恢复短语",
       "种子短语"
     ],
     "transliteration": "zhùjìcí",
@@ -8624,6 +8665,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL. 助记词 is the definitive and widely recognized term for seed phrase in Chinese wallets."
+  },
+  "recovery phrase": {
+    "term": "恢复短语",
+    "aliases": [
+      "恢复词"
+    ],
+    "transliteration": "huīfù duǎnyǔ",
+    "morphology": {
+      "noun": {
+        "singular": "恢复短语"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "恢复短语",
+        "example": "请将您的恢复短语抄写在纸上，并存放在安全的地方，切勿泄露给任何人。"
+      },
+      "heading": {
+        "term": "恢复短语"
+      },
+      "tag": {
+        "term": "恢复短语"
+      },
+      "ui": {
+        "term": "恢复短语"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Translated literally as '恢复短语' to distinguish it from '助记词' (seed phrase), aligning with ethereum.org's preference for newcomers and current site usage."
   },
   "committee": {
     "term": "委员会",
@@ -18825,8 +18908,7 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "以太坊1.0",
-      "执行层"
+      "以太坊1.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -18868,8 +18950,7 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "以太坊2.0",
-      "共识层"
+      "以太坊2.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -23154,5 +23235,132 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "钱包盗币器",
+    "aliases": [
+      "钱包抽干器",
+      "钱包清道夫",
+      "盗币工具"
+    ],
+    "transliteration": "qiánbāo dàobìqì",
+    "morphology": {
+      "noun": {
+        "singular": "钱包盗币器"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "钱包盗币器",
+        "example": "如果您在恶意网站上签署了授权，钱包盗币器可能会瞬间转移您的所有资产。"
+      },
+      "heading": {
+        "term": "钱包盗币器"
+      },
+      "tag": {
+        "term": "钱包盗币器"
+      },
+      "ui": {
+        "term": "钱包盗币器"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "medium",
+    "notes": "钱包盗币器 names the malicious intent; ethereum.org's 钱包清道夫 is an alias."
+  },
+  "phishing": {
+    "term": "网络钓鱼",
+    "aliases": [
+      "钓鱼",
+      "钓鱼攻击"
+    ],
+    "transliteration": "wǎngluò diàoyú",
+    "morphology": {
+      "noun": {
+        "singular": "网络钓鱼"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "网络钓鱼",
+        "example": "诈骗者经常通过网络钓鱼来诱骗用户泄露他们的恢复短语或签署恶意交易。"
+      },
+      "heading": {
+        "term": "网络钓鱼"
+      },
+      "tag": {
+        "term": "网络钓鱼"
+      },
+      "ui": {
+        "term": "网络钓鱼"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "'网络钓鱼' is the standard cybersecurity term for phishing in Chinese. '钓鱼' and '钓鱼攻击' are common shorthands."
+  },
+  "address poisoning": {
+    "term": "地址投毒",
+    "aliases": [],
+    "transliteration": "dìzhǐ tóudú",
+    "morphology": {
+      "noun": {
+        "singular": "地址投毒"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "地址投毒",
+        "example": "诈骗者利用地址投毒在您的交易历史中植入相似的地址，试图骗您向其转账。"
+      },
+      "heading": {
+        "term": "地址投毒"
+      },
+      "tag": {
+        "term": "地址投毒"
+      },
+      "ui": {
+        "term": "地址投毒"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Established translation in the Chinese crypto community for this specific scam, matching current site usage."
   }
 }

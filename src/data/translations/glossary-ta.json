@@ -2267,9 +2267,7 @@
   },
   "validator": {
     "term": "சரிபார்ப்பான்",
-    "aliases": [
-      "சரிபார்ப்பவர்"
-    ],
+    "aliases": [],
     "transliteration": "caripārppāṉ",
     "morphology": {
       "noun": {
@@ -2277,7 +2275,7 @@
       },
       "verb": null,
       "adjective": null,
-      "agent": "சரிபார்ப்பவர்",
+      "agent": "சரிபார்ப்பான்",
       "negation": null,
       "compounds": {}
     },
@@ -2311,7 +2309,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Used to denote the software entity or node validating blocks. The alias 'சரிபார்ப்பவர்' can be used when referring specifically to a human operator."
+    "notes": "Use சரிபார்ப்பான் everywhere, including compounds (validator lifecycle, DVT). Do not use மதிப்பீட்டாளர் (evaluator) / சரிபார்ப்பாளர்."
   },
   "block validation": {
     "term": "தொகுதி சரிபார்ப்பு",
@@ -3812,7 +3810,7 @@
     "contexts": {
       "prose": {
         "term": "திரும்பப் பெறுகிறார்",
-        "example": "மதிப்பீட்டாளர் தனது ஈதரை (ETH) திரும்பப் பெறுகிறார்."
+        "example": "சரிபார்ப்பான் அதன் ஈதரை (ETH) திரும்பப் பெறுகிறது."
       },
       "heading": {
         "term": "திரும்பப் பெறுதல்"
@@ -4717,7 +4715,7 @@
     "contexts": {
       "prose": {
         "term": "அதிகபட்ச பிரித்தெடுக்கக்கூடிய மதிப்பு (MEV)",
-        "example": "மதிப்பீட்டாளர்கள் பரிவர்த்தனைகளை மறுவரிசைப்படுத்துவதன் மூலம் அதிகபட்ச பிரித்தெடுக்கக்கூடிய மதிப்பு (MEV) பெறுகின்றனர்."
+        "example": "சரிபார்ப்பான்கள் பரிவர்த்தனைகளை மறுவரிசைப்படுத்துவதன் மூலம் அதிகபட்ச பிரித்தெடுக்கக்கூடிய மதிப்பு (MEV) பெறுகின்றன."
       },
       "heading": {
         "term": "அதிகபட்ச பிரித்தெடுக்கக்கூடிய மதிப்பு (MEV)"
@@ -4764,7 +4762,7 @@
     "contexts": {
       "prose": {
         "term": "வெளியேற்றம்",
-        "example": "ஒரு மதிப்பீட்டாளர் செயலில் உள்ள தொகுப்பிலிருந்து வெளியேற்றம் செய்யும் போது இந்த நிகழ்வு தூண்டப்படும்."
+        "example": "ஒரு சரிபார்ப்பான் செயலில் உள்ள தொகுப்பிலிருந்து வெளியேற்றம் செய்யும் போது இந்த நிகழ்வு தூண்டப்படும்."
       },
       "heading": {
         "term": "வெளியேற்றம்"
@@ -5487,7 +5485,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "beacon-chain-validator": "பீக்கன் சங்கிலி மதிப்பீட்டாளர்"
+        "beacon-chain-validator": "பீக்கன் சங்கிலி சரிபார்ப்பான்"
       }
     },
     "contexts": {
@@ -5770,7 +5768,7 @@
     "contexts": {
       "prose": {
         "term": "கருத்தொருமிப்பு அடுக்கில்",
-        "example": "சரிபார்ப்பாளர்கள் கருத்தொருமிப்பு அடுக்கில் செயல்படுகிறார்கள்."
+        "example": "சரிபார்ப்பான்கள் கருத்தொருமிப்பு அடுக்கில் செயல்படுகின்றன."
       },
       "heading": {
         "term": "கருத்தொருமிப்பு அடுக்கு"
@@ -6263,9 +6261,7 @@
   },
   "verifier": {
     "term": "சரிபார்ப்பி",
-    "aliases": [
-      "சரிபார்ப்பவர்"
-    ],
+    "aliases": [],
     "transliteration": "caripārppi",
     "morphology": {
       "noun": {
@@ -6276,7 +6272,7 @@
         "participle": "சரிபார்த்த"
       },
       "adjective": "சரிபார்க்கும்",
-      "agent": "சரிபார்ப்பவர்",
+      "agent": "சரிபார்ப்பி",
       "negation": null,
       "compounds": null
     },
@@ -6903,7 +6899,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "validator-tip": "சரிபார்ப்பாளர் முன்னுரிமைக் கட்டணம்"
+        "validator-tip": "சரிபார்ப்பான் முன்னுரிமைக் கட்டணம்"
       }
     },
     "contexts": {
@@ -7777,6 +7773,48 @@
     "confidence": "high",
     "notes": "Translated as 'quantum resistance'."
   },
+  "ai resilience": {
+    "term": "AI தாக்குதல் தாங்குதிறன்",
+    "aliases": [
+      "AI தாக்குதல் எதிர்ப்புத்திறன்"
+    ],
+    "transliteration": "AI takkutal tankutiran",
+    "morphology": {
+      "noun": {
+        "singular": "AI தாக்குதல் தாங்குதிறன்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "AI தாக்குதல் தாங்குதிறனை",
+        "example": "எத்தேரியம் நெட்வொர்க் AI தாக்குதல் தாங்குதிறனை மேம்படுத்த புதிய குறியாக்கவியலைப் பயன்படுத்துகிறது."
+      },
+      "heading": {
+        "term": "AI தாக்குதல் தாங்குதிறன்"
+      },
+      "tag": {
+        "term": "AI தாக்குதல் தாங்குதிறன்"
+      },
+      "ui": {
+        "term": "AI தாக்குதல் தாங்குதிறன்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "AI stays Latin (policy 7.2). Tamil 'எதிர்ப்பு' carries a strong opposition/protest sense, so 'AI எதிர்ப்பு' reads as being against AI; 'தாக்குதல் தாங்குதிறன்' (capacity to withstand attacks) avoids that."
+  },
   "cryptographically relevant quantum computer": {
     "term": "குறியாக்கத்தை உடைக்கும் திறன் கொண்ட குவாண்டம் கணினி",
     "aliases": [
@@ -8422,7 +8460,7 @@
     "contexts": {
       "prose": {
         "term": "leanSig",
-        "example": "leanSig எத்திரியம் சரிபார்ப்பவர்களுக்காக உருவாக்கப்படுகிறது."
+        "example": "leanSig எத்திரியம் சரிபார்ப்பான்களுக்காக உருவாக்கப்படுகிறது."
       },
       "heading": {
         "term": "leanSig"
@@ -9373,9 +9411,7 @@
   },
   "seed phrase": {
     "term": "விதைச் சொற்றொடர்",
-    "aliases": [
-      "மீட்புச் சொற்றொடர்"
-    ],
+    "aliases": [],
     "transliteration": "Vithaich chotrodar",
     "morphology": {
       "noun": {
@@ -9420,6 +9456,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Security-critical term. Always translates precisely to 'seed' (விதை) + 'phrase' (சொற்றொடர்)."
+  },
+  "recovery phrase": {
+    "term": "மீட்புச் சொற்றொடர்",
+    "aliases": [],
+    "transliteration": "Meetpuch chotrodar",
+    "morphology": {
+      "noun": {
+        "singular": "மீட்புச் சொற்றொடர்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "மீட்புச் சொற்றொடரை",
+        "example": "உங்கள் பணப்பையை மீட்டெடுக்க மீட்புச் சொற்றொடரை பாதுகாப்பான இடத்தில் சேமித்து வைக்கவும்."
+      },
+      "heading": {
+        "term": "மீட்புச் சொற்றொடர்"
+      },
+      "tag": {
+        "term": "மீட்புச் சொற்றொடர்"
+      },
+      "ui": {
+        "term": "மீட்புச் சொற்றொடர்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "மீட்புச் சொற்றொடர்",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "மீட்புச் சொற்றொடர்கள்"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage and clearly distinguishes from 'seed phrase' (விதைச் சொற்றொடர்) while conveying the exact same meaning."
   },
   "committee": {
     "term": "குழு",
@@ -10209,14 +10291,15 @@
     "notes": "Often transliterated directly as மெம்பூல்."
   },
   "distributed validator technology (dvt)": {
-    "term": "பரவலாக்கப்பட்ட சரிபார்ப்பாளர் தொழில்நுட்பம் (DVT)",
+    "term": "பரவலாக்கப்பட்ட சரிபார்ப்பான் தொழில்நுட்பம் (DVT)",
     "aliases": [
-      "DVT"
+      "DVT",
+      "பரவலாக்கப்பட்ட சரிபார்ப்பாளர் தொழில்நுட்பம் (DVT)"
     ],
-    "transliteration": "Paravalākkappatta saripārppāḷar toḻilnutpam (DVT)",
+    "transliteration": "paravalākkappaṭṭa caripārppāṉ toḻilnuṭpam (DVT)",
     "morphology": {
       "noun": {
-        "singular": "பரவலாக்கப்பட்ட சரிபார்ப்பாளர் தொழில்நுட்பம்"
+        "singular": "பரவலாக்கப்பட்ட சரிபார்ப்பான் தொழில்நுட்பம்"
       },
       "verb": null,
       "adjective": null,
@@ -10226,11 +10309,11 @@
     },
     "contexts": {
       "prose": {
-        "term": "பரவலாக்கப்பட்ட சரிபார்ப்பாளர் தொழில்நுட்பம் (DVT)",
-        "example": "பரவலாக்கப்பட்ட சரிபார்ப்பாளர் தொழில்நுட்பம் (DVT) நெட்வொர்க்கின் பாதுகாப்பை மேம்படுத்துகிறது."
+        "term": "பரவலாக்கப்பட்ட சரிபார்ப்பான் தொழில்நுட்பம் (DVT)",
+        "example": "பரவலாக்கப்பட்ட சரிபார்ப்பான் தொழில்நுட்பம் (DVT) நெட்வொர்க்கின் பாதுகாப்பை மேம்படுத்துகிறது."
       },
       "heading": {
-        "term": "பரவலாக்கப்பட்ட சரிபார்ப்பாளர் தொழில்நுட்பம்"
+        "term": "பரவலாக்கப்பட்ட சரிபார்ப்பான் தொழில்நுட்பம்"
       },
       "tag": {
         "term": "DVT"
@@ -10246,15 +10329,15 @@
       "formality": "formal"
     },
     "plurals": {
-      "one": "பரவலாக்கப்பட்ட சரிபார்ப்பாளர் தொழில்நுட்பம்",
+      "one": "பரவலாக்கப்பட்ட சரிபார்ப்பான் தொழில்நுட்பம்",
       "two": null,
       "few": null,
       "many": null,
-      "other": "பரவலாக்கப்பட்ட சரிபார்ப்பாளர் தொழில்நுட்பங்கள்"
+      "other": "பரவலாக்கப்பட்ட சரிபார்ப்பான் தொழில்நுட்பங்கள்"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Uses சரிபார்ப்பான், the validator entry's form. DVT stays Latin."
   },
   "decentralized exchange (dex)": {
     "term": "பரவலாக்கப்பட்ட பரிமாற்றம் (DEX)",
@@ -12479,7 +12562,7 @@
     "contexts": {
       "prose": {
         "term": "தொகுதி வெகுமதியை",
-        "example": "புதிய தொகுதியை உருவாக்கியதற்காக வேலிடேட்டர்கள் தொகுதி வெகுமதியைப் பெறுகின்றனர்."
+        "example": "புதிய தொகுதியை உருவாக்கியதற்காக சரிபார்ப்பான்கள் தொகுதி வெகுமதியைப் பெறுகின்றன."
       },
       "heading": {
         "term": "தொகுதி வெகுமதி"
@@ -13003,7 +13086,7 @@
     "contexts": {
       "prose": {
         "term": "MEV-Boostஐ",
-        "example": "சரிபார்ப்பவர்கள் அதிக வருவாயைப் பெற MEV-Boostஐ பயன்படுத்துகின்றனர்."
+        "example": "சரிபார்ப்பான்கள் அதிக வருவாயைப் பெற MEV-Boostஐ பயன்படுத்துகின்றன."
       },
       "heading": {
         "term": "MEV-Boost"
@@ -13301,7 +13384,7 @@
     "contexts": {
       "prose": {
         "term": "ஒத்திசைவுக் குழுவில்",
-        "example": "இந்தச் சரிபார்ப்பவர் தற்போதைய ஒத்திசைவுக் குழுவில் சேர்க்கப்பட்டுள்ளார்."
+        "example": "இந்தச் சரிபார்ப்பான் தற்போதைய ஒத்திசைவுக் குழுவில் சேர்க்கப்பட்டுள்ளது."
       },
       "heading": {
         "term": "ஒத்திசைவுக் குழு"
@@ -14365,7 +14448,7 @@
     "contexts": {
       "prose": {
         "term": "MaxEB",
-        "example": "மதிப்பீட்டாளர்களின் இருப்பு வரம்பை உயர்த்தும் Pectra அம்சமாக MaxEB செயல்படுகிறது."
+        "example": "சரிபார்ப்பான்களின் இருப்பு வரம்பை உயர்த்தும் Pectra அம்சமாக MaxEB செயல்படுகிறது."
       },
       "heading": {
         "term": "MaxEB"
@@ -15316,34 +15399,36 @@
     "notes": null
   },
   "keccak-256": {
-    "term": "கெக்காக்-256",
-    "aliases": [],
-    "transliteration": "Kekkāk-256",
+    "term": "Keccak-256",
+    "aliases": [
+      "கெக்காக்-256"
+    ],
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "கெக்காக்-256"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "keccak-hash": "கெக்காக்-256 ஹாஷ்"
+        "keccak-hash": "Keccak-256 ஹாஷ்"
       }
     },
     "contexts": {
       "prose": {
-        "term": "கெக்காக்-256",
-        "example": "எத்தேரியம் பாதுகாப்பிற்காக கெக்காக்-256 குறியாக்கவியலைப் பயன்படுத்துகிறது."
+        "term": "Keccak-256",
+        "example": "எத்தேரியம் ஹாஷிங்கிற்கு Keccak-256 வழிமுறையைப் பயன்படுத்துகிறது."
       },
       "heading": {
-        "term": "கெக்காக்-256"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "கெக்காக்-256"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "கெக்காக்-256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -15353,15 +15438,15 @@
       "formality": "formal"
     },
     "plurals": {
-      "one": "கெக்காக்-256",
+      "one": "Keccak-256",
       "two": null,
       "few": null,
       "many": null,
-      "other": "கெக்காக்-256"
+      "other": "Keccak-256"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "வரலாற்று காலாவதி",
@@ -17515,7 +17600,7 @@
     "contexts": {
       "prose": {
         "term": "BLS கையொப்பத்தை",
-        "example": "சரிபார்ப்பவர்கள் தங்கள் சம்மதத்தை வழங்க BLS கையொப்பத்தைப் பயன்படுத்துகின்றனர்."
+        "example": "சரிபார்ப்பான்கள் தங்கள் சம்மதத்தை வழங்க BLS கையொப்பத்தைப் பயன்படுத்துகின்றன."
       },
       "heading": {
         "term": "BLS கையொப்பம்"
@@ -18244,7 +18329,7 @@
     "contexts": {
       "prose": {
         "term": "சமூகக் குறைப்பின்",
-        "example": "நெறிமுறையை மீறும் மதிப்பீட்டாளர்களுக்கு சமூகக் குறைப்பின் மூலம் சமூக ஒருங்கிணைந்த தண்டனை வழங்கப்படும்."
+        "example": "நெறிமுறையை மீறும் சரிபார்ப்பான்களுக்கு சமூகக் குறைப்பின் மூலம் சமூக ஒருங்கிணைந்த தண்டனை வழங்கப்படும்."
       },
       "heading": {
         "term": "சமூகக் குறைப்பு"
@@ -18864,12 +18949,14 @@
     "notes": null
   },
   "validator lifecycle": {
-    "term": "சரிபார்ப்பவர் வாழ்க்கைச் சுழற்சி",
-    "aliases": [],
-    "transliteration": "saripaarppavar vaazhkkais suzhartsi",
+    "term": "சரிபார்ப்பான் வாழ்க்கைச் சுழற்சி",
+    "aliases": [
+      "சரிபார்ப்பவர் வாழ்க்கைச் சுழற்சி"
+    ],
+    "transliteration": "caripārppāṉ vāḻkkaic cuḻaṟci",
     "morphology": {
       "noun": {
-        "singular": "சரிபார்ப்பவர் வாழ்க்கைச் சுழற்சி"
+        "singular": "சரிபார்ப்பான் வாழ்க்கைச் சுழற்சி"
       },
       "verb": null,
       "adjective": null,
@@ -18879,11 +18966,11 @@
     },
     "contexts": {
       "prose": {
-        "term": "சரிபார்ப்பவர் வாழ்க்கைச் சுழற்சி",
-        "example": "எத்தேரியம் வலையமைப்பில் சரிபார்ப்பவர் வாழ்க்கைச் சுழற்சி பல்வேறு கட்டங்களைக் கொண்டுள்ளது."
+        "term": "சரிபார்ப்பான் வாழ்க்கைச் சுழற்சி",
+        "example": "எத்தேரியம் வலையமைப்பில் சரிபார்ப்பான் வாழ்க்கைச் சுழற்சி பல்வேறு கட்டங்களைக் கொண்டுள்ளது."
       },
       "heading": {
-        "term": "சரிபார்ப்பவர் வாழ்க்கைச் சுழற்சி"
+        "term": "சரிபார்ப்பான் வாழ்க்கைச் சுழற்சி"
       },
       "tag": {
         "term": "வாழ்க்கைச் சுழற்சி"
@@ -18899,15 +18986,15 @@
       "formality": "formal"
     },
     "plurals": {
-      "one": "சரிபார்ப்பவர் வாழ்க்கைச் சுழற்சி",
+      "one": "சரிபார்ப்பான் வாழ்க்கைச் சுழற்சி",
       "two": null,
       "few": null,
       "many": null,
-      "other": "சரிபார்ப்பவர் வாழ்க்கைச் சுழற்சிகள்"
+      "other": "சரிபார்ப்பான் வாழ்க்கைச் சுழற்சிகள்"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Uses சரிபார்ப்பான், the validator entry's form."
   },
   "modular blockchain": {
     "term": "கூறுநிலைப் பிளாக்செயின்",
@@ -19747,13 +19834,13 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "validator-churn-limit": "சரிபார்ப்பாளர் சுழற்சி வரம்பு"
+        "validator-churn-limit": "சரிபார்ப்பான் சுழற்சி வரம்பு"
       }
     },
     "contexts": {
       "prose": {
         "term": "சுழற்சி வரம்பு",
-        "example": "புதிய சரிபார்ப்பாளர்களின் வருகையைச் சுழற்சி வரம்பு கட்டுப்படுத்துகிறது."
+        "example": "புதிய சரிபார்ப்பான்களின் வருகையைச் சுழற்சி வரம்பு கட்டுப்படுத்துகிறது."
       },
       "heading": {
         "term": "சுழற்சி வரம்பு"
@@ -19853,7 +19940,7 @@
     "contexts": {
       "prose": {
         "term": "இரட்டைநிலைப்பாடு",
-        "example": "இரட்டைநிலைப்பாடு கொண்ட சரிபார்ப்பாளர்கள் தங்கள் நிதியை இழப்பர்."
+        "example": "இரட்டைநிலைப்பாடு கொண்ட சரிபார்ப்பான்கள் தங்கள் நிதியை இழக்கும்."
       },
       "heading": {
         "term": "இரட்டைநிலைப்பாடு"
@@ -19951,7 +20038,7 @@
     "contexts": {
       "prose": {
         "term": "செயலற்றநிலை கசிவை",
-        "example": "இணையத்தொடர்பில்லாத சரிபார்ப்பாளர்கள் செயலற்றநிலை கசிவை எதிர்கொள்வர்."
+        "example": "இணையத்தொடர்பில்லாத சரிபார்ப்பான்கள் செயலற்றநிலை கசிவை எதிர்கொள்ளும்."
       },
       "heading": {
         "term": "செயலற்றநிலை கசிவு"
@@ -20915,12 +21002,14 @@
     "notes": "Specifying 'Vilai' (price) clarifies that it is price deviation, preventing confusing physical translations."
   },
   "eth1": {
-    "term": "எத்1",
-    "aliases": [],
-    "transliteration": "Eth1",
+    "term": "Eth1",
+    "aliases": [
+      "எத்1"
+    ],
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "எத்1"
+        "singular": "Eth1"
       },
       "verb": null,
       "adjective": null,
@@ -20930,17 +21019,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "எத்1",
-        "example": "எத்1 இப்போது செயல்பாட்டு அடுக்கு என்று அழைக்கப்படுகிறது."
+        "term": "Eth1",
+        "example": "Eth1 இப்போது செயல்பாட்டு அடுக்கு என்று அழைக்கப்படுகிறது."
       },
       "heading": {
-        "term": "எத்1"
+        "term": "Eth1"
       },
       "tag": {
-        "term": "எத்1"
+        "term": "Eth1"
       },
       "ui": {
-        "term": "எத்1"
+        "term": "Eth1"
       }
     },
     "grammar": {
@@ -20950,7 +21039,7 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "எத்1",
+      "one": "Eth1",
       "two": null,
       "few": null,
       "many": null,
@@ -20958,15 +21047,17 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Legacy term. Transliterated."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "eth2": {
-    "term": "எத்2",
-    "aliases": [],
-    "transliteration": "Eth2",
+    "term": "Eth2",
+    "aliases": [
+      "எத்2"
+    ],
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "எத்2"
+        "singular": "Eth2"
       },
       "verb": null,
       "adjective": null,
@@ -20976,17 +21067,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "எத்2",
-        "example": "எத்2 இப்போது ஒருமித்த அடுக்கு என்று அழைக்கப்படுகிறது."
+        "term": "Eth2",
+        "example": "Eth2 இப்போது ஒருமித்த அடுக்கு என்று அழைக்கப்படுகிறது."
       },
       "heading": {
-        "term": "எத்2"
+        "term": "Eth2"
       },
       "tag": {
-        "term": "எத்2"
+        "term": "Eth2"
       },
       "ui": {
-        "term": "எத்2"
+        "term": "Eth2"
       }
     },
     "grammar": {
@@ -20996,7 +21087,7 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "எத்2",
+      "one": "Eth2",
       "two": null,
       "few": null,
       "many": null,
@@ -21004,7 +21095,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Legacy term. Transliterated."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "51% attack": {
     "term": "51% தாக்குதல்",
@@ -25759,5 +25850,135 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "பணப்பையைக் காலியாக்கி",
+    "aliases": [
+      "பணப்பையைக் காலியாக்குபவை"
+    ],
+    "transliteration": "Panappaiyai kaaliyaakki",
+    "morphology": {
+      "noun": {
+        "singular": "பணப்பையைக் காலியாக்கி"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "பணப்பையைக் காலியாக்கியை",
+        "example": "மோசடியான இணைப்புகளைக் கிளிக் செய்தால் பணப்பையைக் காலியாக்கி உங்கள் நிதியைத் திருடிவிடும்."
+      },
+      "heading": {
+        "term": "பணப்பையைக் காலியாக்கி"
+      },
+      "tag": {
+        "term": "பணப்பையைக் காலியாக்கி"
+      },
+      "ui": {
+        "term": "பணப்பையைக் காலியாக்கி"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "பணப்பையைக் காலியாக்கி",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "பணப்பையைக் காலியாக்கிகள்"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Adapted from the site usage 'பணப்பையைக் காலியாக்குபவை' (plural) to create a standard singular noun form."
+  },
+  "phishing": {
+    "term": "ஃபிஷிங்",
+    "aliases": [
+      "தூண்டில் மோசடி"
+    ],
+    "transliteration": "Phishing",
+    "morphology": {
+      "noun": {
+        "singular": "ஃபிஷிங்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஃபிஷிங்",
+        "example": "உங்கள் தனிப்பட்ட திறவுகோலைத் திருட ஃபிஷிங் தாக்குதல்கள் பெரும்பாலும் போலி இணையதளங்களைப் பயன்படுத்துகின்றன."
+      },
+      "heading": {
+        "term": "ஃபிஷிங்"
+      },
+      "tag": {
+        "term": "ஃபிஷிங்"
+      },
+      "ui": {
+        "term": "ஃபிஷிங்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliteration is the most widely recognized term in Tamil cybersecurity contexts, matching site usage. 'தூண்டில் மோசடி' is a common calque."
+  },
+  "address poisoning": {
+    "term": "முகவரி நஞ்சூட்டல்",
+    "aliases": [],
+    "transliteration": "Mugavari nanjoottal",
+    "morphology": {
+      "noun": {
+        "singular": "முகவரி நஞ்சூட்டல்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "முகவரி நஞ்சூட்டலை",
+        "example": "முகவரி நஞ்சூட்டல் மோசடியைத் தவிர்க்க, பரிவர்த்தனை செய்வதற்கு முன் முகவரியை முழுமையாகச் சரிபார்க்கவும்."
+      },
+      "heading": {
+        "term": "முகவரி நஞ்சூட்டல்"
+      },
+      "tag": {
+        "term": "முகவரி நஞ்சூட்டல்"
+      },
+      "ui": {
+        "term": "முகவரி நஞ்சூட்டல்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Direct calque matching current site usage."
   }
 }

@@ -19,7 +19,7 @@
     "contexts": {
       "prose": {
         "term": "अनुप्रमाणन",
-        "example": "सत्यापनकर्ता ने ब्लॉकचेन की स्थिति पर अपना अनुप्रमाणन प्रस्तुत किया।"
+        "example": "सत्यापक ने ब्लॉकचेन की स्थिति पर अपना अनुप्रमाणन प्रस्तुत किया।"
       },
       "heading": {
         "term": "अनुप्रमाणन"
@@ -2109,7 +2109,7 @@
     "contexts": {
       "prose": {
         "term": "कटौती",
-        "example": "नेटवर्क के नियमों का उल्लंघन करने पर वैलिडेटर की स्टेक में कटौती की जाती है।"
+        "example": "नेटवर्क के नियमों का उल्लंघन करने पर सत्यापक की स्टेक में कटौती की जाती है।"
       },
       "heading": {
         "term": "कटौती"
@@ -2157,7 +2157,7 @@
     "contexts": {
       "prose": {
         "term": "कटौतीकर्ता",
-        "example": "कटौतीकर्ता एक सॉफ्टवेयर है जो दुर्भावनापूर्ण वैलिडेटर का पता लगाता है।"
+        "example": "कटौतीकर्ता एक सॉफ्टवेयर है जो दुर्भावनापूर्ण सत्यापक का पता लगाता है।"
       },
       "heading": {
         "term": "कटौतीकर्ता"
@@ -2343,7 +2343,7 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Often transliterated directly as वैलिडेटर in informal technical contexts."
+    "notes": "Use सत्यापक everywhere, including compounds (validator lifecycle, DVT). Do not use वैलिडेटर."
   },
   "block validation": {
     "term": "ब्लॉक सत्यापन",
@@ -2756,7 +2756,7 @@
     "contexts": {
       "prose": {
         "term": "टोकन",
-        "example": "उपयोगकर्ता अपने वॉलेट में ईआरसी-२० टोकन जमा कर सकते हैं।"
+        "example": "उपयोगकर्ता अपने वॉलेट में ERC-20 टोकन जमा कर सकते हैं।"
       },
       "heading": {
         "term": "टोकन"
@@ -3843,7 +3843,7 @@
     "contexts": {
       "prose": {
         "term": "निकासी",
-        "example": "वैलिडेटर से स्टेक्ड ईटीएच (ETH) की निकासी पूरी हो गई है।"
+        "example": "सत्यापक से स्टेक्ड ईटीएच (ETH) की निकासी पूरी हो गई है।"
       },
       "heading": {
         "term": "निकासी"
@@ -4796,7 +4796,7 @@
     "contexts": {
       "prose": {
         "term": "निकास",
-        "example": "सत्यापनकर्ता ने सक्रिय सेट से अपना निकास सफलतापूर्वक पूरा कर लिया है।"
+        "example": "सत्यापक ने सक्रिय सेट से अपना निकास सफलतापूर्वक पूरा कर लिया है।"
       },
       "heading": {
         "term": "निकास"
@@ -6898,7 +6898,7 @@
     "contexts": {
       "prose": {
         "term": "टिप",
-        "example": "अपने लेनदेन को ब्लॉक में तेज़ी से शामिल कराने के लिए आप वैलिडेटर को एक टिप दे सकते हैं।"
+        "example": "अपने लेनदेन को ब्लॉक में तेज़ी से शामिल कराने के लिए आप सत्यापक को एक टिप दे सकते हैं।"
       },
       "heading": {
         "term": "टिप"
@@ -7810,6 +7810,49 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "AI प्रतिरोध",
+    "aliases": [
+      "AI सुदृढ़ता",
+      "एआई सुदृढ़ता"
+    ],
+    "transliteration": "AI pratirodh",
+    "morphology": {
+      "noun": {
+        "singular": "AI प्रतिरोध"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "AI प्रतिरोध",
+        "example": "इथेरियम का AI प्रतिरोध यह सुनिश्चित करता है कि यह उन्नत AI हमलों के विरुद्ध सुरक्षित रहे।"
+      },
+      "heading": {
+        "term": "AI प्रतिरोध"
+      },
+      "tag": {
+        "term": "AI प्रतिरोध"
+      },
+      "ui": {
+        "term": "AI प्रतिरोध"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "AI stays Latin (policy 7.2). 'प्रतिरोध' mirrors the quantum-resistance term 'क्वांटम प्रतिरोध'; in a security context 'AI प्रतिरोध' reads as resistance against AI-assisted attacks, not flexibility."
+  },
   "cryptographically relevant quantum computer": {
     "term": "क्रिप्टोग्राफ़िक रूप से प्रासंगिक क्वांटम कंप्यूटर",
     "aliases": [
@@ -8275,7 +8318,7 @@
     "contexts": {
       "prose": {
         "term": "XMSS",
-        "example": "इथेरियम के प्रस्तावित सत्यापनकर्ता हस्ताक्षर XMSS पर आधारित हैं।"
+        "example": "इथेरियम के प्रस्तावित सत्यापक हस्ताक्षर XMSS पर आधारित हैं।"
       },
       "heading": {
         "term": "XMSS"
@@ -8505,7 +8548,7 @@
     "contexts": {
       "prose": {
         "term": "leanSig",
-        "example": "इथेरियम सत्यापनकर्ताओं के लिए leanSig विकसित किया जा रहा है।"
+        "example": "इथेरियम सत्यापकों के लिए leanSig विकसित किया जा रहा है।"
       },
       "heading": {
         "term": "leanSig"
@@ -8737,7 +8780,7 @@
     "contexts": {
       "prose": {
         "term": "लाइटहाउस",
-        "example": "कई वैलिडेटर अपने नोड को चलाने के लिए लाइटहाउस का उपयोग करते हैं।"
+        "example": "कई सत्यापक अपने नोड को चलाने के लिए लाइटहाउस का उपयोग करते हैं।"
       },
       "heading": {
         "term": "लाइटहाउस"
@@ -9531,7 +9574,6 @@
     "term": "बीज वाक्यांश",
     "aliases": [
       "सीड फ़्रेज़",
-      "रिकवरी वाक्यांश",
       "मूल वाक्यांश"
     ],
     "transliteration": "bīj vākyānś",
@@ -9578,6 +9620,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL term. Precise translation required for wallet recovery."
+  },
+  "recovery phrase": {
+    "term": "रिकवरी वाक्यांश",
+    "aliases": [
+      "रिकवरी फ़्रेज़"
+    ],
+    "transliteration": "rikavrī vākyānś",
+    "morphology": {
+      "noun": {
+        "singular": "रिकवरी वाक्यांश"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "रिकवरी वाक्यांश",
+        "example": "अपने वॉलेट को पुनर्प्राप्त करने के लिए अपना रिकवरी वाक्यांश सुरक्षित रखें।"
+      },
+      "heading": {
+        "term": "रिकवरी वाक्यांश"
+      },
+      "tag": {
+        "term": "रिकवरी वाक्यांश"
+      },
+      "ui": {
+        "term": "रिकवरी वाक्यांश"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "रिकवरी वाक्यांश",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "रिकवरी वाक्यांश"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage and keeps the term distinct from 'बीज वाक्यांश' (seed phrase) while accurately conveying the recovery function."
   },
   "committee": {
     "term": "समिति",
@@ -10329,34 +10419,35 @@
     "notes": null
   },
   "distributed validator technology (dvt)": {
-    "term": "वितरित सत्यापनकर्ता तकनीक (dvt)",
+    "term": "वितरित सत्यापक तकनीक (DVT)",
     "aliases": [
       "वितरित वैलिडेटर तकनीक",
-      "डीवीटी"
+      "डीवीटी",
+      "वितरित सत्यापनकर्ता तकनीक"
     ],
-    "transliteration": "vitrit satyapankarta taknik (dvt)",
+    "transliteration": "vitarit satyāpak taknīk (DVT)",
     "morphology": {
       "noun": {
-        "singular": "वितरित सत्यापनकर्ता तकनीक"
+        "singular": "वितरित सत्यापक तकनीक"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "dvt-node": "वितरित सत्यापनकर्ता नोड"
+        "dvt-node": "वितरित सत्यापक नोड"
       }
     },
     "contexts": {
       "prose": {
-        "term": "वितरित सत्यापनकर्ता तकनीक (dvt)",
-        "example": "वितरित सत्यापनकर्ता तकनीक (dvt) का उपयोग करके एकल विफलता बिंदु को समाप्त किया जा सकता है।"
+        "term": "वितरित सत्यापक तकनीक (DVT)",
+        "example": "वितरित सत्यापक तकनीक (DVT) का उपयोग करके एकल विफलता बिंदु को समाप्त किया जा सकता है।"
       },
       "heading": {
-        "term": "वितरित सत्यापनकर्ता तकनीक (DVT)"
+        "term": "वितरित सत्यापक तकनीक (DVT)"
       },
       "tag": {
-        "term": "वितरित सत्यापनकर्ता तकनीक"
+        "term": "वितरित सत्यापक तकनीक"
       },
       "ui": {
         "term": "DVT सक्षम करें"
@@ -10369,15 +10460,15 @@
       "formality": "formal"
     },
     "plurals": {
-      "one": "वितरित सत्यापनकर्ता तकनीक",
+      "one": "वितरित सत्यापक तकनीक",
       "two": null,
       "few": null,
       "many": null,
-      "other": "वितरित सत्यापनकर्ता तकनीकें"
+      "other": "वितरित सत्यापक तकनीकें"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Translated literally to standard formal Hindi terms. DVT acronym is often kept as is or transliterated."
+    "notes": "Uses सत्यापक, the validator entry's form. DVT stays Latin."
   },
   "decentralized exchange (dex)": {
     "term": "विकेंद्रीकृत एक्सचेंज (DEX)",
@@ -11748,7 +11839,7 @@
     "contexts": {
       "prose": {
         "term": "यादृच्छिकता",
-        "example": "सत्यापनकर्ताओं को निष्पक्ष रूप से चुनने के लिए सुरक्षित यादृच्छिकता बहुत महत्वपूर्ण है।"
+        "example": "सत्यापकों को निष्पक्ष रूप से चुनने के लिए सुरक्षित यादृच्छिकता बहुत महत्वपूर्ण है।"
       },
       "heading": {
         "term": "यादृच्छिकता"
@@ -12557,7 +12648,7 @@
     "contexts": {
       "prose": {
         "term": "ब्लॉक इनाम",
-        "example": "वैलिडेटर को ब्लॉक प्रस्तावित करने और लेनदेन को संसाधित करने पर ब्लॉक इनाम मिलता है।"
+        "example": "सत्यापक को ब्लॉक प्रस्तावित करने और लेनदेन को संसाधित करने पर ब्लॉक इनाम मिलता है।"
       },
       "heading": {
         "term": "ब्लॉक इनाम"
@@ -13069,7 +13160,7 @@
     "contexts": {
       "prose": {
         "term": "MEV-Boost",
-        "example": "वैलिडेटर्स MEV-Boost का उपयोग करके अपने ब्लॉक प्रस्तावों से अधिक लाभ कमा सकते हैं।"
+        "example": "सत्यापक MEV-Boost का उपयोग करके अपने ब्लॉक प्रस्तावों से अधिक लाभ कमा सकते हैं।"
       },
       "heading": {
         "term": "MEV-Boost"
@@ -13813,7 +13904,7 @@
     "contexts": {
       "prose": {
         "term": "बीकन ब्लॉक",
-        "example": "एक बीकन ब्लॉक में सत्यापनकर्ताओं के प्रमाण और निष्पादन पेलोड शामिल होते हैं।"
+        "example": "एक बीकन ब्लॉक में सत्यापकों के प्रमाण और निष्पादन पेलोड शामिल होते हैं।"
       },
       "heading": {
         "term": "बीकन ब्लॉक"
@@ -14450,7 +14541,7 @@
     "contexts": {
       "prose": {
         "term": "MaxEB",
-        "example": "Pectra अपग्रेड में MaxEB वैलिडेटर के लिए बैलेंस कैप को बढ़ाता है।"
+        "example": "Pectra अपग्रेड में MaxEB सत्यापक के लिए बैलेंस कैप को बढ़ाता है।"
       },
       "heading": {
         "term": "MaxEB"
@@ -15403,12 +15494,14 @@
     "notes": "Maintains 'credentials' as a loanword due to its prevalence in technical Hindi, combined with the pure Hindi word for withdrawal."
   },
   "keccak-256": {
-    "term": "केकाक-256",
-    "aliases": [],
-    "transliteration": "keccak-256",
+    "term": "Keccak-256",
+    "aliases": [
+      "केकाक-256"
+    ],
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "केकाक-256"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
@@ -15418,17 +15511,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "केकाक-256",
-        "example": "एथेरियम हैश उत्पन्न करने के लिए केकाक-256 क्रिप्टोग्राफ़िक फ़ंक्शन का उपयोग करता है।"
+        "term": "Keccak-256",
+        "example": "एथेरियम हैश उत्पन्न करने के लिए Keccak-256 क्रिप्टोग्राफ़िक फ़ंक्शन का उपयोग करता है।"
       },
       "heading": {
-        "term": "केकाक-256"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "केकाक-256"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "केकाक-256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -15440,7 +15533,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "इतिहास समाप्ति",
@@ -15785,7 +15878,7 @@
     "contexts": {
       "prose": {
         "term": "बीकन नोड",
-        "example": "वैलिडेटर क्लाइंट को काम करने के लिए एक बीकन नोड से कनेक्ट करना होता है।"
+        "example": "सत्यापक क्लाइंट को काम करने के लिए एक बीकन नोड से कनेक्ट करना होता है।"
       },
       "heading": {
         "term": "बीकन नोड"
@@ -17574,7 +17667,7 @@
     "contexts": {
       "prose": {
         "term": "BLS हस्ताक्षर",
-        "example": "एथेरियम में वैलिडेटर सर्वसम्मति के लिए BLS हस्ताक्षर का उपयोग करते हैं।"
+        "example": "एथेरियम में सत्यापक सर्वसम्मति के लिए BLS हस्ताक्षर का उपयोग करते हैं।"
       },
       "heading": {
         "term": "BLS हस्ताक्षर"
@@ -18307,7 +18400,7 @@
     "contexts": {
       "prose": {
         "term": "सामाजिक कटौती",
-        "example": "नेटवर्क के नियमों से बाहर दुर्व्यवहार करने वाले वैलिडेटर को दंडित करने के लिए समुदाय सामाजिक कटौती का सहारा ले सकता है।"
+        "example": "नेटवर्क के नियमों से बाहर दुर्व्यवहार करने वाले सत्यापक को दंडित करने के लिए समुदाय सामाजिक कटौती का सहारा ले सकता है।"
       },
       "heading": {
         "term": "सामाजिक कटौती"
@@ -18401,7 +18494,7 @@
     "contexts": {
       "prose": {
         "term": "स्टेक ग्राइंडिंग",
-        "example": "स्टेक ग्राइंडिंग एक ऐसा हमला है जहाँ वैलिडेटर ब्लॉक प्रस्ताव में लाभ पाने के लिए रैंडमनेस में हेरफेर करते हैं।"
+        "example": "स्टेक ग्राइंडिंग एक ऐसा हमला है जहाँ सत्यापक ब्लॉक प्रस्ताव में लाभ पाने के लिए रैंडमनेस में हेरफेर करते हैं।"
       },
       "heading": {
         "term": "स्टेक ग्राइंडिंग"
@@ -18909,35 +19002,36 @@
     "notes": null
   },
   "validator lifecycle": {
-    "term": "सत्यापनकर्ता जीवनचक्र",
+    "term": "सत्यापक जीवनचक्र",
     "aliases": [
       "वैलिडेटर जीवनचक्र",
-      "वैलिडेटर लाइफसाइकिल"
+      "वैलिडेटर लाइफसाइकिल",
+      "सत्यापनकर्ता जीवनचक्र"
     ],
-    "transliteration": "satyaapankarta jeevanchakra",
+    "transliteration": "satyāpak jīvanchakra",
     "morphology": {
       "noun": {
-        "singular": "सत्यापनकर्ता जीवनचक्र"
+        "singular": "सत्यापक जीवनचक्र"
       },
       "verb": null,
       "adjective": null,
-      "agent": "सत्यापनकर्ता",
+      "agent": "सत्यापक",
       "negation": null,
       "compounds": null
     },
     "contexts": {
       "prose": {
-        "term": "सत्यापनकर्ता जीवनचक्र",
-        "example": "इस दस्तावेज़ में इथेरियम नेटवर्क पर सत्यापनकर्ता जीवनचक्र का वर्णन किया गया है।"
+        "term": "सत्यापक जीवनचक्र",
+        "example": "इस दस्तावेज़ में इथेरियम नेटवर्क पर सत्यापक जीवनचक्र का वर्णन किया गया है।"
       },
       "heading": {
-        "term": "सत्यापनकर्ता जीवनचक्र"
+        "term": "सत्यापक जीवनचक्र"
       },
       "tag": {
-        "term": "सत्यापनकर्ता जीवनचक्र"
+        "term": "सत्यापक जीवनचक्र"
       },
       "ui": {
-        "term": "सत्यापनकर्ता जीवनचक्र"
+        "term": "सत्यापक जीवनचक्र"
       }
     },
     "grammar": {
@@ -18947,15 +19041,15 @@
       "formality": "formal"
     },
     "plurals": {
-      "one": "सत्यापनकर्ता जीवनचक्र",
+      "one": "सत्यापक जीवनचक्र",
       "two": null,
       "few": null,
       "many": null,
-      "other": "सत्यापनकर्ता जीवनचक्र"
+      "other": "सत्यापक जीवनचक्र"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Uses सत्यापक, the validator entry's form."
   },
   "modular blockchain": {
     "term": "मॉड्यूलर ब्लॉकचेन",
@@ -19813,13 +19907,13 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "validator-churn-limit": "वैलिडेटर मंथन सीमा"
+        "validator-churn-limit": "सत्यापक मंथन सीमा"
       }
     },
     "contexts": {
       "prose": {
         "term": "मंथन सीमा",
-        "example": "नेटवर्क की स्थिरता बनाए रखने के लिए मंथन सीमा एक बार में प्रवेश करने या बाहर निकलने वाले वैलिडेटर्स की दर को नियंत्रित करती है।"
+        "example": "नेटवर्क की स्थिरता बनाए रखने के लिए मंथन सीमा एक बार में प्रवेश करने या बाहर निकलने वाले सत्यापकों की दर को नियंत्रित करती है।"
       },
       "heading": {
         "term": "मंथन सीमा"
@@ -19918,7 +20012,7 @@
     "contexts": {
       "prose": {
         "term": "द्वि-प्रमाणन",
-        "example": "उस वैलिडेटर को द्वि-प्रमाणन (एक ही स्लॉट के लिए दो अलग-अलग ब्लॉकों पर हस्ताक्षर करने) के कारण स्लैश किया गया था।"
+        "example": "उस सत्यापक को द्वि-प्रमाणन (एक ही स्लॉट के लिए दो अलग-अलग ब्लॉकों पर हस्ताक्षर करने) के कारण स्लैश किया गया था।"
       },
       "heading": {
         "term": "द्वि-प्रमाणन"
@@ -20015,7 +20109,7 @@
     "contexts": {
       "prose": {
         "term": "निष्क्रियता क्षरण",
-        "example": "यदि कोई वैलिडेटर लंबे समय तक ऑफ़लाइन रहता है, तो उसे एकमुश्त जुर्माने के बजाय निष्क्रियता क्षरण का सामना करना पड़ता है जिससे उसका स्टेक धीरे-धीरे कम होता है।"
+        "example": "यदि कोई सत्यापक लंबे समय तक ऑफ़लाइन रहता है, तो उसे एकमुश्त जुर्माने के बजाय निष्क्रियता क्षरण का सामना करना पड़ता है जिससे उसका स्टेक धीरे-धीरे कम होता है।"
       },
       "heading": {
         "term": "निष्क्रियता क्षरण"
@@ -20118,7 +20212,7 @@
     "contexts": {
       "prose": {
         "term": "महाबहुमत",
-        "example": "ब्लॉकचेन पर किसी ब्लॉक को पूर्ण रूप से अंतिम (फाइनालाइज) करने के लिए वैलिडेटर्स के महाबहुमत की आवश्यकता होती है।"
+        "example": "ब्लॉकचेन पर किसी ब्लॉक को पूर्ण रूप से अंतिम (फाइनालाइज) करने के लिए सत्यापकों के महाबहुमत की आवश्यकता होती है।"
       },
       "heading": {
         "term": "महाबहुमत"
@@ -20991,15 +21085,15 @@
     "notes": "Literal translations like 'फिसलन' are highly discouraged in Indian crypto UI contexts. 'स्लिपेज' is the industry standard."
   },
   "eth1": {
-    "term": "ईटीएच1",
+    "term": "Eth1",
     "aliases": [
       "एथेरियम 1",
-      "एग्जीक्यूशन लेयर"
+      "ईटीएच1"
     ],
-    "transliteration": "īṭīech1",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ईटीएच1"
+        "singular": "Eth1"
       },
       "verb": null,
       "adjective": null,
@@ -21009,17 +21103,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ईटीएच1",
-        "example": "ईटीएच1 एक पुराना शब्द है जिसे अब एग्जीक्यूशन लेयर कहा जाता है।"
+        "term": "Eth1",
+        "example": "Eth1 एक पुराना शब्द है जिसे अब एग्जीक्यूशन लेयर कहा जाता है।"
       },
       "heading": {
-        "term": "ईटीएच1"
+        "term": "Eth1"
       },
       "tag": {
-        "term": "ईटीएच1"
+        "term": "Eth1"
       },
       "ui": {
-        "term": "ईटीएच1"
+        "term": "Eth1"
       }
     },
     "grammar": {
@@ -21029,26 +21123,26 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "ईटीएच1",
+      "one": "Eth1",
       "two": null,
       "few": null,
       "many": null,
-      "other": "ईटीएच1"
+      "other": "Eth1"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Deprecated legacy term. Retained transliterated format."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "eth2": {
-    "term": "ईटीएच2",
+    "term": "Eth2",
     "aliases": [
       "एथेरियम 2",
-      "कंसेंसस लेयर"
+      "ईटीएच2"
     ],
-    "transliteration": "īṭīech2",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ईटीएच2"
+        "singular": "Eth2"
       },
       "verb": null,
       "adjective": null,
@@ -21058,17 +21152,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ईटीएच2",
-        "example": "मर्ज के बाद ईटीएच2 को आधिकारिक तौर पर कंसेंसस लेयर के रूप में जाना जाता है।"
+        "term": "Eth2",
+        "example": "मर्ज के बाद Eth2 को आधिकारिक तौर पर कंसेंसस लेयर के रूप में जाना जाता है।"
       },
       "heading": {
-        "term": "ईटीएच2"
+        "term": "Eth2"
       },
       "tag": {
-        "term": "ईटीएच2"
+        "term": "Eth2"
       },
       "ui": {
-        "term": "ईटीएच2"
+        "term": "Eth2"
       }
     },
     "grammar": {
@@ -21078,15 +21172,15 @@
       "formality": "neutral"
     },
     "plurals": {
-      "one": "ईटीएच2",
+      "one": "Eth2",
       "two": null,
       "few": null,
       "many": null,
-      "other": "ईटीएच2"
+      "other": "Eth2"
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Deprecated legacy term. Retained transliterated format."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "51% attack": {
     "term": "51% हमला",
@@ -22529,7 +22623,7 @@
     "contexts": {
       "prose": {
         "term": "पुरस्कार",
-        "example": "सफलतापूर्वक ब्लॉक माइन करने पर वैलिडेटर को नेटवर्क से पुरस्कार मिलता है।"
+        "example": "सफलतापूर्वक ब्लॉक माइन करने पर सत्यापक को नेटवर्क से पुरस्कार मिलता है।"
       },
       "heading": {
         "term": "पुरस्कार"
@@ -25801,5 +25895,135 @@
     "confidence": "high",
     "notes": null,
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "वॉलेट ड्रेनर",
+    "aliases": [],
+    "transliteration": "vŏleṭ ḍrenar",
+    "morphology": {
+      "noun": {
+        "singular": "वॉलेट ड्रेनर"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "वॉलेट ड्रेनर",
+        "example": "स्कैमर्स अक्सर उपयोगकर्ताओं के फंड चुराने के लिए वॉलेट ड्रेनर का उपयोग करते हैं।"
+      },
+      "heading": {
+        "term": "वॉलेट ड्रेनर"
+      },
+      "tag": {
+        "term": "वॉलेट ड्रेनर"
+      },
+      "ui": {
+        "term": "वॉलेट ड्रेनर"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "वॉलेट ड्रेनर",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "वॉलेट ड्रेनर"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliteration is the standard approach for specific malware types in Hindi tech contexts."
+  },
+  "phishing": {
+    "term": "फ़िशिंग",
+    "aliases": [
+      "फिशिंग"
+    ],
+    "transliteration": "fiśiṅg",
+    "morphology": {
+      "noun": {
+        "singular": "फ़िशिंग"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "फ़िशिंग",
+        "example": "फ़िशिंग हमलों से बचने के लिए हमेशा वेबसाइट के यूआरएल (URL) की जांच करें।"
+      },
+      "heading": {
+        "term": "फ़िशिंग"
+      },
+      "tag": {
+        "term": "फ़िशिंग"
+      },
+      "ui": {
+        "term": "फ़िशिंग"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard Hindi IT terminology for phishing."
+  },
+  "address poisoning": {
+    "term": "एड्रेस पॉइज़निंग",
+    "aliases": [
+      "पता पॉइज़निंग"
+    ],
+    "transliteration": "eḍres pŏizniṅg",
+    "morphology": {
+      "noun": {
+        "singular": "एड्रेस पॉइज़निंग"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "एड्रेस पॉइज़निंग",
+        "example": "एड्रेस पॉइज़निंग से बचने के लिए अपने लेन-देन इतिहास से पते कॉपी न करें।"
+      },
+      "heading": {
+        "term": "एड्रेस पॉइज़निंग"
+      },
+      "tag": {
+        "term": "एड्रेस पॉइज़निंग"
+      },
+      "ui": {
+        "term": "एड्रेस पॉइज़निंग"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Transliteration is preferred as translating 'poisoning' literally to 'विषाक्तता' would be confusing and unnatural in this technical context."
   }
 }

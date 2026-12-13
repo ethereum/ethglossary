@@ -7796,6 +7796,46 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "resiliencia ante la IA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "resiliencia ante la IA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "resiliencia ante la IA",
+        "example": "La resiliencia ante la IA es fundamental para proteger la criptografía de la red contra ataques avanzados."
+      },
+      "heading": {
+        "term": "Resiliencia ante la IA"
+      },
+      "tag": {
+        "term": "Resiliencia ante la IA"
+      },
+      "ui": {
+        "term": "Resiliencia ante la IA"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. 'IA' is the standard Spanish abbreviation for artificial intelligence."
+  },
   "cryptographically relevant quantum computer": {
     "term": "computadora cuántica criptográficamente relevante",
     "aliases": [
@@ -9464,9 +9504,7 @@
   "seed phrase": {
     "term": "frase semilla",
     "aliases": [
-      "frase de recuperación",
-      "frase mnemónica",
-      "frase secreta de recuperación"
+      "frase mnemónica"
     ],
     "transliteration": null,
     "morphology": {
@@ -9510,6 +9548,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Critical security term. 'Frases semilla' is preferred as plural in LATAM Spanish."
+  },
+  "recovery phrase": {
+    "term": "frase de recuperación",
+    "aliases": [
+      "frase secreta de recuperación"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "frase de recuperación"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "frase de recuperación",
+        "example": "Anota tu frase de recuperación en un papel y guárdala en un lugar seguro para no perder el acceso a tus fondos."
+      },
+      "heading": {
+        "term": "Frase de recuperación"
+      },
+      "tag": {
+        "term": "Frase de recuperación"
+      },
+      "ui": {
+        "term": "Frase de recuperación"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "frase de recuperación",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "frases de recuperación"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept distinct from 'frase semilla' as requested, matching current site usage."
   },
   "committee": {
     "term": "comité",
@@ -20798,8 +20884,7 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "Ethereum 1.0",
-      "capa de ejecución"
+      "Ethereum 1.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -20847,8 +20932,7 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "Ethereum 2.0",
-      "capa de consenso"
+      "Ethereum 2.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -25500,5 +25584,141 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "drenador de billeteras",
+    "aliases": [
+      "drenador"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "drenador de billeteras"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "drenador de billeteras",
+        "example": "Si firmas una transacción maliciosa en un sitio falso, un drenador de billeteras podría vaciar todos tus tokens."
+      },
+      "heading": {
+        "term": "Drenador de billeteras"
+      },
+      "tag": {
+        "term": "Drenador de billeteras"
+      },
+      "ui": {
+        "term": "Drenador de billeteras"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "drenador de billeteras",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "drenadores de billeteras"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage 'drenadores de billeteras'."
+  },
+  "phishing": {
+    "term": "phishing",
+    "aliases": [
+      "suplantación de identidad"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "phishing"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "phishing",
+        "example": "Ten cuidado con los sitios web falsos, ya que el phishing es una táctica común para robar firmas y vaciar cuentas."
+      },
+      "heading": {
+        "term": "Phishing"
+      },
+      "tag": {
+        "term": "Phishing"
+      },
+      "ui": {
+        "term": "Phishing"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Widely adopted anglicism in Spanish cybersecurity contexts. Treated as an uncountable noun."
+  },
+  "address poisoning": {
+    "term": "envenenamiento de direcciones",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "envenenamiento de direcciones"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "envenenamiento de direcciones",
+        "example": "El envenenamiento de direcciones busca engañarte para que copies una dirección falsa directamente de tu historial de transacciones."
+      },
+      "heading": {
+        "term": "Envenenamiento de direcciones"
+      },
+      "tag": {
+        "term": "Envenenamiento de direcciones"
+      },
+      "ui": {
+        "term": "Envenenamiento de direcciones"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "envenenamiento de direcciones",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "envenenamientos de direcciones"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage."
   }
 }

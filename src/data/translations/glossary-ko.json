@@ -91,7 +91,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Direct transliteration is overwhelmingly the standard in Korean Web3 instead of translating to a physical bridge like '가교'."
+    "notes": "브릿지 is the established Korean crypto spelling (exchanges, wallets, media) and ethereum.org's; 브리지 (the standard loanword spelling) stays an alias."
   },
   "burn": {
     "term": "소각하다",
@@ -7067,6 +7067,48 @@
     "confidence": "high",
     "notes": "Translated as resistance (내성)."
   },
+  "ai resilience": {
+    "term": "AI 내성",
+    "aliases": [
+      "AI 저항성"
+    ],
+    "transliteration": "AI naeseong",
+    "morphology": {
+      "noun": {
+        "singular": "AI 내성"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "AI 내성은",
+        "example": "이더리움은 AI를 활용한 공격에 대비하여 AI 내성을 강화하고 있습니다."
+      },
+      "heading": {
+        "term": "AI 내성"
+      },
+      "tag": {
+        "term": "AI 내성"
+      },
+      "ui": {
+        "term": "AI 내성"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Departed from site usage ('AI 복원력', 'AI 회복력') because the prompt explicitly requires a term meaning 'withstanding attacks' rather than 'elasticity/recovery'. Used '내성' to parallel '양자 내성' (quantum resistance)."
+  },
   "cryptographically relevant quantum computer": {
     "term": "암호학적으로 유의미한 양자 컴퓨터",
     "aliases": [
@@ -8616,7 +8658,6 @@
   "seed phrase": {
     "term": "시드 구문",
     "aliases": [
-      "복구 구문",
       "시드 단어"
     ],
     "transliteration": "sideu gumun",
@@ -8655,6 +8696,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL: Must be translated precisely to ensure users understand the importance of securing their recovery phrases."
+  },
+  "recovery phrase": {
+    "term": "복구 구문",
+    "aliases": [
+      "비밀 복구 구문"
+    ],
+    "transliteration": "bokgu gumun",
+    "morphology": {
+      "noun": {
+        "singular": "복구 구문"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "복구 구문을",
+        "example": "지갑을 처음 생성할 때 제공되는 12단어의 복구 구문을 안전한 곳에 보관하세요."
+      },
+      "heading": {
+        "term": "복구 구문"
+      },
+      "tag": {
+        "term": "복구 구문"
+      },
+      "ui": {
+        "term": "복구 구문"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Used '복구 구문' to align with site usage and keep it distinct from '시드 구문' (seed phrase), while conveying the exact same meaning."
   },
   "committee": {
     "term": "위원회",
@@ -13842,14 +13925,14 @@
     "notes": null
   },
   "keccak-256": {
-    "term": "케착-256",
+    "term": "Keccak-256",
     "aliases": [
-      "Keccak-256"
+      "케착-256"
     ],
-    "transliteration": "kechak-256",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "케착-256"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
@@ -13859,17 +13942,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "케착-256으로",
-        "example": "입력 데이터는 케착-256으로 해시되어 고유한 식별자를 생성합니다."
+        "term": "Keccak-256",
+        "example": "입력 데이터는 Keccak-256으로 해시되어 고유한 식별자를 생성합니다."
       },
       "heading": {
-        "term": "케착-256"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "케착-256"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "케착-256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -13881,7 +13964,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "기록 만료",
@@ -18791,15 +18874,15 @@
     "notes": "Transliteration is the absolute standard in Korean DeFi interfaces."
   },
   "eth1": {
-    "term": "이더1",
+    "term": "Eth1",
     "aliases": [
       "이더리움 1.0",
-      "실행 레이어"
+      "이더1"
     ],
-    "transliteration": "ideo-won",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "이더1"
+        "singular": "Eth1"
       },
       "verb": null,
       "adjective": null,
@@ -18809,17 +18892,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "이더1은",
-        "example": "이더1은 현재 실행 레이어로 불리며 생태계에서 과거의 용어로 간주됩니다."
+        "term": "Eth1",
+        "example": "Eth1은 현재 실행 레이어로 불리며 생태계에서 과거의 용어로 간주됩니다."
       },
       "heading": {
-        "term": "이더1"
+        "term": "Eth1"
       },
       "tag": {
-        "term": "이더1"
+        "term": "Eth1"
       },
       "ui": {
-        "term": "이더1"
+        "term": "Eth1"
       }
     },
     "grammar": {
@@ -18831,18 +18914,18 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Legacy term. Deprecated by ecosystem consensus; preferred term is '실행 레이어' (execution layer)."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "eth2": {
-    "term": "이더2",
+    "term": "Eth2",
     "aliases": [
       "이더리움 2.0",
-      "합의 레이어"
+      "이더2"
     ],
-    "transliteration": "ideo-tu",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "이더2"
+        "singular": "Eth2"
       },
       "verb": null,
       "adjective": null,
@@ -18852,17 +18935,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "이더2는",
-        "example": "이더2는 현재 합의 레이어로 불리며 생태계에서 더 이상 사용되지 않는 용어입니다."
+        "term": "Eth2",
+        "example": "Eth2는 현재 합의 레이어로 불리며 생태계에서 더 이상 사용되지 않는 용어입니다."
       },
       "heading": {
-        "term": "이더2"
+        "term": "Eth2"
       },
       "tag": {
-        "term": "이더2"
+        "term": "Eth2"
       },
       "ui": {
-        "term": "이더2"
+        "term": "Eth2"
       }
     },
     "grammar": {
@@ -18874,7 +18957,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Legacy term. Deprecated by ecosystem consensus; preferred term is '합의 레이어' (consensus layer)."
+    "notes": "Deprecated legacy name. Kept in Latin script, like ETH; the native-script form is kept as an alias only."
   },
   "51% attack": {
     "term": "51% 공격",
@@ -23179,5 +23262,129 @@
     "confidence": "high",
     "notes": null,
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "지갑 드레이너",
+    "aliases": [
+      "드레이너"
+    ],
+    "transliteration": "jigap deureineo",
+    "morphology": {
+      "noun": {
+        "singular": "지갑 드레이너"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "지갑 드레이너는",
+        "example": "가짜 웹사이트에서 서명을 유도하여 자산을 빼돌리는 지갑 드레이너를 조심해야 합니다."
+      },
+      "heading": {
+        "term": "지갑 드레이너"
+      },
+      "tag": {
+        "term": "지갑 드레이너"
+      },
+      "ui": {
+        "term": "지갑 드레이너"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Adopted the established transliterated term '지갑 드레이너' as seen in site usage."
+  },
+  "phishing": {
+    "term": "피싱",
+    "aliases": [],
+    "transliteration": "pising",
+    "morphology": {
+      "noun": {
+        "singular": "피싱"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "피싱을",
+        "example": "공식 지원팀을 사칭하여 시드 구문을 요구하는 피싱 사기에 주의하세요."
+      },
+      "heading": {
+        "term": "피싱"
+      },
+      "tag": {
+        "term": "피싱"
+      },
+      "ui": {
+        "term": "피싱"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard transliteration widely used in Korean cybersecurity."
+  },
+  "address poisoning": {
+    "term": "주소 포이즈닝",
+    "aliases": [
+      "주소 오염"
+    ],
+    "transliteration": "juso poijeuning",
+    "morphology": {
+      "noun": {
+        "singular": "주소 포이즈닝"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "주소 포이즈닝은",
+        "example": "거래 내역에 비슷한 주소를 남겨 송금 실수를 유도하는 주소 포이즈닝 사기가 증가하고 있습니다."
+      },
+      "heading": {
+        "term": "주소 포이즈닝"
+      },
+      "tag": {
+        "term": "주소 포이즈닝"
+      },
+      "ui": {
+        "term": "주소 포이즈닝"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Used '주소 포이즈닝' per site usage. Added '주소 오염' as an alias since 'poisoning' is sometimes translated as '오염' (contamination) in IT contexts."
   }
 }

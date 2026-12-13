@@ -21,7 +21,7 @@
     "contexts": {
       "prose": {
         "term": "アテステーション",
-        "example": "バリデータはチェーンの状態に関するアテステーションを送信します。"
+        "example": "バリデーターはチェーンの状態に関するアテステーションを送信します。"
       },
       "heading": {
         "term": "アテステーション"
@@ -2045,36 +2045,36 @@
     "notes": "In Ethereum, this refers to cryptographically signed data, not merely financial trades, hence the katakana 'トランザクション' is preferred over '取引'."
   },
   "validator": {
-    "term": "バリデータ",
+    "term": "バリデーター",
     "aliases": [
-      "検証者"
+      "バリデータ"
     ],
-    "transliteration": "baridēta",
+    "transliteration": "baridētā",
     "morphology": {
       "noun": {
-        "singular": "バリデータ"
+        "singular": "バリデーター"
       },
       "verb": null,
       "adjective": null,
-      "agent": "バリデータ",
+      "agent": "バリデーター",
       "negation": null,
       "compounds": {
-        "validator_node": "バリデータ・ノード"
+        "validator_node": "バリデーター・ノード"
       }
     },
     "contexts": {
       "prose": {
-        "term": "バリデータ",
-        "example": "バリデータはネットワークの安全性を保ちます。"
+        "term": "バリデーター",
+        "example": "バリデーターはネットワークの安全性を保ちます。"
       },
       "heading": {
-        "term": "バリデータ"
+        "term": "バリデーター"
       },
       "tag": {
-        "term": "バリデータ"
+        "term": "バリデーター"
       },
       "ui": {
-        "term": "バリデータ"
+        "term": "バリデーター"
       }
     },
     "grammar": {
@@ -2086,7 +2086,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Choonpu per policy 6.4, matching the other agent nouns (プロポーザー, ビルダー). バリデータ is the older ethereum.org spelling."
   },
   "block validation": {
     "term": "ブロック検証",
@@ -4259,7 +4259,7 @@
     "contexts": {
       "prose": {
         "term": "エグジット",
-        "example": "バリデータがアクティブセットから離れることをエグジットと呼びます。"
+        "example": "バリデーターがアクティブセットから離れることをエグジットと呼びます。"
       },
       "heading": {
         "term": "エグジット"
@@ -6175,7 +6175,7 @@
     "contexts": {
       "prose": {
         "term": "チップ",
-        "example": "トランザクションを早く処理させるために、バリデータに支払うチップを増額しました。"
+        "example": "トランザクションを早く処理させるために、バリデーターに支払うチップを増額しました。"
       },
       "heading": {
         "term": "チップ（優先手数料）"
@@ -6978,6 +6978,48 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "AI 耐性",
+    "aliases": [
+      "対 AI 耐性"
+    ],
+    "transliteration": "ēai taisei",
+    "morphology": {
+      "noun": {
+        "singular": "AI 耐性"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "AI 耐性",
+        "example": "イーサリアムのロードマップでは、将来の脅威に備えて AI 耐性と耐量子性の両方が重視されています。"
+      },
+      "heading": {
+        "term": "AI 耐性"
+      },
+      "tag": {
+        "term": "AI 耐性"
+      },
+      "ui": {
+        "term": "AI 耐性"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "The site usage 'AIの回復力' incorrectly implies the resilience of AI systems themselves. Corrected to 'AI 耐性' to mean resilience against AI-assisted attacks, paralleling '耐量子性' (quantum resistance). Padded with an ASCII space per CJK spacing rules."
+  },
   "cryptographically relevant quantum computer": {
     "term": "暗号学的に意味のある量子コンピュータ",
     "aliases": [
@@ -7368,7 +7410,7 @@
     "contexts": {
       "prose": {
         "term": "署名集約",
-        "example": "署名集約により、多数のバリデータの署名を効率的に検証できます。"
+        "example": "署名集約により、多数のバリデーターの署名を効率的に検証できます。"
       },
       "heading": {
         "term": "署名集約"
@@ -7617,7 +7659,7 @@
     "contexts": {
       "prose": {
         "term": "leanSig",
-        "example": "leanSig は、イーサリアムのバリデータ向けに開発されているハッシュベース署名方式です。"
+        "example": "leanSig は、イーサリアムのバリデーター向けに開発されているハッシュベース署名方式です。"
       },
       "heading": {
         "term": "leanSig"
@@ -8522,7 +8564,6 @@
   "seed phrase": {
     "term": "シード・フレーズ",
     "aliases": [
-      "リカバリー・フレーズ",
       "ニーモニック・フレーズ"
     ],
     "transliteration": "shīdo・furēzu",
@@ -8563,6 +8604,48 @@
     "source": "llm",
     "confidence": "high",
     "notes": "SECURITY-CRITICAL: Must be translated precisely."
+  },
+  "recovery phrase": {
+    "term": "リカバリー・フレーズ",
+    "aliases": [
+      "リカバリーフレーズ"
+    ],
+    "transliteration": "rikabarī furēzu",
+    "morphology": {
+      "noun": {
+        "singular": "リカバリー・フレーズ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "リカバリー・フレーズ",
+        "example": "新しいデバイスでウォレットを復元するには、12単語のリカバリー・フレーズを入力してください。"
+      },
+      "heading": {
+        "term": "リカバリー・フレーズ"
+      },
+      "tag": {
+        "term": "リカバリー・フレーズ"
+      },
+      "ui": {
+        "term": "リカバリー・フレーズ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Kept distinct from シード・フレーズ as requested. Added a middle dot for consistency with established katakana compound rules in the reference entries."
   },
   "committee": {
     "term": "コミッティ",
@@ -9248,15 +9331,16 @@
     "notes": null
   },
   "distributed validator technology (dvt)": {
-    "term": "分散型バリデータ技術 (DVT)",
+    "term": "分散型バリデーター技術 (DVT)",
     "aliases": [
       "DVT",
-      "分散型バリデータ・テクノロジー"
+      "分散型バリデータ・テクノロジー",
+      "分散型バリデータ技術 (DVT)"
     ],
-    "transliteration": "bunsangata baridēta gijutsu (DVT)",
+    "transliteration": "bunsangata baridētā gijutsu (DVT)",
     "morphology": {
       "noun": {
-        "singular": "分散型バリデータ技術"
+        "singular": "分散型バリデーター技術"
       },
       "verb": null,
       "adjective": null,
@@ -9266,17 +9350,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "分散型バリデータ技術",
-        "example": "分散型バリデータ技術 (DVT) はノードの単一障害点を排除します。"
+        "term": "分散型バリデーター技術",
+        "example": "分散型バリデーター技術 (DVT) はノードの単一障害点を排除します。"
       },
       "heading": {
-        "term": "分散型バリデータ技術 (DVT)"
+        "term": "分散型バリデーター技術 (DVT)"
       },
       "tag": {
         "term": "DVT"
       },
       "ui": {
-        "term": "分散型バリデータ技術"
+        "term": "分散型バリデーター技術"
       }
     },
     "grammar": {
@@ -9288,7 +9372,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Usually referred to along with its abbreviation as 分散型バリデータ技術 (DVT)."
+    "notes": "Usually written with its abbreviation: 分散型バリデーター技術 (DVT). Same バリデーター as the validator entry."
   },
   "decentralized exchange (dex)": {
     "term": "分散型取引所 (DEX)",
@@ -9479,7 +9563,7 @@
     "contexts": {
       "prose": {
         "term": "プリズム",
-        "example": "多くのバリデータがコンセンサスクライアントとしてプリズムを実行しています。"
+        "example": "多くのバリデーターがコンセンサスクライアントとしてプリズムを実行しています。"
       },
       "heading": {
         "term": "プリズム (Prysm)"
@@ -11087,7 +11171,7 @@
     "contexts": {
       "prose": {
         "term": "シャンハイ",
-        "example": "シャンハイ・アップグレードにより、バリデータはステーキングしたETHを引き出せるようになりました。"
+        "example": "シャンハイ・アップグレードにより、バリデーターはステーキングしたETHを引き出せるようになりました。"
       },
       "heading": {
         "term": "シャンハイ"
@@ -11262,7 +11346,7 @@
     "contexts": {
       "prose": {
         "term": "ブロック・リワード",
-        "example": "マイナーまたはバリデータは、新しいブロックを提案することでブロック・リワードを受け取ります。"
+        "example": "マイナーまたはバリデーターは、新しいブロックを提案することでブロック・リワードを受け取ります。"
       },
       "heading": {
         "term": "ブロック・リワード"
@@ -11434,7 +11518,7 @@
     "contexts": {
       "prose": {
         "term": "ジャスティファイド",
-        "example": "過半数のバリデータが同意すると、そのチェックポイントはジャスティファイドになります。"
+        "example": "過半数のバリデーターが同意すると、そのチェックポイントはジャスティファイドになります。"
       },
       "heading": {
         "term": "ジャスティファイド"
@@ -11812,7 +11896,7 @@
     "contexts": {
       "prose": {
         "term": "デポジット・コントラクト",
-        "example": "ユーザーはデポジット・コントラクトに32ETHを送金してバリデータになります。"
+        "example": "ユーザーはデポジット・コントラクトに32ETHを送金してバリデーターになります。"
       },
       "heading": {
         "term": "デポジット・コントラクト"
@@ -11896,7 +11980,7 @@
     "contexts": {
       "prose": {
         "term": "プルーフ・オブ・オーソリティ",
-        "example": "プルーフ・オブ・オーソリティは、既知のバリデータに依存するコンセンサス・メカニズムです。"
+        "example": "プルーフ・オブ・オーソリティは、既知のバリデーターに依存するコンセンサス・メカニズムです。"
       },
       "heading": {
         "term": "プルーフ・オブ・オーソリティ"
@@ -11938,7 +12022,7 @@
     "contexts": {
       "prose": {
         "term": "シークレット・リーダー・エレクション",
-        "example": "シークレット・リーダー・エレクションは、特定のバリデータに対するDoS攻撃を防ぎます。"
+        "example": "シークレット・リーダー・エレクションは、特定のバリデーターに対するDoS攻撃を防ぎます。"
       },
       "heading": {
         "term": "シークレット・リーダー・エレクション"
@@ -12363,7 +12447,7 @@
     "contexts": {
       "prose": {
         "term": "ビーコン・ブロック",
-        "example": "ビーコン・ブロックにはバリデータの証明書や実行ペイロードなどの情報が含まれています。"
+        "example": "ビーコン・ブロックにはバリデーターの証明書や実行ペイロードなどの情報が含まれています。"
       },
       "heading": {
         "term": "ビーコン・ブロック"
@@ -12909,7 +12993,7 @@
     "contexts": {
       "prose": {
         "term": "MaxEB",
-        "example": "Pectraアップグレードにより、バリデータの残高上限を引き上げるMaxEBが導入されました。"
+        "example": "Pectraアップグレードにより、バリデーターの残高上限を引き上げるMaxEBが導入されました。"
       },
       "heading": {
         "term": "MaxEB"
@@ -13668,7 +13752,7 @@
     "contexts": {
       "prose": {
         "term": "ステーキング・アズ・ア・サービス",
-        "example": "多くのサードパーティがステーキング・アズ・ア・サービスを提供しており、ユーザーは技術的な知識がなくてもバリデータに参加できます。"
+        "example": "多くのサードパーティがステーキング・アズ・ア・サービスを提供しており、ユーザーは技術的な知識がなくてもバリデーターに参加できます。"
       },
       "heading": {
         "term": "ステーキング・アズ・ア・サービス"
@@ -13711,7 +13795,7 @@
     "contexts": {
       "prose": {
         "term": "出金クレデンシャル",
-        "example": "バリデータを設定する際は、引き出されたETHの宛先を指定する出金クレデンシャルを設定する必要があります。"
+        "example": "バリデーターを設定する際は、引き出されたETHの宛先を指定する出金クレデンシャルを設定する必要があります。"
       },
       "heading": {
         "term": "出金クレデンシャル"
@@ -13735,15 +13819,15 @@
     "notes": null
   },
   "keccak-256": {
-    "term": "ケチャック・256",
+    "term": "Keccak-256",
     "aliases": [
-      "Keccak-256",
-      "ケチャック256"
+      "ケチャック256",
+      "ケチャック・256"
     ],
-    "transliteration": "kechakku-256",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "ケチャック・256"
+        "singular": "Keccak-256"
       },
       "verb": null,
       "adjective": null,
@@ -13753,17 +13837,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "ケチャック・256",
-        "example": "イーサリアムは、状態のハッシュ化やアドレスの生成にケチャック・256アルゴリズムを使用します。"
+        "term": "Keccak-256",
+        "example": "イーサリアムは、状態のハッシュ化やアドレスの生成に Keccak-256 アルゴリズムを使用します。"
       },
       "heading": {
-        "term": "ケチャック・256"
+        "term": "Keccak-256"
       },
       "tag": {
-        "term": "ケチャック・256"
+        "term": "Keccak-256"
       },
       "ui": {
-        "term": "ケチャック・256"
+        "term": "Keccak-256"
       }
     },
     "grammar": {
@@ -13775,7 +13859,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Cryptographic primitive: always Latin (policy 7.1). The native-script form is kept as an alias only."
   },
   "history-expiry": {
     "term": "履歴の失効",
@@ -14085,7 +14169,7 @@
     "contexts": {
       "prose": {
         "term": "ビーコン・ノード",
-        "example": "バリデータはビーコン・ノードに接続してネットワークに参加する必要があります。"
+        "example": "バリデーターはビーコン・ノードに接続してネットワークに参加する必要があります。"
       },
       "heading": {
         "term": "ビーコン・ノード"
@@ -14127,7 +14211,7 @@
     "contexts": {
       "prose": {
         "term": "BLS",
-        "example": "イーサリアムは複数の検証者の署名をまとめるためにBLSを使用します。"
+        "example": "イーサリアムは複数のバリデーターの署名をまとめるためにBLSを使用します。"
       },
       "heading": {
         "term": "BLS"
@@ -15666,7 +15750,7 @@
     "contexts": {
       "prose": {
         "term": "BLS署名",
-        "example": "バリデータの検証を効率化するために、BLS署名が集約されます。"
+        "example": "バリデーターの検証を効率化するために、BLS署名が集約されます。"
       },
       "heading": {
         "term": "BLS署名"
@@ -16380,7 +16464,7 @@
     "contexts": {
       "prose": {
         "term": "ステーク・グラインディング",
-        "example": "ステーク・グラインディングは、バリデータがブロック提案で有利になるように乱数を操作する攻撃です。"
+        "example": "ステーク・グラインディングは、バリデーターがブロック提案で有利になるように乱数を操作する攻撃です。"
       },
       "heading": {
         "term": "ステーク・グラインディング"
@@ -17611,13 +17695,13 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "validator_churn_limit": "バリデータ・チャーン・リミット"
+        "validator_churn_limit": "バリデーター・チャーン・リミット"
       }
     },
     "contexts": {
       "prose": {
         "term": "チャーン・リミット",
-        "example": "チャーン・リミットは、エポックごとにネットワークに参加または離脱できるバリデータの数を制限します。"
+        "example": "チャーン・リミットは、エポックごとにネットワークに参加または離脱できるバリデーターの数を制限します。"
       },
       "heading": {
         "term": "チャーン・リミット"
@@ -17709,7 +17793,7 @@
     "contexts": {
       "prose": {
         "term": "エキボケーション",
-        "example": "バリデータがエキボケーションを行うと、スラッシュの対象となります。"
+        "example": "バリデーターがエキボケーションを行うと、スラッシュの対象となります。"
       },
       "heading": {
         "term": "エキボケーション"
@@ -17796,7 +17880,7 @@
     "contexts": {
       "prose": {
         "term": "インアクティビティ・リーク",
-        "example": "ネットワークがファイナライズできない場合、オフラインのバリデータはインアクティビティ・リークによって徐々にステークを失います。"
+        "example": "ネットワークがファイナライズできない場合、オフラインのバリデーターはインアクティビティ・リークによって徐々にステークを失います。"
       },
       "heading": {
         "term": "インアクティビティ・リーク"
@@ -17889,7 +17973,7 @@
     "contexts": {
       "prose": {
         "term": "スーパーマジョリティ",
-        "example": "ファイナリティを達成するには、全バリデータのスーパーマジョリティによる合意が必要です。"
+        "example": "ファイナリティを達成するには、全バリデーターのスーパーマジョリティによる合意が必要です。"
       },
       "heading": {
         "term": "スーパーマジョリティ"
@@ -18650,10 +18734,9 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "イーサ1",
       "イーサリアム1.0"
     ],
-    "transliteration": "esu wan",
+    "transliteration": null,
     "morphology": {
       "noun": {
         "singular": "Eth1"
@@ -18667,7 +18750,7 @@
     "contexts": {
       "prose": {
         "term": "Eth1",
-        "example": "Eth1という用語は廃止され、現在では実行レイヤーと呼ばれています。"
+        "example": "Eth1 という用語は廃止され、現在では実行レイヤーと呼ばれています。"
       },
       "heading": {
         "term": "Eth1"
@@ -18693,10 +18776,9 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "イーサ2",
       "イーサリアム2.0"
     ],
-    "transliteration": "esu tsū",
+    "transliteration": null,
     "morphology": {
       "noun": {
         "singular": "Eth2"
@@ -18710,7 +18792,7 @@
     "contexts": {
       "prose": {
         "term": "Eth2",
-        "example": "かつてEth2と呼ばれていたものは、現在コンセンサスレイヤーとして知られています。"
+        "example": "かつて Eth2 と呼ばれていたものは、現在コンセンサスレイヤーとして知られています。"
       },
       "heading": {
         "term": "Eth2"
@@ -23031,5 +23113,132 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "ウォレット・ドレイナー",
+    "aliases": [
+      "ウォレットドレイナー",
+      "ドレイナー"
+    ],
+    "transliteration": "woretto doreinā",
+    "morphology": {
+      "noun": {
+        "singular": "ウォレット・ドレイナー"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ウォレット・ドレイナー",
+        "example": "偽のサイトで署名すると、ウォレット・ドレイナーによってすべての資産が盗まれる危険があります。"
+      },
+      "heading": {
+        "term": "ウォレット・ドレイナー"
+      },
+      "tag": {
+        "term": "ウォレット・ドレイナー"
+      },
+      "ui": {
+        "term": "ウォレット・ドレイナー"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Added a middle dot to the site usage form for consistency with other katakana compounds like ハードウェア・ウォレット."
+  },
+  "phishing": {
+    "term": "フィッシング",
+    "aliases": [
+      "フィッシング詐欺"
+    ],
+    "transliteration": "fisshingu",
+    "morphology": {
+      "noun": {
+        "singular": "フィッシング"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "フィッシング",
+        "example": "偽のサポート担当者を装うフィッシングに注意し、絶対に秘密鍵を教えないでください。"
+      },
+      "heading": {
+        "term": "フィッシング"
+      },
+      "tag": {
+        "term": "フィッシング"
+      },
+      "ui": {
+        "term": "フィッシング"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard Japanese cybersecurity term. Often used with '詐欺' (scam) as 'フィッシング詐欺'."
+  },
+  "address poisoning": {
+    "term": "アドレス・ポイズニング",
+    "aliases": [
+      "アドレスポイズニング"
+    ],
+    "transliteration": "adoresu poizuningu",
+    "morphology": {
+      "noun": {
+        "singular": "アドレス・ポイズニング"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "アドレス・ポイズニング",
+        "example": "履歴にある見知らぬアドレスをコピーさせようとするアドレス・ポイズニングには十分注意してください。"
+      },
+      "heading": {
+        "term": "アドレス・ポイズニング"
+      },
+      "tag": {
+        "term": "アドレス・ポイズニング"
+      },
+      "ui": {
+        "term": "アドレス・ポイズニング"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Added a middle dot to the site usage form for consistency with established katakana compound rules."
   }
 }

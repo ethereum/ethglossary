@@ -4681,8 +4681,7 @@
   "layer 1 (l1)": {
     "term": "warstwa 1 (L1)",
     "aliases": [
-      "L1",
-      "mainnet"
+      "L1"
     ],
     "transliteration": null,
     "morphology": {
@@ -7895,6 +7894,46 @@
     "confidence": "high",
     "notes": "Standard translation for 'quantum resistance'."
   },
+  "ai resilience": {
+    "term": "odporność na AI",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "odporność na AI"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "odporność na AI",
+        "example": "Odporność na AI jest kluczowa dla zachowania bezpieczeństwa sieci Ethereum w przyszłości."
+      },
+      "heading": {
+        "term": "Odporność na AI"
+      },
+      "tag": {
+        "term": "Odporność na AI"
+      },
+      "ui": {
+        "term": "Odporność na AI"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Follows site usage. 'Odporność' means resistance/resilience against attacks."
+  },
   "cryptographically relevant quantum computer": {
     "term": "kryptograficznie istotny komputer kwantowy",
     "aliases": [
@@ -9549,21 +9588,16 @@
     "notes": null
   },
   "seed phrase": {
-    "term": "fraza odzyskiwania",
+    "term": "fraza seed",
     "aliases": [
-      "fraza seed",
-      "tajna fraza odzyskiwania",
       "seed"
     ],
     "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "fraza odzyskiwania"
+        "singular": "fraza seed"
       },
-      "verb": {
-        "infinitive": "odzyskiwać",
-        "participle": "odzyskiwany"
-      },
+      "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
@@ -9571,14 +9605,62 @@
     },
     "contexts": {
       "prose": {
-        "term": "frazę odzyskiwania",
-        "example": "Zapisz swoją frazę odzyskiwania na kartce papieru i schowaj w bezpiecznym miejscu."
+        "term": "frazę seed",
+        "example": "Zawsze przechowuj swoją frazę seed w bezpiecznym miejscu."
       },
       "heading": {
-        "term": "Fraza Odzyskiwania"
+        "term": "Fraza seed"
       },
       "tag": {
-        "term": "fraza-odzyskiwania"
+        "term": "Fraza seed"
+      },
+      "ui": {
+        "term": "Fraza seed"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "fraza seed",
+      "two": null,
+      "few": "frazy seed",
+      "many": "fraz seed",
+      "other": "frazy seed"
+    },
+    "source": "llm",
+    "confidence": "high",
+    "notes": "SECURITY-CRITICAL. 'fraza seed' keeps seed phrase apart from 'fraza odzyskiwania', the recovery phrase entry (MetaMask's 'tajna fraza odzyskiwania' belongs there)."
+  },
+  "recovery phrase": {
+    "term": "fraza odzyskiwania",
+    "aliases": [
+      "tajna fraza odzyskiwania"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "fraza odzyskiwania"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "frazę odzyskiwania",
+        "example": "Nigdy nie udostępniaj swojej frazy odzyskiwania na stronach internetowych."
+      },
+      "heading": {
+        "term": "Fraza odzyskiwania"
+      },
+      "tag": {
+        "term": "Fraza odzyskiwania"
       },
       "ui": {
         "term": "Fraza odzyskiwania"
@@ -9592,14 +9674,14 @@
     },
     "plurals": {
       "one": "fraza odzyskiwania",
-      "two": "frazy odzyskiwania",
+      "two": null,
       "few": "frazy odzyskiwania",
       "many": "fraz odzyskiwania",
       "other": "frazy odzyskiwania"
     },
-    "source": "llm",
+    "source": "gemini-3.1-pro-2026-12-11",
     "confidence": "high",
-    "notes": "SECURITY-CRITICAL. Officially translated by major wallets (e.g. MetaMask, Ledger) as 'fraza odzyskiwania' or 'tajna fraza odzyskiwania'."
+    "notes": "'fraza odzyskiwania' is what Polish wallets show for these 12 or 24 words; seed phrase has its own entry ('fraza seed') so each string maps to one entry."
   },
   "committee": {
     "term": "komitet",
@@ -21078,8 +21160,7 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "Ethereum 1.0",
-      "warstwa wykonawcza"
+      "Ethereum 1.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -21127,8 +21208,7 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "Ethereum 2.0",
-      "warstwa konsensusu"
+      "Ethereum 2.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -25790,5 +25870,135 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "drener portfeli",
+    "aliases": [
+      "drainer"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "drener portfeli"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "drener portfeli",
+        "example": "Złośliwy kontrakt okazał się drenerem portfeli, który ukradł wszystkie środki użytkownika."
+      },
+      "heading": {
+        "term": "Drener portfeli"
+      },
+      "tag": {
+        "term": "Drener portfeli"
+      },
+      "ui": {
+        "term": "Drener portfeli"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "drener portfeli",
+      "two": null,
+      "few": "drenery portfeli",
+      "many": "drenerów portfeli",
+      "other": "drenery portfeli"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Follows site usage. 'Drener' is an established adaptation in Polish crypto communities."
+  },
+  "phishing": {
+    "term": "phishing",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "phishing"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "phishing",
+        "example": "Uważaj na phishing i zawsze sprawdzaj adres URL strony przed podpisaniem transakcji."
+      },
+      "heading": {
+        "term": "Phishing"
+      },
+      "tag": {
+        "term": "Phishing"
+      },
+      "ui": {
+        "term": "Phishing"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Standard cybersecurity term in Polish."
+  },
+  "address poisoning": {
+    "term": "zatruwanie adresu",
+    "aliases": [
+      "address poisoning"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "zatruwanie adresu"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "zatruwanie adresu",
+        "example": "Zatruwanie adresu to oszustwo polegające na wysyłaniu transakcji o zerowej wartości z łudząco podobnego adresu."
+      },
+      "heading": {
+        "term": "Zatruwanie adresu"
+      },
+      "tag": {
+        "term": "Zatruwanie adresu"
+      },
+      "ui": {
+        "term": "Zatruwanie adresu"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Follows site usage. 'Zatruwanie' is the literal and accepted translation for poisoning in this context."
   }
 }

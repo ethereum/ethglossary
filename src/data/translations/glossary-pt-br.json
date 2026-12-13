@@ -7719,6 +7719,46 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "resiliência à IA",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "resiliência à IA"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "resiliência à IA",
+        "example": "A resiliência à IA garante que a rede permaneça segura mesmo com o avanço de ataques automatizados."
+      },
+      "heading": {
+        "term": "Resiliência à IA"
+      },
+      "tag": {
+        "term": "Resiliência à IA"
+      },
+      "ui": {
+        "term": "Resiliência à IA"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. 'IA' is the standard abbreviation for Artificial Intelligence in Portuguese."
+  },
   "cryptographically relevant quantum computer": {
     "term": "computador quântico criptograficamente relevante",
     "aliases": [
@@ -9325,7 +9365,6 @@
   "seed phrase": {
     "term": "frase semente",
     "aliases": [
-      "frase de recuperação",
       "frase-semente"
     ],
     "transliteration": null,
@@ -9370,6 +9409,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Tradução padronizada na comunidade cripto brasileira para chaves mnemônicas."
+  },
+  "recovery phrase": {
+    "term": "frase de recuperação",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "frase de recuperação"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "frase de recuperação",
+        "example": "Nunca digite sua frase de recuperação em um site que você não confia plenamente."
+      },
+      "heading": {
+        "term": "Frase de recuperação"
+      },
+      "tag": {
+        "term": "Frase de recuperação"
+      },
+      "ui": {
+        "term": "Frase de recuperação"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "frase de recuperação",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "frases de recuperação"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Distinct from 'frase semente' (seed phrase) as requested, aligning with ethereum.org site usage."
   },
   "committee": {
     "term": "comitê",
@@ -20683,7 +20768,7 @@
         "term": "Eth1"
       },
       "tag": {
-        "term": "eth1"
+        "term": "Eth1"
       },
       "ui": {
         "term": "Eth1"
@@ -20731,7 +20816,7 @@
         "term": "Eth2"
       },
       "tag": {
-        "term": "eth2"
+        "term": "Eth2"
       },
       "ui": {
         "term": "Eth2"
@@ -25319,5 +25404,139 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "drenador de carteira",
+    "aliases": [
+      "drainer"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "drenador de carteira"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "drenador de carteira",
+        "example": "O usuário assinou uma transação maliciosa e perdeu seus fundos para um drenador de carteira."
+      },
+      "heading": {
+        "term": "Drenador de carteira"
+      },
+      "tag": {
+        "term": "Drenador de carteira"
+      },
+      "ui": {
+        "term": "Drenador de carteira"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "drenador de carteira",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "drenadores de carteira"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Direct translation matching current site usage."
+  },
+  "phishing": {
+    "term": "phishing",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "phishing"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "phishing",
+        "example": "Muitos ataques de phishing tentam enganar os usuários para que revelem suas chaves privadas."
+      },
+      "heading": {
+        "term": "Phishing"
+      },
+      "tag": {
+        "term": "Phishing"
+      },
+      "ui": {
+        "term": "Phishing"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Phishing is universally used as an unadapted loanword in Brazilian Portuguese cybersecurity contexts."
+  },
+  "address poisoning": {
+    "term": "envenenamento de endereço",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "envenenamento de endereço"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "envenenamento de endereço",
+        "example": "Verifique sempre o endereço completo antes de enviar tokens para evitar o golpe de envenenamento de endereço."
+      },
+      "heading": {
+        "term": "Envenenamento de endereço"
+      },
+      "tag": {
+        "term": "Envenenamento de endereço"
+      },
+      "ui": {
+        "term": "Envenenamento de endereço"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "envenenamento de endereço",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "envenenamentos de endereço"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches site usage. Accurately conveys the contamination of transaction history."
   }
 }

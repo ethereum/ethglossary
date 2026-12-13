@@ -7905,6 +7905,48 @@
     "confidence": "high",
     "notes": null
   },
+  "ai resilience": {
+    "term": "odolnost vůči AI",
+    "aliases": [
+      "odolnost vůči umělé inteligenci"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "odolnost vůči AI"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "odolnost vůči AI",
+        "example": "Vývojáři Etherea se zaměřují na odolnost vůči AI, aby síť zůstala bezpečná i před pokročilými hrozbami."
+      },
+      "heading": {
+        "term": "Odolnost vůči AI"
+      },
+      "tag": {
+        "term": "Odolnost vůči AI"
+      },
+      "ui": {
+        "term": "Odolnost vůči AI"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Matches the site usage and the established 'AI' abbreviation in Czech."
+  },
   "cryptographically relevant quantum computer": {
     "term": "kryptograficky relevantní kvantový počítač",
     "aliases": [
@@ -9540,9 +9582,7 @@
   },
   "seed phrase": {
     "term": "seed fráze",
-    "aliases": [
-      "obnovovací fráze"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -9585,6 +9625,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Security-critical term. 'Seed fráze' is widely adopted by Czech crypto community, but 'obnovovací fráze' (recovery phrase) is also recommended for non-technical users."
+  },
+  "recovery phrase": {
+    "term": "obnovovací fráze",
+    "aliases": [
+      "fráze pro obnovení"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "obnovovací fráze"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "obnovovací frázi",
+        "example": "Nikdy nikomu nesdělujte svou obnovovací frázi, jinak přijdete o své prostředky."
+      },
+      "heading": {
+        "term": "Obnovovací fráze"
+      },
+      "tag": {
+        "term": "Obnovovací fráze"
+      },
+      "ui": {
+        "term": "Obnovovací fráze"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "obnovovací fráze",
+      "two": null,
+      "few": "obnovovací fráze",
+      "many": "obnovovacích frází",
+      "other": "obnovovacích frází"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Directly translates 'recovery phrase' and is established in Czech UI as distinct from 'seed fráze', though they refer to the same concept."
   },
   "committee": {
     "term": "výbor",
@@ -21079,9 +21167,7 @@
   "eth1": {
     "term": "Eth1",
     "aliases": [
-      "Ethereum 1.0",
-      "aplikační vrstva",
-      "execution layer"
+      "Ethereum 1.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -21103,7 +21189,7 @@
         "term": "Eth1"
       },
       "tag": {
-        "term": "eth1"
+        "term": "Eth1"
       },
       "ui": {
         "term": "Eth1"
@@ -21129,9 +21215,7 @@
   "eth2": {
     "term": "Eth2",
     "aliases": [
-      "Ethereum 2.0",
-      "konsensuální vrstva",
-      "consensus layer"
+      "Ethereum 2.0"
     ],
     "transliteration": null,
     "morphology": {
@@ -21153,7 +21237,7 @@
         "term": "Eth2"
       },
       "tag": {
-        "term": "eth2"
+        "term": "Eth2"
       },
       "ui": {
         "term": "Eth2"
@@ -25812,5 +25896,142 @@
     "confidence": "high",
     "notes": "Latin form preserved (no established native-script form per Gemini 3.1 Pro 2026-05-14).",
     "updated": "2026-05-26T00:00:00Z"
+  },
+  "wallet drainer": {
+    "term": "vysavač peněženek",
+    "aliases": [
+      "drainer",
+      "wallet drainer"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "vysavač peněženek"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "vysavač peněženek",
+        "example": "Podvodná stránka obsahovala vysavač peněženek, který oběti ukradl všechny tokeny."
+      },
+      "heading": {
+        "term": "Vysavač peněženek"
+      },
+      "tag": {
+        "term": "Vysavač peněženek"
+      },
+      "ui": {
+        "term": "Vysavač peněženek"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "vysavač peněženek",
+      "two": null,
+      "few": "vysavače peněženek",
+      "many": "vysavače peněženek",
+      "other": "vysavačů peněženek"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Follows site usage 'vysavače peněženek'. The English term 'drainer' is also commonly used as slang."
+  },
+  "phishing": {
+    "term": "phishing",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "phishing"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "phishing",
+        "example": "Dávejte si pozor na phishing, podvodníci se často vydávají za technickou podporu."
+      },
+      "heading": {
+        "term": "Phishing"
+      },
+      "tag": {
+        "term": "Phishing"
+      },
+      "ui": {
+        "term": "Phishing"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Universally adopted English term in Czech IT and cybersecurity."
+  },
+  "address poisoning": {
+    "term": "otrava adresy",
+    "aliases": [
+      "address poisoning"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "otrava adresy"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "otravu adresy",
+        "example": "Útočník použil otravu adresy, aby oběť zmátl a donutil ji poslat prostředky na falešný účet."
+      },
+      "heading": {
+        "term": "Otrava adresy"
+      },
+      "tag": {
+        "term": "Otrava adresy"
+      },
+      "ui": {
+        "term": "Otrava adresy"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "otrava adresy",
+      "two": null,
+      "few": "otravy adresy",
+      "many": "otrav adresy",
+      "other": "otrav adresy"
+    },
+    "source": "gemini-3.1-pro-2026-12-11",
+    "confidence": "high",
+    "notes": "Follows site usage. The English term is often kept in parentheses for clarity in technical texts."
   }
 }
