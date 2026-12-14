@@ -15,7 +15,7 @@
         "participle": "تصدیق شدہ"
       },
       "adjective": "تصدیقی",
-      "agent": "تصدیق کنندہ",
+      "agent": "تصدیق دہندہ",
       "negation": "غیر مصدقہ",
       "compounds": {
         "attestation-reward": "تصدیقی انعام"
@@ -52,6 +52,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Used specifically for PoS validator attestations on Ethereum."
+  },
+  "attester": {
+    "term": "تصدیق دہندہ",
+    "aliases": [],
+    "transliteration": "tasdeeq dihindah",
+    "morphology": {
+      "noun": {
+        "singular": "تصدیق دہندہ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "تصدیق دہندہ",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "تصدیق دہندہ",
+        "example": "پروف آف اسٹیک ایتھیریم میں، ایک تصدیق دہندہ ہر ایپوک میں چین کے ہیڈ پر اپنا ووٹ نشر کرتا ہے۔"
+      },
+      "heading": {
+        "term": "تصدیق دہندہ"
+      },
+      "tag": {
+        "term": "تصدیق دہندہ"
+      },
+      "ui": {
+        "term": "تصدیق دہندہ"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "تصدیق دہندہ",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "تصدیق دہندگان"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "پل",

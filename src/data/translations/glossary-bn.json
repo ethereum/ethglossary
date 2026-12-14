@@ -53,6 +53,54 @@
     "confidence": "high",
     "notes": "Used technically for PoS validator consensus vote."
   },
+  "attester": {
+    "term": "সত্যায়নকারী",
+    "aliases": [
+      "অ্যাটেস্টার"
+    ],
+    "transliteration": "sotyaonkari",
+    "morphology": {
+      "noun": {
+        "singular": "সত্যায়নকারী"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "সত্যায়নকারী",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "সত্যায়নকারী",
+        "example": "প্রুফ-অফ-স্টেক ইথেরিয়ামে প্রতিটি ইপকে একজন সত্যায়নকারী চেইন হেড এবং চেকপয়েন্টের উপর তার ভোট সম্প্রচার করে।"
+      },
+      "heading": {
+        "term": "সত্যায়নকারী"
+      },
+      "tag": {
+        "term": "সত্যায়নকারী"
+      },
+      "ui": {
+        "term": "সত্যায়নকারী"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "সত্যায়নকারী",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "সত্যায়নকারীরা"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
+  },
   "bridge": {
     "term": "সেতু",
     "aliases": [

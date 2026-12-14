@@ -2,7 +2,8 @@
   "attestation": {
     "term": "증명",
     "aliases": [
-      "입증"
+      "입증",
+      "검증자 투표"
     ],
     "transliteration": "jeungmyeong",
     "morphology": {
@@ -14,7 +15,7 @@
         "participle": "증명하는"
       },
       "adjective": null,
-      "agent": "증명자",
+      "agent": "증명인",
       "negation": "미증명",
       "compounds": {
         "attestation_committee": "증명 위원회"
@@ -44,7 +45,49 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "In Ethereum Proof-of-Stake consensus, this is strictly translated as '증명'."
+    "notes": "Use 검증자 투표 for attestation if proof/증명 is in the same passage; otherwise use 증명. Attester is 증명인 (never 증명자, prover)."
+  },
+  "attester": {
+    "term": "증명인",
+    "aliases": [
+      "어테스터"
+    ],
+    "transliteration": "jeungmyeongin",
+    "morphology": {
+      "noun": {
+        "singular": "증명인"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "증명인",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "증명인은",
+        "example": "이더리움 지분증명에서 증명인은 매 에포크마다 체인 헤드와 체크포인트에 대한 투표에 서명하고 전파합니다."
+      },
+      "heading": {
+        "term": "증명인"
+      },
+      "tag": {
+        "term": "증명인"
+      },
+      "ui": {
+        "term": "증명인"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": "Always use 증명인 for attester; never use 증명자 (which means prover)."
   },
   "bridge": {
     "term": "브릿지",

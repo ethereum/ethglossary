@@ -42,7 +42,49 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "In Ethereum consensus contexts, the katakana 'アテステーション' is the established standard."
+    "notes": "Always use アテステーション for attestation; never 証明 (cryptographic proof). Attester is アテスター (never プルーバー, prover)."
+  },
+  "attester": {
+    "term": "アテスター",
+    "aliases": [
+      "アテスタ"
+    ],
+    "transliteration": "atesutā",
+    "morphology": {
+      "noun": {
+        "singular": "アテスター"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "アテスター",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "アテスター",
+        "example": "アテスターは、各エポックでチェーンのヘッドとチェックポイントに対する投票に署名し、ブロードキャストします。"
+      },
+      "heading": {
+        "term": "アテスター"
+      },
+      "tag": {
+        "term": "アテスター"
+      },
+      "ui": {
+        "term": "アテスター"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "ブリッジ",

@@ -50,6 +50,55 @@
     "confidence": "high",
     "notes": null
   },
+  "attester": {
+    "term": "poświadczający",
+    "aliases": [
+      "atestator",
+      "atestujący"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "poświadczający"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "poświadczający",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "poświadczającego",
+        "example": "W każdej epoce poświadczający podpisuje i rozgłasza swój głos na temat szczytu łańcucha."
+      },
+      "heading": {
+        "term": "Poświadczający"
+      },
+      "tag": {
+        "term": "poświadczający"
+      },
+      "ui": {
+        "term": "Poświadczający"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "poświadczający",
+      "two": "poświadczający",
+      "few": "poświadczający",
+      "many": "poświadczających",
+      "other": "poświadczających"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
+  },
   "bridge": {
     "term": "most",
     "aliases": [],

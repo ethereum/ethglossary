@@ -47,6 +47,48 @@
     "confidence": "high",
     "notes": null
   },
+  "attester": {
+    "term": "người chứng thực",
+    "aliases": [
+      "trình chứng thực"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "người chứng thực"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "người chứng thực",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "người chứng thực",
+        "example": "Mỗi epoch, người chứng thực sẽ ký và phát sóng phiếu bầu của mình về khối đầu chuỗi."
+      },
+      "heading": {
+        "term": "Người chứng thực"
+      },
+      "tag": {
+        "term": "người chứng thực"
+      },
+      "ui": {
+        "term": "Người chứng thực"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
+  },
   "bridge": {
     "term": "cầu nối",
     "aliases": [

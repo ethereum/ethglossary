@@ -51,6 +51,52 @@
     "confidence": "high",
     "notes": null
   },
+  "attester": {
+    "term": "atestador",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "atestador"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "atestador",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "atestador",
+        "example": "Como atestador, o validador deve assinar e transmitir seu voto sobre o bloco principal da cadeia a cada época."
+      },
+      "heading": {
+        "term": "Atestador"
+      },
+      "tag": {
+        "term": "atestador"
+      },
+      "ui": {
+        "term": "Atestador"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "atestador",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "atestadores"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
+  },
   "bridge": {
     "term": "ponte",
     "aliases": [

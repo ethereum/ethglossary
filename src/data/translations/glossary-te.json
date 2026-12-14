@@ -9,9 +9,12 @@
       "noun": {
         "singular": "ధృవీకరణ"
       },
-      "verb": null,
+      "verb": {
+        "infinitive": "ధృవీకరించు",
+        "participle": null
+      },
       "adjective": null,
-      "agent": "ధృవీకరించేవాడు",
+      "agent": "అటెస్టర్",
       "negation": "ధృవీకరణ లేని",
       "compounds": {
         "attestation_reward": "ధృవీకరణ బహుమతి"
@@ -48,6 +51,55 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Used in PoS consensus to denote a validator's vote."
+  },
+  "attester": {
+    "term": "అటెస్టర్",
+    "aliases": [
+      "ధృవీకరించే వ్యక్తి",
+      "ధృవీకరించేవాడు"
+    ],
+    "transliteration": "atesṭar",
+    "morphology": {
+      "noun": {
+        "singular": "అటెస్టర్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "అటెస్టర్",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "అటెస్టర్",
+        "example": "ప్రూఫ్-ఆఫ్-స్టేక్ ఎథీరియంలో, ఒక అటెస్టర్ ప్రతి ఎపోచ్‌లో చైన్ హెడ్ మరియు చెక్‌పాయింట్‌లపై తన ఓటును ప్రసారం చేస్తాడు."
+      },
+      "heading": {
+        "term": "అటెస్టర్"
+      },
+      "tag": {
+        "term": "అటెస్టర్"
+      },
+      "ui": {
+        "term": "అటెస్టర్"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "అటెస్టర్",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "అటెస్టర్లు"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "వారధి",
