@@ -196,6 +196,8 @@ Lowercase, hyphen-free, no-affix base form used for surface-form matching. Examp
 
 `forms.plural` and `forms.adjective` are indexed as surface forms too. An adjective match is answered by `/filter` as its own row, `english` = the adjective and `translation` = that language's `morphology.adjective`, so `composable` reaches a translation prompt as `componible`, never as the noun `composabilidad`. An optional `morphology.adjective_note` is appended to that row's note. Set it when an adjective is folded into its noun entry, and fill `morphology.adjective` in all 24 translation files; a language without one falls back to the noun. The other `forms` keys (`gerund`, `nominalization`, `agent`, `verb_base`) are not indexed.
 
+`forms.plural` is optional for regular plurals: `concept` and `cryptographic-primitive` entries (except `proper` and `uppercase` casing) get one derived at load (`validator` -> `validators`, `treasury` -> `treasuries`), so set `forms.plural` only where the derived form is wrong or missing. The rules, the exclusions and the acronym list are in `src/lib/glossary-data.ts`; the reasoning is "Plural fallback" in `docs/design-decisions.md`.
+
 ## JSON Schema (`src/data/glossary-schema.json`)
 
 The schema is **aspirational** and does not match the bundled data exactly. Key differences:

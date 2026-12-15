@@ -15134,56 +15134,6 @@
     "confidence": "high",
     "notes": "Proper nouns of Ethereum releases generally remain untranslated."
   },
-  "public goods": {
-    "term": "biens publics",
-    "aliases": [
-      "bien public"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "bien public"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "public_goods_funding": "financement des biens publics"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "biens publics",
-        "example": "Gitcoin soutient activement le financement des biens publics sur Ethereum."
-      },
-      "heading": {
-        "term": "Biens Publics"
-      },
-      "tag": {
-        "term": "Biens publics"
-      },
-      "ui": {
-        "term": "Biens publics"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "bien public",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "biens publics"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -23593,57 +23543,6 @@
     "confidence": "high",
     "notes": "Translated as 'retrait garanti' or 'retrait inconditionnel' to emphasize the user's protocol-ensured rights, rather than the aggressive connotation of 'forcé'."
   },
-  "rollups": {
-    "term": "rollup",
-    "aliases": [
-      "rollups"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "rollup"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "optimistic-rollup": "rollup optimiste",
-        "zk-rollup": "rollup ZK"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "rollups",
-        "example": "Les rollups exécutent les transactions en dehors de la chaîne principale mais y publient les données de transaction."
-      },
-      "heading": {
-        "term": "Rollups"
-      },
-      "tag": {
-        "term": "Rollup"
-      },
-      "ui": {
-        "term": "Réseaux Rollup"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "rollup",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "rollups"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "English loanword strictly adopted in French crypto ecosystems. 'Cumul' is generally rejected."
-  },
   "settlement": {
     "term": "règlement",
     "aliases": [
@@ -23697,54 +23596,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Uses standard financial term 'règlement' which directly implies finality and settlement of state/funds, avoiding 'paiement'."
-  },
-  "state channels": {
-    "term": "canal d'état",
-    "aliases": [
-      "canaux d'état"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "canal d'état"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "canaux d'état",
-        "example": "Les canaux d'état permettent à deux parties de réaliser de multiples transactions en dehors de la chaîne avant de soumettre l'état final."
-      },
-      "heading": {
-        "term": "Canaux d'État"
-      },
-      "tag": {
-        "term": "Canal d'État"
-      },
-      "ui": {
-        "term": "Ouvrir un canal d'état"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "canal d'état",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "canaux d'état"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "débit",

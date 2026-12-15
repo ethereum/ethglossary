@@ -15253,54 +15253,6 @@
     "confidence": "high",
     "notes": "Jako název první fáze Etherea se v češtině obvykle nepřekládá a používá se anglický originál."
   },
-  "public goods": {
-    "term": "veřejné statky",
-    "aliases": [
-      "veřejné dobro"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "veřejný statek"
-      },
-      "verb": null,
-      "adjective": "veřejný",
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "veřejných statků",
-        "example": "Financování veřejných statků je klíčové pro dlouhodobou udržitelnost ekosystému."
-      },
-      "heading": {
-        "term": "Veřejné statky"
-      },
-      "tag": {
-        "term": "Veřejné statky"
-      },
-      "ui": {
-        "term": "Veřejné statky"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "veřejný statek",
-      "two": "veřejné statky",
-      "few": "veřejné statky",
-      "many": "veřejných statků",
-      "other": "veřejných statků"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -18010,7 +17962,9 @@
   },
   "public good": {
     "term": "veřejný statek",
-    "aliases": [],
+    "aliases": [
+      "veřejné dobro"
+    ],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -23805,54 +23759,6 @@
     "confidence": "high",
     "notes": "Implies a protocol-level user right."
   },
-  "rollups": {
-    "term": "rollupy",
-    "aliases": [
-      "rollup"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "rollup"
-      },
-      "verb": null,
-      "adjective": "rollupový",
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "rollupy",
-        "example": "Rollupy zpracovávají transakce mimo hlavní řetězec a následně je hromadně zapisují na Ethereum."
-      },
-      "heading": {
-        "term": "Rollupy"
-      },
-      "tag": {
-        "term": "rollupy"
-      },
-      "ui": {
-        "term": "Rollupy"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "rollup",
-      "two": "rollupy",
-      "few": "rollupy",
-      "many": "rollupů",
-      "other": "rollupům"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Kept as a loanword in Czech, inflected according to regular masculine inanimate declensions (like 'hrad')."
-  },
   "settlement": {
     "term": "vypořádání",
     "aliases": [
@@ -23903,54 +23809,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Conveys cryptographic and financial finality accurately."
-  },
-  "state channels": {
-    "term": "stavové kanály",
-    "aliases": [
-      "stavový kanál"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "stavový kanál"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "stavové kanály",
-        "example": "Stavové kanály umožňují účastníkům provádět více transakcí offchain a na hlavní síť odeslat pouze finální stav."
-      },
-      "heading": {
-        "term": "Stavové kanály"
-      },
-      "tag": {
-        "term": "stavové kanály"
-      },
-      "ui": {
-        "term": "Stavové kanály"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "stavový kanál",
-      "two": "stavové kanály",
-      "few": "stavové kanály",
-      "many": "stavových kanálů",
-      "other": "stavovým kanálům"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "propustnost",

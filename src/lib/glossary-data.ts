@@ -142,6 +142,175 @@ for (const [key, entry] of Object.entries(confirmedTerms)) {
   if (entry.id) surfaceFormIndex.set(entry.id.toLowerCase(), key)
 }
 
+/*
+ * Plural fallback. Only a handful of entries carry forms.plural, so without
+ * this "validators" or "full nodes" match nothing in /filter. A regular
+ * English plural of the last word is derived for countable roles and added
+ * only where the index has no such key yet: an explicit plural, alias, avoid
+ * form, id or another entry's form always wins. Rules and the reasoning
+ * behind each exclusion: docs/design-decisions.md "Plural fallback".
+ */
+const PLURAL_ROLES = new Set<GlossaryTerm["term_role"]>(["concept", "cryptographic-primitive"])
+
+/**
+ * Last words whose regular plural is wrong, or that NO_PLURAL would skip. A
+ * list replaces the regular form.
+ */
+const IRREGULAR_PLURALS = new Map([
+  ["epoch", ["epochs"]],
+  ["mechanism", ["mechanisms"]],
+  ["witness", ["witnesses"]],
+])
+
+/**
+ * Last words that take no plural: gerunds, participles, adjectives, mass
+ * nouns, and the ether denominations, whose plural is the singular.
+ */
+const NO_PLURAL = /(ing|[^e]ed|ness|ity|ism|ics|able|less|ic|safe|graphy|data|space)$|^(wei|gwei|finney|szabo)$/
+
+/** Derived plurals whose usual meaning in prose is not the entry's. */
+const EXCLUDED_PLURALS = new Set([
+  "requires", // the English verb, not Solidity's require()
+  "asserts", // the English verb, not Solidity's assert()
+  "states", // "the spec states", not chain state
+  "tips", // advice, not the priority fee
+  "claims", // assertions, not an airdrop claim
+  "slashes", // the punctuation mark
+  "ethers", // ethers.js; ether is a mass noun
+  "difficulties", // "technical difficulties", not mining difficulty
+  "discoveries", // findings, not node discovery
+  "builders", // developers ("web3 builders"), not PBS block builders
+  "libraries", // code libraries in general, not Solidity's library
+  "messages", // chat or signed messages, not EVM internal messages
+  "stakes", // "high stakes", not a validator's stake
+  "strategies", // plans in general ("sync strategies"), not vault strategies
+  "solvers", // SMT solvers, not intent solvers
+  "delegates", // mostly the verb outside governance
+  "stakers", // the staker alias sits on stake, so this would hint the noun "stake"
+])
+
+/**
+ * Acronym plurals, matched in one of these exact spellings only: "TEEs" is
+ * the entry, "tees" is not. The singular must already resolve to an entry.
+ */
+const ACRONYM_PLURALS: Record<string, string[]> = {
+  ABI: ["ABIs"],
+  AMM: ["AMMs"],
+  API: ["APIs"],
+  ASIC: ["ASICs"],
+  CRQC: ["CRQCs"],
+  DAG: ["DAGs"],
+  DAO: ["DAOs"],
+  DEX: ["DEXs", "DEXes"],
+  DID: ["DIDs"],
+  EIP: ["EIPs"],
+  EOA: ["EOAs"],
+  ERC: ["ERCs"],
+  EVM: ["EVMs"],
+  IDE: ["IDEs"],
+  L1: ["L1s"],
+  L2: ["L2s"],
+  LST: ["LSTs"],
+  NFT: ["NFTs"],
+  SBT: ["SBTs"],
+  SNARK: ["SNARKs"],
+  STARK: ["STARKs"],
+  TEE: ["TEEs"],
+  UserOperation: ["UserOperations"],
+  UTXO: ["UTXOs"],
+  "ZK-SNARK": ["ZK-SNARKs", "zk-SNARKs"],
+  "ZK-STARK": ["ZK-STARKs", "zk-STARKs"],
+  zkEVM: ["zkEVMs"],
+  ZKP: ["ZKPs"],
+  zkVM: ["zkVMs"],
+}
+const ACRONYM_ROLES = new Set<GlossaryTerm["term_role"]>(["concept", "ticker-or-standard"])
+
+const HEAD_INITIAL = /^(of|for|to|in|on|as|by|with|per|and|or|the|a|an)$/i
+
+/**
+ * Regular English plurals of one surface form, lowercased, or none when the
+ * form should not be pluralized. Only the last word inflects, so a phrase
+ * whose head comes first ("proof of stake") is skipped.
+ */
+export function derivePlurals(form: string): string[] {
+  if (!/^[A-Za-z][A-Za-z' -]*[A-Za-z]$/.test(form)) return []
+  const words = form.split(/[ -]/)
+  if (words.slice(1).some((w) => HEAD_INITIAL.test(w))) return []
+  const last = words[words.length - 1]
+  if (/[A-Z]/.test(last.slice(1))) return []
+  const word = last.toLowerCase()
+  const prefix = form.slice(0, form.length - last.length).toLowerCase()
+  const irregular = IRREGULAR_PLURALS.get(word)
+  if (irregular) return irregular.map((p) => prefix + p)
+  if (word.length < 3 || (word.endsWith("s") && !word.endsWith("ss")) || NO_PLURAL.test(word)) return []
+  const plural = /[^aeiou]y$/.test(word) ? `${word.slice(0, -1)}ies` : /(ss|x|z|ch|sh)$/.test(word) ? `${word}es` : `${word}s`
+  return [prefix + plural]
+}
+
+const lastWord = (form: string) => form.split(/[ -]/).pop() ?? ""
+
+/**
+ * Add the regular derived plurals of `terms` to `index` (lowercase surface
+ * form -> entry key) without displacing any key already there. Returns what
+ * was added.
+ */
+export function addDerivedPlurals(
+  terms: Record<string, GlossaryTerm>,
+  index: Map<string, string>
+): Map<string, string> {
+  const added = new Map<string, string>()
+  for (const [key, entry] of Object.entries(terms)) {
+    // Proper names (Poseidon, Danksharding) take no plural.
+    if (!PLURAL_ROLES.has(entry.term_role) || entry.casing === "proper" || entry.casing === "uppercase") continue
+    // An explicit forms.plural replaces the derived plural of the term and base.
+    const sources = [
+      ...(entry.forms?.plural ? [] : [entry.term, entry.forms?.base]),
+      ...(entry.aliases ?? []).map((a) => (typeof a === "string" ? a : a.status === "deprecated" ? "" : a.term)),
+    ].filter((s): s is string => !!s)
+    // forms.base is stored lowercase, so "defi" must not slip past the rule that skips "DeFi".
+    const acronyms = new Set(sources.filter((s) => /[A-Z]/.test(lastWord(s).slice(1))).map((s) => s.toLowerCase()))
+    for (const source of new Set(sources)) {
+      if (acronyms.has(source.toLowerCase())) continue
+      // A form shared with another entry belongs to that entry, and so does its plural.
+      if (index.get(source.toLowerCase()) !== key) continue
+      for (const plural of derivePlurals(source)) {
+        if (index.has(plural) || EXCLUDED_PLURALS.has(plural)) continue
+        index.set(plural, key)
+        added.set(plural, key)
+      }
+    }
+  }
+  return added
+}
+
+/** Derived plural (lowercase) -> entry key. Kept for tests and debugging. */
+const derivedPlurals = addDerivedPlurals(confirmedTerms, surfaceFormIndex)
+
+/** Lowercase key -> the only spellings /filter accepts for it. */
+const caseSensitiveForms = new Map<string, string[]>()
+
+for (const [singular, plurals] of Object.entries(ACRONYM_PLURALS)) {
+  const key = surfaceFormIndex.get(singular.toLowerCase())
+  if (!key || !ACRONYM_ROLES.has(confirmedTerms[key].term_role)) {
+    throw new Error(`acronym plural ${plurals[0]} needs ${singular} to resolve to a concept or ticker-or-standard entry`)
+  }
+  for (const plural of plurals) {
+    const lower = plural.toLowerCase()
+    if (derivedPlurals.get(lower) === key && caseSensitiveForms.has(lower)) {
+      caseSensitiveForms.get(lower)!.push(plural)
+      continue
+    }
+    // Taken by another form, the key would match in any case; refuse rather than lose the case check.
+    if (surfaceFormIndex.has(lower)) {
+      throw new Error(`acronym plural ${plural} is already the surface form of ${surfaceFormIndex.get(lower)}`)
+    }
+    surfaceFormIndex.set(lower, key)
+    derivedPlurals.set(lower, key)
+    caseSensitiveForms.set(lower, [plural])
+  }
+}
+
 // Build regex pattern for content matching (longest first)
 const allForms = Array.from(surfaceFormIndex.keys())
 allForms.sort((a, b) => b.length - a.length)
@@ -216,7 +385,11 @@ export function getTermById(id: string): GlossaryTerm | undefined {
  * deleted entry's URLs and API paths resolving. Consulted only on a miss, and
  * deliberately not part of the surface-form index, so /filter never sees it.
  */
-export const RETIRED_IDS = new Map<string, string>([["web-3-0", "web3"]])
+export const RETIRED_IDS = new Map<string, string>([
+  ["web-3-0", "web3"],
+  ["public-goods", "public-good"],
+  ["state-channels", "state-channel"],
+])
 
 for (const [from, to] of RETIRED_IDS) {
   if (!surfaceFormIndex.has(to)) throw new Error(`retired id ${from} points at missing id ${to}`)
@@ -239,6 +412,14 @@ export function getSurfaceFormIndex(): Map<string, string> {
 
 export function getMatchPattern(): RegExp {
   return matchPattern
+}
+
+export function getDerivedPlurals(): ReadonlyMap<string, string> {
+  return derivedPlurals
+}
+
+export function getCaseSensitiveForms(): ReadonlyMap<string, readonly string[]> {
+  return caseSensitiveForms
 }
 
 export async function loadTranslations(

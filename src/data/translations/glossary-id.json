@@ -6404,7 +6404,9 @@
     "term": "kanal status",
     "aliases": [
       "saluran status",
-      "state channel"
+      "state channel",
+      "kanal state",
+      "saluran state"
     ],
     "transliteration": null,
     "morphology": {
@@ -13470,48 +13472,6 @@
     "confidence": "high",
     "notes": "Network upgrade names are treated as proper nouns and generally remain untranslated."
   },
-  "public goods": {
-    "term": "barang publik",
-    "aliases": [
-      "fasilitas publik"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "barang publik"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": "bukan barang publik",
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "barang publik",
-        "example": "Pendanaan barang publik sangat penting untuk menjaga keberlanjutan ekosistem Ethereum."
-      },
-      "heading": {
-        "term": "Barang Publik"
-      },
-      "tag": {
-        "term": "barang-publik"
-      },
-      "ui": {
-        "term": "Barang Publik"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -15867,7 +15827,8 @@
   "public good": {
     "term": "barang publik",
     "aliases": [
-      "kepentingan umum"
+      "kepentingan umum",
+      "fasilitas publik"
     ],
     "transliteration": null,
     "morphology": {
@@ -20929,48 +20890,6 @@
     "confidence": "high",
     "notes": "Translated as 'penarikan sepihak' (unilateral withdrawal) to sound like a protocol guarantee and user right rather than an aggressive or hostile act."
   },
-  "rollups": {
-    "term": "rollup",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "rollup"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": "bukan rollup",
-      "compounds": {
-        "optimistic-rollup": "rollup optimistik"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "rollup",
-        "example": "Peningkatan onchain ini dirancang khusus untuk mengurangi biaya transaksi pada rollup."
-      },
-      "heading": {
-        "term": "Rollup"
-      },
-      "tag": {
-        "term": "Rollup"
-      },
-      "ui": {
-        "term": "Jaringan Rollup"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Usually kept as 'rollup' without English plural 's' according to Indonesian grammar rules."
-  },
   "settlement": {
     "term": "penyelesaian",
     "aliases": [
@@ -21018,49 +20937,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Refers to finality and state resolution rather than a simple financial payment."
-  },
-  "state channels": {
-    "term": "kanal state",
-    "aliases": [
-      "kanal status",
-      "saluran state"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "kanal state"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": "bukan kanal state",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "kanal state",
-        "example": "Peserta dapat bertransaksi ribuan kali secara offchain menggunakan kanal state, lalu hanya mempublikasikan hasil akhirnya saja."
-      },
-      "heading": {
-        "term": "Kanal State"
-      },
-      "tag": {
-        "term": "Kanal State"
-      },
-      "ui": {
-        "term": "Buka Kanal State"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "medium",
-    "notes": "The word 'state' is frequently retained in Indonesian Ethereum terminology to preserve exact technical meaning, paired with 'kanal' for channels."
   },
   "throughput": {
     "term": "laju pemrosesan",

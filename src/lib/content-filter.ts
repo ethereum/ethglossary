@@ -6,6 +6,7 @@
  */
 
 import {
+  getCaseSensitiveForms,
   getSurfaceFormIndex,
   getMatchPattern,
   getTerms,
@@ -216,6 +217,7 @@ export function extractSourceText(
 function findMatches(text: string, latinSpans: Span[]): Map<string, MatchInfo> {
   const index = getSurfaceFormIndex()
   const pattern = getMatchPattern()
+  const caseSensitive = getCaseSensitiveForms()
   const matches = new Map<string, MatchInfo>()
 
   pattern.lastIndex = 0
@@ -227,6 +229,8 @@ function findMatches(text: string, latinSpans: Span[]): Map<string, MatchInfo> {
     if (latinSpans.some(([s, e]) => s < end && start < e && !(start <= s && e <= end))) continue
 
     const surfaceForm = match[1].toLowerCase()
+    const exact = caseSensitive.get(surfaceForm)
+    if (exact && !exact.includes(match[1])) continue
     const entryId = index.get(surfaceForm)
 
     if (entryId) {

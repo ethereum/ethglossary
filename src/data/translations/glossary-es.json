@@ -3267,7 +3267,8 @@
   "rollup": {
     "term": "rollup",
     "aliases": [
-      "paquete acumulativo"
+      "paquete acumulativo",
+      "paquetes de transacciones"
     ],
     "transliteration": null,
     "morphology": {
@@ -15057,54 +15058,6 @@
     "confidence": "high",
     "notes": "Although technically translatable to 'Frontera', the English term 'Frontier' is widely used un-translated when referring to the historical Ethereum upgrade."
   },
-  "public goods": {
-    "term": "bienes públicos",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "bien público"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "public-goods-funding": "financiamiento de bienes públicos"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "bienes públicos",
-        "example": "El ecosistema dedica recursos significativos al desarrollo de bienes públicos de código abierto."
-      },
-      "heading": {
-        "term": "Bienes Públicos"
-      },
-      "tag": {
-        "term": "Bienes Públicos"
-      },
-      "ui": {
-        "term": "Bienes Públicos"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "bien público",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "bienes públicos"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -23503,54 +23456,6 @@
     "confidence": "high",
     "notes": "En Hispanoamérica se usa 'retiro' en lugar del término español peninsular 'retirada'."
   },
-  "rollups": {
-    "term": "rollup",
-    "aliases": [
-      "paquetes de transacciones"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "rollup"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "rollups",
-        "example": "Los rollups ejecutan transacciones offchain y agrupan los resultados en un solo lote que se publica en la red principal de Ethereum."
-      },
-      "heading": {
-        "term": "Rollups"
-      },
-      "tag": {
-        "term": "Rollup"
-      },
-      "ui": {
-        "term": "Rollups"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "rollup",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "rollups"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Se deja el préstamo 'rollup' (plural 'rollups') por ser el estándar inamovible en la comunidad hispana, rara vez se traduce como 'paquetes'."
-  },
   "settlement": {
     "term": "liquidación",
     "aliases": [],
@@ -23596,54 +23501,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Se utiliza 'liquidación' en el sentido financiero y de protocolos de L2 como la consolidación y firmeza definitiva del estado."
-  },
-  "state channels": {
-    "term": "canales de estado",
-    "aliases": [
-      "canal de estado"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "canal de estado"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "canales de estado",
-        "example": "Los canales de estado permiten que los usuarios realicen cientos de transacciones instantáneas offchain antes de registrar el saldo final en Ethereum."
-      },
-      "heading": {
-        "term": "Canales de Estado"
-      },
-      "tag": {
-        "term": "CanalesEstado"
-      },
-      "ui": {
-        "term": "Canales de estado"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "canal de estado",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "canales de estado"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "capacidad de procesamiento",

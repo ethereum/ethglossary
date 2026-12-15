@@ -13686,49 +13686,6 @@
     "confidence": "medium",
     "notes": "Proper names of Ethereum phases are often kept as English 'Frontier' in community discussions, but translated per script_rule."
   },
-  "public goods": {
-    "term": "hàng hóa công cộng",
-    "aliases": [
-      "hàng hóa công",
-      "tài sản công cộng"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "hàng hóa công cộng"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "hàng hóa công cộng",
-        "example": "Phần mềm mã nguồn mở là một ví dụ điển hình về hàng hóa công cộng trên Ethereum."
-      },
-      "heading": {
-        "term": "Hàng Hóa Công Cộng"
-      },
-      "tag": {
-        "term": "hang-hoa-cong-cong"
-      },
-      "ui": {
-        "term": "Hàng hóa công cộng"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -16123,7 +16080,9 @@
     "term": "hàng hóa công cộng",
     "aliases": [
       "lợi ích công cộng",
-      "tiện ích công cộng"
+      "tiện ích công cộng",
+      "hàng hóa công",
+      "tài sản công cộng"
     ],
     "transliteration": null,
     "morphology": {
@@ -21275,51 +21234,6 @@
     "confidence": "high",
     "notes": "Conveys a protocol-level mechanism allowing users to enforce a withdrawal on-chain."
   },
-  "rollups": {
-    "term": "bản cuộn",
-    "aliases": [
-      "rollup"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "bản cuộn"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "optimistic_rollup": "bản cuộn lạc quan",
-        "zk_rollup": "bản cuộn zk"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "bản cuộn",
-        "example": "Các bản cuộn xử lý giao dịch ngoài chuỗi để giảm tải cho mạng chính Ethereum."
-      },
-      "heading": {
-        "term": "Bản Cuộn"
-      },
-      "tag": {
-        "term": "Bản Cuộn"
-      },
-      "ui": {
-        "term": "Bản Cuộn"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Commonly translated as 'bản cuộn', though the loanword 'rollup' is also highly prevalent in the Vietnamese community."
-  },
   "settlement": {
     "term": "quyết toán",
     "aliases": [
@@ -21366,46 +21280,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Uses 'quyết toán' to accurately convey the finality of computing and state changes, rather than a mere financial payment."
-  },
-  "state channels": {
-    "term": "kênh trạng thái",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "kênh trạng thái"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "kênh trạng thái",
-        "example": "Kênh trạng thái cho phép người dùng thực hiện vô số giao dịch với nhau một cách tức thì và miễn phí."
-      },
-      "heading": {
-        "term": "Kênh Trạng Thái"
-      },
-      "tag": {
-        "term": "Kênh Trạng Thái"
-      },
-      "ui": {
-        "term": "Kênh Trạng Thái"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "thông lượng",

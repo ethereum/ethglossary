@@ -7210,7 +7210,8 @@
   "state channel": {
     "term": "स्टेट चॅनेल",
     "aliases": [
-      "स्थिती वाहिनी"
+      "स्थिती वाहिनी",
+      "स्थिती वाहिन्या"
     ],
     "transliteration": "Sṭeṭ Cĕnel",
     "morphology": {
@@ -15063,54 +15064,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Used as a proper noun referring to the specific Ethereum network upgrade."
-  },
-  "public goods": {
-    "term": "सार्वजनिक वस्तू",
-    "aliases": [
-      "सार्वजनिक हित"
-    ],
-    "transliteration": "sārvajanik vastū",
-    "morphology": {
-      "noun": {
-        "singular": "सार्वजनिक वस्तू"
-      },
-      "verb": null,
-      "adjective": "सार्वजनिक",
-      "agent": null,
-      "negation": "खाजगी वस्तू",
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "सार्वजनिक वस्तू",
-        "example": "इथेरियम इकोसिस्टम सार्वजनिक वस्तूंना निधी पुरवण्यासाठी कटिबद्ध आहे."
-      },
-      "heading": {
-        "term": "सार्वजनिक वस्तू"
-      },
-      "tag": {
-        "term": "सार्वजनिक वस्तू"
-      },
-      "ui": {
-        "term": "सार्वजनिक वस्तू"
-      }
-    },
-    "grammar": {
-      "gender": "feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "सार्वजनिक वस्तू",
-      "two": "सार्वजनिक वस्तू",
-      "few": "सार्वजनिक वस्तू",
-      "many": "सार्वजनिक वस्तू",
-      "other": "सार्वजनिक वस्तू"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Economic term describing goods that are non-excludable and non-rivalrous."
   },
   "tx": {
     "term": "TX",
@@ -23470,54 +23423,6 @@
     "confidence": "high",
     "notes": "Translated to sound like a protocol right rather than an aggressive act."
   },
-  "rollups": {
-    "term": "रोलअप्स",
-    "aliases": [
-      "रोलअप"
-    ],
-    "transliteration": "roḷaps",
-    "morphology": {
-      "noun": {
-        "singular": "रोलअप"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "रोलअप्स",
-        "example": "रोलअप्स इथेरियमची प्रक्रिया क्षमता वाढवण्यास मदत करतात."
-      },
-      "heading": {
-        "term": "रोलअप्स"
-      },
-      "tag": {
-        "term": "रोलअप्स"
-      },
-      "ui": {
-        "term": "रोलअप्स"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "रोलअप",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "रोलअप्स"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "settlement": {
     "term": "अंतिम पूर्तता",
     "aliases": [
@@ -23566,55 +23471,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Translated to convey the finality meaning in an L2 context."
-  },
-  "state channels": {
-    "term": "स्टेट चॅनेल्स",
-    "aliases": [
-      "स्थिती वाहिन्या",
-      "स्टेट चॅनेल"
-    ],
-    "transliteration": "sṭeṭ cyānels",
-    "morphology": {
-      "noun": {
-        "singular": "स्टेट चॅनेल"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "स्टेट चॅनेल्स",
-        "example": "स्टेट चॅनेल्स वापरकर्त्यांना सुरक्षितपणे ऑफचेन व्यवहार करण्याची परवानगी देतात."
-      },
-      "heading": {
-        "term": "स्टेट चॅनेल्स"
-      },
-      "tag": {
-        "term": "स्टेट चॅनेल्स"
-      },
-      "ui": {
-        "term": "स्टेट चॅनेल्स"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "स्टेट चॅनेल",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "स्टेट चॅनेल्स"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "प्रक्रिया क्षमता",

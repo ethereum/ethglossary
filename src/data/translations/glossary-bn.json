@@ -14521,49 +14521,6 @@
     "confidence": "high",
     "notes": "Proper noun, name of the initial Ethereum release."
   },
-  "public goods": {
-    "term": "সর্বজনীন সম্পদ",
-    "aliases": [
-      "পাবলিক গুডস",
-      "জনস্বার্থ সামগ্রী"
-    ],
-    "transliteration": "sorbojonin sompod",
-    "morphology": {
-      "noun": {
-        "singular": "সর্বজনীন সম্পদ"
-      },
-      "verb": null,
-      "adjective": "সর্বজনীন",
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "সর্বজনীন সম্পদ",
-        "example": "ওপেন সোর্স সফটওয়্যার হলো একটি গুরুত্বপূর্ণ সর্বজনীন সম্পদ।"
-      },
-      "heading": {
-        "term": "সর্বজনীন সম্পদ"
-      },
-      "tag": {
-        "term": "সর্বজনীন সম্পদ"
-      },
-      "ui": {
-        "term": "সর্বজনীন সম্পদ"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -17091,7 +17048,10 @@
   "public good": {
     "term": "জনকল্যাণ",
     "aliases": [
-      "পাবলিক গুড"
+      "পাবলিক গুড",
+      "সর্বজনীন সম্পদ",
+      "পাবলিক গুডস",
+      "জনস্বার্থ সামগ্রী"
     ],
     "transliteration": "jonokollan",
     "morphology": {
@@ -22424,52 +22384,6 @@
     "confidence": "high",
     "notes": "Conveys protocol right rather than an aggressive act, standard financial terminology in Bengali."
   },
-  "rollups": {
-    "term": "রোলআপ",
-    "aliases": [],
-    "transliteration": "rolāp",
-    "morphology": {
-      "noun": {
-        "singular": "রোলআপ"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "রোলআপগুলো",
-        "example": "ট্রানজ্যাকশন ফি কমাতে এবং স্কেলিং উন্নত করতে রোলআপগুলো দারুণ কাজ করে।"
-      },
-      "heading": {
-        "term": "রোলআপ"
-      },
-      "tag": {
-        "term": "রোলআপ"
-      },
-      "ui": {
-        "term": "রোলআপ"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "রোলআপ",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "রোলআপগুলো"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "settlement": {
     "term": "নিষ্পত্তি",
     "aliases": [
@@ -22517,52 +22431,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Specifically chosen to reflect finality instead of mere payment."
-  },
-  "state channels": {
-    "term": "স্টেট চ্যানেল",
-    "aliases": [],
-    "transliteration": "sṭeṭ cyānel",
-    "morphology": {
-      "noun": {
-        "singular": "স্টেট চ্যানেল"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "স্টেট চ্যানেল",
-        "example": "বারবার অনচেইন ফি এড়াতে স্টেট চ্যানেল ব্যবহার করে অফচেইন লেনদেন করা যায়।"
-      },
-      "heading": {
-        "term": "স্টেট চ্যানেল"
-      },
-      "tag": {
-        "term": "স্টেট চ্যানেল"
-      },
-      "ui": {
-        "term": "স্টেট চ্যানেল"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "স্টেট চ্যানেল",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "স্টেট চ্যানেলগুলো"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "থ্রুপুট",

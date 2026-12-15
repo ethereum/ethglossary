@@ -3239,7 +3239,8 @@
   "rollup": {
     "term": "rollup",
     "aliases": [
-      "mjumuisho"
+      "mjumuisho",
+      "mikusanyiko"
     ],
     "transliteration": null,
     "morphology": {
@@ -7144,7 +7145,8 @@
   "state channel": {
     "term": "chaneli ya hali",
     "aliases": [
-      "njia ya hali"
+      "njia ya hali",
+      "njia za hali"
     ],
     "transliteration": null,
     "morphology": {
@@ -15007,55 +15009,6 @@
     "confidence": "medium",
     "notes": "Translated literally as required, although in technical Ethereum contexts the English name 'Frontier' is often preserved."
   },
-  "public goods": {
-    "term": "bidhaa za umma",
-    "aliases": [
-      "huduma za umma",
-      "mali za umma"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "bidhaa ya umma"
-      },
-      "verb": null,
-      "adjective": "ya umma",
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "bidhaa za umma",
-        "example": "Ethereum inasaidia ufadhili wa bidhaa za umma ili kuendeleza mfumo ikolojia wazi."
-      },
-      "heading": {
-        "term": "Bidhaa za Umma"
-      },
-      "tag": {
-        "term": "bidhaa-za-umma"
-      },
-      "ui": {
-        "term": "Bidhaa za Umma"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "bidhaa ya umma",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "bidhaa za umma"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -17669,7 +17622,9 @@
     "aliases": [
       "mali ya umma",
       "manufaa ya umma",
-      "huduma ya umma"
+      "huduma ya umma",
+      "huduma za umma",
+      "mali za umma"
     ],
     "transliteration": null,
     "morphology": {
@@ -23391,54 +23346,6 @@
     "confidence": "high",
     "notes": "Uses 'lazima' (mandatory/compulsory) to denote a fundamental protocol right, rather than a hostile action."
   },
-  "rollups": {
-    "term": "mikusanyiko",
-    "aliases": [
-      "rollups"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "mkusanyiko"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "mikusanyiko",
-        "example": "Mikusanyiko inachakata miamala nje ya mnyororo mkuu ili kuongeza kasi."
-      },
-      "heading": {
-        "term": "Mikusanyiko"
-      },
-      "tag": {
-        "term": "mikusanyiko"
-      },
-      "ui": {
-        "term": "Mikusanyiko"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "mkusanyiko",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "mikusanyiko"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Direct translation 'mikusanyiko' (collections/gatherings) accurately represents the rolling-up of transactions."
-  },
   "settlement": {
     "term": "ukamilishaji",
     "aliases": [
@@ -23487,54 +23394,6 @@
     "source": "llm",
     "confidence": "medium",
     "notes": "Avoids 'malipo' (payment) to emphasize the finality and completion (ukamilishaji) of the transaction state."
-  },
-  "state channels": {
-    "term": "chaneli za hali",
-    "aliases": [
-      "njia za hali"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "chaneli ya hali"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "chaneli za hali",
-        "example": "Watumiaji wanaweza kufanya miamala mingi kupitia chaneli za hali kabla ya kuituma kwenye mnyororo."
-      },
-      "heading": {
-        "term": "Chaneli za Hali"
-      },
-      "tag": {
-        "term": "chaneli-za-hali"
-      },
-      "ui": {
-        "term": "Chaneli za Hali"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "chaneli ya hali",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "chaneli za hali"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Uses the common tech loanword 'chaneli' combined with 'hali' (state)."
   },
   "throughput": {
     "term": "uwezo wa upitishaji",

@@ -3318,7 +3318,9 @@
   "rollup": {
     "term": "Роллап",
     "aliases": [
-      "сверток"
+      "сверток",
+      "свертки",
+      "роллап-сети"
     ],
     "transliteration": "Rollap",
     "morphology": {
@@ -7436,7 +7438,9 @@
   },
   "state channel": {
     "term": "канал состояния",
-    "aliases": [],
+    "aliases": [
+      "каналы состояния"
+    ],
     "transliteration": "kanal sostoyaniya",
     "morphology": {
       "noun": {
@@ -15485,56 +15489,6 @@
     "confidence": "high",
     "notes": "Proper noun representing the first Ethereum network upgrade. Often transliterated directly."
   },
-  "public goods": {
-    "term": "общественные блага",
-    "aliases": [
-      "публичные блага"
-    ],
-    "transliteration": "obshchestvennyye blaga",
-    "morphology": {
-      "noun": {
-        "singular": "общественное благо"
-      },
-      "verb": null,
-      "adjective": "общественный",
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "public-goods-funding": "финансирование общественных благ"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "общественных благ",
-        "example": "Гранты Gitcoin поддерживают создание общественных благ в экосистеме Ethereum."
-      },
-      "heading": {
-        "term": "Общественные блага"
-      },
-      "tag": {
-        "term": "Общественные блага"
-      },
-      "ui": {
-        "term": "Общественные блага"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "общественное благо",
-      "two": "общественных блага",
-      "few": "общественных блага",
-      "many": "общественных благ",
-      "other": "общественных благ"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Most commonly used in the plural form."
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -18273,7 +18227,8 @@
   "public good": {
     "term": "общественное благо",
     "aliases": [
-      "публичное благо"
+      "публичное благо",
+      "публичные блага"
     ],
     "transliteration": "obshchestvennoye blago",
     "morphology": {
@@ -24106,55 +24061,6 @@
     "confidence": "high",
     "notes": "Translates to 'forced/guaranteed withdrawal of funds' which sounds like a standard financial or protocol right rather than a malicious extraction."
   },
-  "rollups": {
-    "term": "роллапы",
-    "aliases": [
-      "свертки",
-      "роллап-сети"
-    ],
-    "transliteration": "rollapy",
-    "morphology": {
-      "noun": {
-        "singular": "роллап"
-      },
-      "verb": null,
-      "adjective": "роллапный",
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "роллапы",
-        "example": "Роллапы обрабатывают транзакции вне основного блокчейна для повышения масштабируемости."
-      },
-      "heading": {
-        "term": "Роллапы"
-      },
-      "tag": {
-        "term": "Роллапы"
-      },
-      "ui": {
-        "term": "Роллапы"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "роллап",
-      "two": "роллапа",
-      "few": "роллапа",
-      "many": "роллапов",
-      "other": "роллапы"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Direct loanword heavily adopted by the Russian crypto community."
-  },
   "settlement": {
     "term": "финализация расчетов",
     "aliases": [
@@ -24206,52 +24112,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Uses 'финализация' (finalization) to ensure the concept of cryptographic finality is conveyed alongside the financial concept of 'расчеты' (settlement)."
-  },
-  "state channels": {
-    "term": "каналы состояния",
-    "aliases": [],
-    "transliteration": "kanaly sostoyaniya",
-    "morphology": {
-      "noun": {
-        "singular": "канал состояния"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "каналы состояния",
-        "example": "Каналы состояния позволяют участникам совершать тысячи транзакций без необходимости записывать каждую из них в блокчейн."
-      },
-      "heading": {
-        "term": "Каналы состояния"
-      },
-      "tag": {
-        "term": "Каналы состояния"
-      },
-      "ui": {
-        "term": "Каналы состояния"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "канал состояния",
-      "two": "канала состояния",
-      "few": "канала состояния",
-      "many": "каналов состояния",
-      "other": "каналы состояния"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "пропускная способность",

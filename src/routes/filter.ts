@@ -14,6 +14,7 @@ const route = createRoute({
   description:
     "Send source text and get back the glossary terms relevant to that content. " +
     "Strips code blocks, inline code, and URLs before matching. " +
+    "Regular English plurals of countable terms match and are reported under the singular entry. " +
     "Max 1MB content size.",
   request: {
     body: {

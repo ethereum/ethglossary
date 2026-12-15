@@ -2908,7 +2908,9 @@
   },
   "rollup": {
     "term": "롤업",
-    "aliases": [],
+    "aliases": [
+      "롤업 네트워크"
+    ],
     "transliteration": "roreop",
     "morphology": {
       "noun": {
@@ -13671,48 +13673,6 @@
     "confidence": "high",
     "notes": "Used as a proper noun representing the specific Ethereum phase."
   },
-  "public goods": {
-    "term": "공공재",
-    "aliases": [
-      "퍼블릭 구즈"
-    ],
-    "transliteration": "gonggongjae",
-    "morphology": {
-      "noun": {
-        "singular": "공공재"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "공공재",
-        "example": "이더리움 생태계는 깃코인(Gitcoin) 등을 통해 공공재 자금 조달을 적극적으로 지원합니다."
-      },
-      "heading": {
-        "term": "공공재"
-      },
-      "tag": {
-        "term": "공공재"
-      },
-      "ui": {
-        "term": "공공재"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -16087,7 +16047,9 @@
   },
   "public good": {
     "term": "공공재",
-    "aliases": [],
+    "aliases": [
+      "퍼블릭 구즈"
+    ],
     "transliteration": "gonggongjae",
     "morphology": {
       "noun": {
@@ -21220,54 +21182,6 @@
     "confidence": "high",
     "notes": "Translated as '강제 출금'. While '강제' translates to forced, in the context of L2s it denotes a highly valued protocol right to bypass operators rather than a malicious act."
   },
-  "rollups": {
-    "term": "롤업",
-    "aliases": [
-      "롤업 네트워크"
-    ],
-    "transliteration": "roreop",
-    "morphology": {
-      "noun": {
-        "singular": "롤업"
-      },
-      "verb": {
-        "infinitive": "롤업하다",
-        "participle": "롤업하는"
-      },
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "optimistic-rollup": "옵티미스틱 롤업",
-        "zk-rollup": "ZK 롤업"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "롤업은",
-        "example": "롤업은 여러 트랜잭션을 하나의 배치로 묶어 이더리움 메인넷에 제출합니다."
-      },
-      "heading": {
-        "term": "롤업"
-      },
-      "tag": {
-        "term": "롤업"
-      },
-      "ui": {
-        "term": "롤업 연결"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Direct transliteration, heavily adopted in the Korean Ethereum community."
-  },
   "settlement": {
     "term": "정산",
     "aliases": [
@@ -21315,48 +21229,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Used '정산' to signify cryptographic state finalization and clearing on L1, avoiding simpler 'payment' terminology."
-  },
-  "state channels": {
-    "term": "상태 채널",
-    "aliases": [
-      "스테이트 채널"
-    ],
-    "transliteration": "sangtae chaeneol",
-    "morphology": {
-      "noun": {
-        "singular": "상태 채널"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "상태 채널을",
-        "example": "참여자들은 상태 채널을 열어 온체인 수수료 없이 오프체인에서 여러 번의 트랜잭션을 처리할 수 있습니다."
-      },
-      "heading": {
-        "term": "상태 채널"
-      },
-      "tag": {
-        "term": "상태 채널"
-      },
-      "ui": {
-        "term": "상태 채널 열기"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Direct translation of 'state' + transliteration of 'channel'."
   },
   "throughput": {
     "term": "처리량",

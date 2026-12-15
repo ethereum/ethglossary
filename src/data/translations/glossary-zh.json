@@ -2879,8 +2879,8 @@
   "rollup": {
     "term": "Rollup",
     "aliases": [
-      "卷叠",
-      "聚合"
+      "汇总",
+      "卷叠"
     ],
     "transliteration": null,
     "morphology": {
@@ -2893,7 +2893,7 @@
       "negation": null,
       "compounds": {
         "optimistic-rollup": "乐观 Rollup",
-        "zk-rollup": "ZK Rollup"
+        "zk-rollup": "零知识 Rollup"
       }
     },
     "contexts": {
@@ -2908,7 +2908,7 @@
         "term": "Rollup"
       },
       "ui": {
-        "term": "Rollup 桥"
+        "term": "Rollup"
       }
     },
     "grammar": {
@@ -2920,7 +2920,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Typically left untranslated as 'Rollup' in professional Chinese Ethereum documentation."
+    "notes": "Keep Latin 'Rollup' (keep_latin override) for singular, plural and compounds. 汇总 and 卷叠 are accepted aliases, but prefer Rollup."
   },
   "ethereum improvement proposal (eip)": {
     "term": "以太坊改进提案 (EIP)",
@@ -4068,7 +4068,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "zk-rollup": "ZK rollup"
+        "zk-rollup": "ZK Rollup"
       }
     },
     "contexts": {
@@ -4542,7 +4542,8 @@
     "term": "乐观 Rollup",
     "aliases": [
       "Optimistic Rollup",
-      "乐观卷叠"
+      "乐观卷叠",
+      "乐观汇总"
     ],
     "transliteration": "le guan Rollup",
     "morphology": {
@@ -4579,7 +4580,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Hybrid translation is the standard industry norm for this term."
+    "notes": "Keep 'Rollup' in Latin, one space after the Han characters: 乐观 Rollup."
   },
   "ethereum request for comments (erc)": {
     "term": "以太坊征求意见稿 (ERC)",
@@ -4821,7 +4822,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "zk-rollup": "零知识卷叠"
+        "zk-rollup": "零知识 Rollup"
       }
     },
     "contexts": {
@@ -5514,7 +5515,7 @@
       "negation": null,
       "compounds": {
         "zero-knowledge proof": "零知识证明",
-        "zk-rollup": "零知识汇总"
+        "zk-rollup": "零知识 Rollup"
       }
     },
     "contexts": {
@@ -6452,7 +6453,7 @@
     "contexts": {
       "prose": {
         "term": "证明者",
-        "example": "在零知识Rollup中，证明者负责生成加密证明以验证交易的有效性。"
+        "example": "在零知识 Rollup 中，证明者负责生成加密证明以验证交易的有效性。"
       },
       "heading": {
         "term": "证明者"
@@ -8218,7 +8219,7 @@
     "contexts": {
       "prose": {
         "term": "欺诈证明",
-        "example": "乐观汇总依赖于欺诈证明来确保交易状态的有效性。"
+        "example": "乐观 Rollup 依赖于欺诈证明来确保交易状态的有效性。"
       },
       "heading": {
         "term": "欺诈证明"
@@ -11732,37 +11733,38 @@
     "notes": "Technical identifier, kept in Latin script as requested."
   },
   "zero-knowledge rollup": {
-    "term": "零知识卷叠",
+    "term": "零知识 Rollup",
     "aliases": [
-      "ZK rollup",
+      "ZK Rollup",
+      "零知识卷叠",
       "零知识汇总"
     ],
-    "transliteration": "ling zhi shi juan die",
+    "transliteration": "ling zhi shi Rollup",
     "morphology": {
       "noun": {
-        "singular": "零知识卷叠"
+        "singular": "零知识 Rollup"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "zero-knowledge-rollup-protocol": "零知识卷叠协议"
+        "zero-knowledge-rollup-protocol": "零知识 Rollup 协议"
       }
     },
     "contexts": {
       "prose": {
-        "term": "零知识卷叠",
-        "example": "零知识卷叠通过将计算转移到链下来极大提高交易吞吐量。"
+        "term": "零知识 Rollup",
+        "example": "零知识 Rollup 通过将计算转移到链下来极大提高交易吞吐量。"
       },
       "heading": {
-        "term": "零知识卷叠"
+        "term": "零知识 Rollup"
       },
       "tag": {
-        "term": "ZK Rollup"
+        "term": "零知识 Rollup"
       },
       "ui": {
-        "term": "零知识卷叠"
+        "term": "零知识 Rollup"
       }
     },
     "grammar": {
@@ -11774,7 +11776,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": null
+    "notes": "Keep 'Rollup' in Latin: 零知识 Rollup, one space before Rollup. ZK Rollup is an accepted alias."
   },
   "chainlink": {
     "term": "切恩林克",
@@ -13677,48 +13679,6 @@
       "gender": null,
       "animacy": null,
       "part_of_speech": "proper_noun",
-      "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
-  "public goods": {
-    "term": "公共物品",
-    "aliases": [
-      "公共产品"
-    ],
-    "transliteration": "gōng gòng wù pǐn",
-    "morphology": {
-      "noun": {
-        "singular": "公共物品"
-      },
-      "verb": null,
-      "adjective": "公共的",
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "公共物品",
-        "example": "开源软件是以太坊生态系统中最关键的公共物品之一。"
-      },
-      "heading": {
-        "term": "公共物品"
-      },
-      "tag": {
-        "term": "公共物品"
-      },
-      "ui": {
-        "term": "支持公共物品"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
       "formality": "formal"
     },
     "plurals": null,
@@ -21076,7 +21036,7 @@
     "contexts": {
       "prose": {
         "term": "批量处理",
-        "example": "Rollup扩容方案通过在链下对大量交易进行批量处理，显著降低了用户的Gas费。"
+        "example": "Rollup 扩容方案通过在链下对大量交易进行批量处理，显著降低了用户的 Gas 费。"
       },
       "heading": {
         "term": "批量处理"
@@ -21203,7 +21163,7 @@
     "contexts": {
       "prose": {
         "term": "故障证明",
-        "example": "Optimistic Rollup使用故障证明来挑战并拒绝无效的状态转换。"
+        "example": "乐观 Rollup 使用故障证明来挑战并拒绝无效的状态转换。"
       },
       "heading": {
         "term": "故障证明"
@@ -21269,49 +21229,6 @@
     "confidence": "high",
     "notes": "While '强制提款' (forced withdrawal) is the ubiquitous industry standard, '保障性提款' (guaranteed withdrawal) can be used to emphasize user rights over aggressive action."
   },
-  "rollups": {
-    "term": "汇总",
-    "aliases": [
-      "Rollup",
-      "卷叠"
-    ],
-    "transliteration": "huizong",
-    "morphology": {
-      "noun": {
-        "singular": "汇总"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "汇总",
-        "example": "汇总技术通过在链下执行交易并将数据提交到主网，显著提升了以太坊的扩展性。"
-      },
-      "heading": {
-        "term": "汇总"
-      },
-      "tag": {
-        "term": "汇总"
-      },
-      "ui": {
-        "term": "汇总"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "‘汇总’ is the official translation on ethereum.org, though 'Rollup' remains extremely common in untranslated form across the Chinese community."
-  },
   "settlement": {
     "term": "结算",
     "aliases": [
@@ -21353,46 +21270,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Accurately conveys the finality aspect of L2 operations resolving on Ethereum."
-  },
-  "state channels": {
-    "term": "状态通道",
-    "aliases": [],
-    "transliteration": "zhuangtai tongdao",
-    "morphology": {
-      "noun": {
-        "singular": "状态通道"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "状态通道",
-        "example": "状态通道允许参与者在链下进行任意次数的交互，仅将最终状态提交到主链。"
-      },
-      "heading": {
-        "term": "状态通道"
-      },
-      "tag": {
-        "term": "状态通道"
-      },
-      "ui": {
-        "term": "状态通道"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "吞吐量",
@@ -21453,7 +21330,7 @@
     "contexts": {
       "prose": {
         "term": "Validium",
-        "example": "与ZK-Rollup不同，Validium选择将数据可用性保持在链下以实现更高的扩展性。"
+        "example": "与零知识 Rollup 不同，Validium 选择将数据可用性保持在链下以实现更高的扩展性。"
       },
       "heading": {
         "term": "Validium"

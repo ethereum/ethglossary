@@ -7173,7 +7173,8 @@
   "state channel": {
     "term": "स्टेट चैनल",
     "aliases": [
-      "स्थिति चैनल"
+      "स्थिति चैनल",
+      "स्टेट चैनल्स"
     ],
     "transliteration": "Sṭeṭ chainal",
     "morphology": {
@@ -15195,56 +15196,6 @@
     "confidence": "high",
     "notes": "Proper noun referring to the Ethereum release, transliterated phonetically."
   },
-  "public goods": {
-    "term": "सार्वजनिक वस्तुएं",
-    "aliases": [
-      "पब्लिक गुड्स"
-    ],
-    "transliteration": "sarvajanik vastuen",
-    "morphology": {
-      "noun": {
-        "singular": "सार्वजनिक वस्तु"
-      },
-      "verb": null,
-      "adjective": "सार्वजनिक",
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "public-goods-funding": "सार्वजनिक वस्तु वित्तपोषण"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "सार्वजनिक वस्तुएं",
-        "example": "एथेरियम पारिस्थितिकी तंत्र में सार्वजनिक वस्तुएं महत्वपूर्ण भूमिका निभाती हैं।"
-      },
-      "heading": {
-        "term": "सार्वजनिक वस्तुएं"
-      },
-      "tag": {
-        "term": "सार्वजनिक वस्तुएं"
-      },
-      "ui": {
-        "term": "सार्वजनिक वस्तुएं"
-      }
-    },
-    "grammar": {
-      "gender": "feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "सार्वजनिक वस्तु",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "सार्वजनिक वस्तुएं"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -17895,7 +17846,8 @@
     "term": "सार्वजनिक वस्तु",
     "aliases": [
       "सार्वजनिक भलाई",
-      "पब्लिक गुड"
+      "पब्लिक गुड",
+      "पब्लिक गुड्स"
     ],
     "transliteration": "sārvajanik vastu",
     "morphology": {
@@ -23726,56 +23678,6 @@
     "confidence": "high",
     "notes": "Translated to imply a protocol guarantee/right ('mandatory') rather than an aggressive or violent act."
   },
-  "rollups": {
-    "term": "रोलअप्स",
-    "aliases": [
-      "रोलअप"
-    ],
-    "transliteration": "rolaps",
-    "morphology": {
-      "noun": {
-        "singular": "रोलअप"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "rollup_sequencer": "रोलअप सीक्वेंसर"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "रोलअप्स",
-        "example": "एथेरियम की स्केलेबिलिटी बढ़ाने के लिए रोलअप्स सबसे महत्वपूर्ण तकनीकों में से एक हैं।"
-      },
-      "heading": {
-        "term": "रोलअप्स"
-      },
-      "tag": {
-        "term": "रोलअप्स"
-      },
-      "ui": {
-        "term": "रोलअप्स देखें"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "रोलअप",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "रोलअप्स"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "settlement": {
     "term": "निपटान",
     "aliases": [
@@ -23825,57 +23727,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Accurately represents the L2 concept of finality and resolution, distinct from just 'payment'."
-  },
-  "state channels": {
-    "term": "स्टेट चैनल्स",
-    "aliases": [
-      "स्थिति चैनल",
-      "स्टेट चैनल"
-    ],
-    "transliteration": "sṭeṭ cainals",
-    "morphology": {
-      "noun": {
-        "singular": "स्टेट चैनल"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "state_channel_network": "स्टेट चैनल नेटवर्क"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "स्टेट चैनल्स",
-        "example": "स्टेट चैनल्स दो पक्षों के बीच ऑफचेन लेन-देन को तुरंत और सुरक्षित रूप से पूरा करने की अनुमति देते हैं।"
-      },
-      "heading": {
-        "term": "स्टेट चैनल्स"
-      },
-      "tag": {
-        "term": "स्टेट चैनल"
-      },
-      "ui": {
-        "term": "चैनल खोलें"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "स्टेट चैनल",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "स्टेट चैनल्स"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "थ्रूपुट",
