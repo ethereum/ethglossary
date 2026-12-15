@@ -3190,7 +3190,10 @@
   },
   "rollup": {
     "term": "రోలప్",
-    "aliases": [],
+    "aliases": [
+      "రోల్అప్‌లు",
+      "రోల్అప్స్"
+    ],
     "transliteration": "rōlap",
     "morphology": {
       "noun": {
@@ -7074,7 +7077,9 @@
   "state channel": {
     "term": "స్టేట్ ఛానల్",
     "aliases": [
-      "స్థితి ఛానల్"
+      "స్థితి ఛానల్",
+      "స్థితి ఛానెళ్లు",
+      "స్టేట్ ఛానెల్స్"
     ],
     "transliteration": "stēṭ cānal",
     "morphology": {
@@ -14846,54 +14851,6 @@
     "confidence": "high",
     "notes": "Proper noun representing a historical Ethereum phase, standardly transliterated in tech context."
   },
-  "public goods": {
-    "term": "ప్రజా వస్తువులు",
-    "aliases": [
-      "ప్రజా ప్రయోజనాలు"
-    ],
-    "transliteration": "prajā vastuvulu",
-    "morphology": {
-      "noun": {
-        "singular": "ప్రజా వస్తువు"
-      },
-      "verb": null,
-      "adjective": "ప్రజా",
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "ప్రజా వస్తువులకు",
-        "example": "ఎథీరియం కమ్యూనిటీ ప్రజా వస్తువులకు నిధులు సమకూరుస్తుంది."
-      },
-      "heading": {
-        "term": "ప్రజా వస్తువులు"
-      },
-      "tag": {
-        "term": "ప్రజా వస్తువులు"
-      },
-      "ui": {
-        "term": "ప్రజా వస్తువులు"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "ప్రజా వస్తువు",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "ప్రజా వస్తువులు"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -17535,7 +17492,8 @@
   "public good": {
     "term": "ప్రజా ప్రయోజనం",
     "aliases": [
-      "పబ్లిక్ గుడ్"
+      "పబ్లిక్ గుడ్",
+      "ప్రజా వస్తువులు"
     ],
     "transliteration": "prajā prayōjanam",
     "morphology": {
@@ -23288,56 +23246,6 @@
     "confidence": "medium",
     "notes": "Translated to sound like a regulated protocol right rather than an aggressive physical action."
   },
-  "rollups": {
-    "term": "రోల్అప్‌లు",
-    "aliases": [
-      "రోల్అప్స్"
-    ],
-    "transliteration": "rōl‌ap‌lu",
-    "morphology": {
-      "noun": {
-        "singular": "రోల్అప్"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "optimistic-rollups": "ఆప్టిమిస్టిక్ రోల్అప్‌లు"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "రోల్అప్‌లు",
-        "example": "లావాదేవీల రుసుములను తగ్గించడంలో ఇథీరియం రోల్అప్‌లు కీలక పాత్ర పోషిస్తాయి."
-      },
-      "heading": {
-        "term": "రోల్అప్‌లు"
-      },
-      "tag": {
-        "term": "రోల్అప్‌లు"
-      },
-      "ui": {
-        "term": "రోల్అప్‌లు"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "రోల్అప్",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "రోల్అప్‌లు"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "settlement": {
     "term": "తుది పరిష్కారం",
     "aliases": [
@@ -23387,54 +23295,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Emphasizes 'finality' rather than just a payment transaction."
-  },
-  "state channels": {
-    "term": "స్థితి ఛానెళ్లు",
-    "aliases": [
-      "స్టేట్ ఛానెల్స్"
-    ],
-    "transliteration": "sthiti cāneḷḷu",
-    "morphology": {
-      "noun": {
-        "singular": "స్థితి ఛానెల్"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "స్థితి ఛానెళ్ల",
-        "example": "వేగవంతమైన ఆఫ్‌చెయిన్ లావాదేవీల కోసం అప్లికేషన్‌లు తరచుగా స్థితి ఛానెళ్ల పద్ధతిని ఉపయోగిస్తాయి."
-      },
-      "heading": {
-        "term": "స్థితి ఛానెళ్లు"
-      },
-      "tag": {
-        "term": "స్థితి ఛానెళ్లు"
-      },
-      "ui": {
-        "term": "స్థితి ఛానెళ్లు"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "స్థితి ఛానెల్",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "స్థితి ఛానెళ్లు"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "లావాదేవీల సామర్థ్యం",

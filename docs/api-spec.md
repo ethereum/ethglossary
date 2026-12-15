@@ -269,6 +269,7 @@ The pipeline integration endpoint. Send source text, get back the glossary terms
 - Uses the same `filterGlossaryForSource` logic currently in `glossary-lookup.ts`
 - Strips code blocks, inline code, URLs before matching (same as current behavior)
 - Extracts link text for matching (same as current behavior)
+- Matches regular English plurals of `concept` and `cryptographic-primitive` entries (not `proper` or `uppercase` casing) and an allowlist of acronym plurals (`NFTs`, exact case only); a plural counts under its singular entry (see "Plural fallback" in `docs/design-decisions.md`)
 - Terms sorted by occurrence count (highest first)
 
 ---

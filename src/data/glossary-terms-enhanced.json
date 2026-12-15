@@ -1,7 +1,7 @@
 {
   "metadata": {
     "generated": "2026-03-26",
-    "total_confirmed": 548,
+    "total_confirmed": 545,
     "total_with_script_rule": 34,
     "total_with_morph_family": 36,
     "total_with_translation_note": 38,
@@ -7814,28 +7814,6 @@
       "aliases": [],
       "term_role": "brand-or-project"
     },
-    "public goods": {
-      "id": "public-goods",
-      "uid": "1lwhzqmjo6",
-      "term": "public goods",
-      "category": "general",
-      "definition": "Public goods are things everyone can use for free, like parks or clean air, and using them doesn’t stop others from using them too. Governments often provide these because businesses usually won’t, since they can’t easily charge people for using them.",
-      "has_tooltip": true,
-      "in_glossary": true,
-      "content_occurrences": 9,
-      "content_files": 7,
-      "intl_keys": 3,
-      "sources": [
-        "glossary.json"
-      ],
-      "forms": {
-        "base": "public goods"
-      },
-      "script_rule": "translate",
-      "casing": "standard",
-      "aliases": [],
-      "term_role": "concept"
-    },
     "re-entrancy attack": {
       "id": "re-entrancy-attack",
       "uid": "z6tq2ouocb",
@@ -8861,13 +8839,14 @@
       "term": "public good",
       "category": "governance",
       "definition": "Something anyone can use without reducing its availability to others, such as open-source software or protocol research. Because users cannot readily be charged, public goods are chronically underfunded and depend on grants and similar mechanisms.",
-      "has_tooltip": false,
-      "in_glossary": false,
-      "content_occurrences": 4,
-      "content_files": 4,
-      "intl_keys": 2,
+      "has_tooltip": true,
+      "in_glossary": true,
+      "content_occurrences": 9,
+      "content_files": 7,
+      "intl_keys": 3,
       "sources": [
-        "seed"
+        "seed",
+        "glossary.json"
       ],
       "forms": {
         "base": "public good",
@@ -10270,29 +10249,6 @@
       "term": "rollup",
       "category": "scaling",
       "definition": "A layer 2 network that executes transactions offchain and posts the data, plus a validity proof or a fraud-proof window, to Ethereum. Users get lower fees while security still derives from Ethereum, because anyone can reconstruct and check the rollup's state from the posted data.",
-      "has_tooltip": false,
-      "in_glossary": false,
-      "content_occurrences": 424,
-      "content_files": 31,
-      "intl_keys": 50,
-      "sources": [
-        "seed"
-      ],
-      "forms": {
-        "base": "rollup"
-      },
-      "script_rule": "translate",
-      "translation_note": "Layer 2 scaling technology that bundles transactions. Always a noun, never used as a verb in Ethereum.",
-      "casing": "standard",
-      "aliases": [],
-      "term_role": "concept"
-    },
-    "rollups": {
-      "id": "rollups",
-      "uid": "xsf82tplgj",
-      "term": "rollups",
-      "category": "scaling",
-      "definition": "A type of layer 2 scaling solution that batches multiple transactions and submits them to the Ethereum main chain in a single transaction. This allows for reductions in gas costs and increases in transaction throughput. There are Optimistic and Zero-knowledge rollups which use different security methods to offer these scalability gains.",
       "references": [
         {
           "label": "Rollups",
@@ -10301,16 +10257,19 @@
       ],
       "has_tooltip": true,
       "in_glossary": true,
-      "content_occurrences": 0,
-      "content_files": 0,
-      "intl_keys": 0,
+      "content_occurrences": 424,
+      "content_files": 31,
+      "intl_keys": 50,
       "sources": [
+        "seed",
         "glossary.json"
       ],
       "forms": {
-        "base": "rollups"
+        "base": "rollup",
+        "plural": "rollups"
       },
       "script_rule": "translate",
+      "translation_note": "Layer 2 scaling technology that bundles transactions. Always a noun, never used as a verb in Ethereum.",
       "casing": "standard",
       "aliases": [],
       "term_role": "concept"
@@ -10396,28 +10355,6 @@
       "term": "state channel",
       "category": "scaling",
       "definition": "A layer 2 technique in which participants lock funds onchain and then exchange signed state updates directly among themselves, settling onchain only to open and close. It gives instant, feeless interaction, but only within a fixed set of participants who must stay available.",
-      "has_tooltip": false,
-      "in_glossary": false,
-      "content_occurrences": 57,
-      "content_files": 2,
-      "intl_keys": 1,
-      "sources": [
-        "seed"
-      ],
-      "forms": {
-        "base": "state channel"
-      },
-      "script_rule": "translate",
-      "casing": "standard",
-      "aliases": [],
-      "term_role": "concept"
-    },
-    "state channels": {
-      "id": "state-channels",
-      "uid": "fxop9voucy",
-      "term": "state channels",
-      "category": "scaling",
-      "definition": "A layer 2 solution where a channel is set up between participants, where they can transact freely and cheaply. Only a transaction to set up the channel and close the channel is sent to Mainnet. This allows for very high transaction throughput, but does rely on knowing number of participants up front and locking up of funds.",
       "references": [
         {
           "label": "State channels",
@@ -10426,14 +10363,16 @@
       ],
       "has_tooltip": false,
       "in_glossary": true,
-      "content_occurrences": 0,
-      "content_files": 0,
-      "intl_keys": 0,
+      "content_occurrences": 57,
+      "content_files": 2,
+      "intl_keys": 1,
       "sources": [
+        "seed",
         "glossary.json"
       ],
       "forms": {
-        "base": "state channels"
+        "base": "state channel",
+        "plural": "state channels"
       },
       "script_rule": "translate",
       "casing": "standard",
@@ -10652,7 +10591,16 @@
       },
       "script_rule": "translate",
       "casing": "standard",
-      "aliases": [],
+      "aliases": [
+        {
+          "term": "ZK-rollup",
+          "status": "accepted"
+        },
+        {
+          "term": "ZK rollup",
+          "status": "accepted"
+        }
+      ],
       "term_role": "concept"
     },
     "zk-snark": {
@@ -12049,7 +11997,12 @@
       "translation_note": "Unique digital token proving ownership. 'NFT' stays Latin in most contexts.",
       "script_rule": "translate",
       "casing": "standard",
-      "aliases": [],
+      "aliases": [
+        {
+          "term": "non-fungible token",
+          "status": "accepted"
+        }
+      ],
       "term_role": "concept"
     },
     "poap": {

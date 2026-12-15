@@ -3301,7 +3301,8 @@
   "rollup": {
     "term": "ролап",
     "aliases": [
-      "згорток"
+      "згорток",
+      "згортки"
     ],
     "transliteration": "rolap",
     "morphology": {
@@ -15234,56 +15235,6 @@
     "confidence": "high",
     "notes": "Proper noun, translated phonetically per convention for Ethereum stages."
   },
-  "public goods": {
-    "term": "суспільні блага",
-    "aliases": [
-      "громадські блага"
-    ],
-    "transliteration": "suspilni blaha",
-    "morphology": {
-      "noun": {
-        "singular": "суспільне благо"
-      },
-      "verb": null,
-      "adjective": "суспільний",
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "public_goods_funding": "фінансування суспільних благ"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "суспільні блага",
-        "example": "Екосистема Ethereum активно підтримує суспільні блага через різні грантові програми."
-      },
-      "heading": {
-        "term": "Суспільні блага"
-      },
-      "tag": {
-        "term": "Суспільні блага"
-      },
-      "ui": {
-        "term": "Підтримати суспільні блага"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "суспільне благо",
-      "two": "суспільні блага",
-      "few": "суспільні блага",
-      "many": "суспільних благ",
-      "other": "суспільні блага"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -17960,7 +17911,8 @@
   "public good": {
     "term": "суспільне благо",
     "aliases": [
-      "громадське благо"
+      "громадське благо",
+      "громадські блага"
     ],
     "transliteration": "suspilne blaho",
     "morphology": {
@@ -23752,54 +23704,6 @@
     "confidence": "high",
     "notes": "Translated as 'withdrawal on demand' to frame it as a user's protocol right rather than an aggressive or punitive action."
   },
-  "rollups": {
-    "term": "ролапи",
-    "aliases": [
-      "згортки"
-    ],
-    "transliteration": "rolapy",
-    "morphology": {
-      "noun": {
-        "singular": "ролап"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "ролапи",
-        "example": "Ролапи обробляють транзакції поза основним ланцюгом, розвантажуючи мережу Ethereum."
-      },
-      "heading": {
-        "term": "Ролапи"
-      },
-      "tag": {
-        "term": "ролапи"
-      },
-      "ui": {
-        "term": "Мережі-ролапи"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "ролап",
-      "two": "ролапи",
-      "few": "ролапи",
-      "many": "ролапів",
-      "other": "ролапу"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Kept plural as requested by the term key, with morphology details reflecting the singular lemma."
-  },
   "settlement": {
     "term": "остаточна фіксація",
     "aliases": [
@@ -23849,52 +23753,6 @@
     "source": "llm",
     "confidence": "medium",
     "notes": "Translated to emphasize the finality and cryptographic commitment of state transitions in L2 environments, rather than the financial meaning of 'payment'."
-  },
-  "state channels": {
-    "term": "канали стану",
-    "aliases": [],
-    "transliteration": "kanaly stanu",
-    "morphology": {
-      "noun": {
-        "singular": "канал стану"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "канали стану",
-        "example": "Канали стану дозволяють учасникам здійснювати безліч транзакцій поза мережею майже миттєво."
-      },
-      "heading": {
-        "term": "Канали стану"
-      },
-      "tag": {
-        "term": "канали стану"
-      },
-      "ui": {
-        "term": "Відкрити канал стану"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "канал стану",
-      "two": "канали стану",
-      "few": "канали стану",
-      "many": "каналів стану",
-      "other": "каналу стану"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "пропускна здатність",

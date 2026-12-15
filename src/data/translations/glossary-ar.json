@@ -3321,7 +3321,8 @@
   "rollup": {
     "term": "تجميع",
     "aliases": [
-      "رول أب"
+      "رول أب",
+      "الرول أبس"
     ],
     "transliteration": "tajmīʿ",
     "morphology": {
@@ -7352,7 +7353,8 @@
   "state channel": {
     "term": "قناة حالة",
     "aliases": [
-      "قناة الحالة"
+      "قناة الحالة",
+      "قنوات الحالة"
     ],
     "transliteration": "qanat hala",
     "morphology": {
@@ -15298,54 +15300,6 @@
     "confidence": "medium",
     "notes": "Translated literally as per script_rule, though transliteration (فرونتير) is also widely acceptable for Ethereum network phases."
   },
-  "public goods": {
-    "term": "سلع عامة",
-    "aliases": [
-      "منافع عامة"
-    ],
-    "transliteration": "sila' aamma",
-    "morphology": {
-      "noun": {
-        "singular": "سلعة عامة"
-      },
-      "verb": null,
-      "adjective": "عام",
-      "agent": null,
-      "negation": "سلع خاصة",
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "السلع العامة",
-        "example": "يساهم المجتمع في تمويل السلع العامة لضمان استدامة النظام البيئي."
-      },
-      "heading": {
-        "term": "تمويل السلع العامة"
-      },
-      "tag": {
-        "term": "سلع عامة"
-      },
-      "ui": {
-        "term": "دعم السلع العامة"
-      }
-    },
-    "grammar": {
-      "gender": "feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "سلعة عامة",
-      "two": "سلعتان عامتان",
-      "few": "سلع عامة",
-      "many": "سلع عامة",
-      "other": "سلع عامة"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [],
@@ -18053,7 +18007,8 @@
   "public good": {
     "term": "منفعة عامة",
     "aliases": [
-      "صالح عام"
+      "صالح عام",
+      "سلع عامة"
     ],
     "transliteration": "manfa'a 'amma",
     "morphology": {
@@ -23839,59 +23794,6 @@
     "confidence": "high",
     "notes": "Formulated to emphasize a protocol-enabled right forced upon the system by the user, negating the perception of an aggressive attack."
   },
-  "rollups": {
-    "term": "تجميعات",
-    "aliases": [
-      "الرول أبس"
-    ],
-    "transliteration": "tajmīʿāt",
-    "morphology": {
-      "noun": {
-        "singular": "تجميعة"
-      },
-      "verb": {
-        "infinitive": "تجميع",
-        "participle": "مُجمِّع"
-      },
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "optimistic-rollup": "تجميعة متفائلة"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "التجميعات",
-        "example": "تساعد التجميعات في تحجيم الإيثيريوم من خلال معالجة آلاف المعاملات خارج السلسلة."
-      },
-      "heading": {
-        "term": "التجميعات"
-      },
-      "tag": {
-        "term": "تجميعات"
-      },
-      "ui": {
-        "term": "تجميعات"
-      }
-    },
-    "grammar": {
-      "gender": "feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "تجميعة",
-      "two": "تجميعتان",
-      "few": "تجميعات",
-      "many": "تجميعة",
-      "other": "تجميعة"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Widely adopted term in Arabic crypto communities."
-  },
   "settlement": {
     "term": "تسوية",
     "aliases": [
@@ -23944,52 +23846,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Accurately conveys structural finality and dispute resolution in a financial and L2 context."
-  },
-  "state channels": {
-    "term": "قنوات الحالة",
-    "aliases": [],
-    "transliteration": "qanawāt al-ḥāla",
-    "morphology": {
-      "noun": {
-        "singular": "قناة الحالة"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "قنوات الحالة",
-        "example": "تسمح قنوات الحالة للمستخدمين بإجراء العديد من المعاملات المباشرة خارج السلسلة قبل تسويتها."
-      },
-      "heading": {
-        "term": "قنوات الحالة"
-      },
-      "tag": {
-        "term": "قنوات_الحالة"
-      },
-      "ui": {
-        "term": "قنوات الحالة"
-      }
-    },
-    "grammar": {
-      "gender": "feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "قناة حالة",
-      "two": "قناتا حالة",
-      "few": "قنوات حالة",
-      "many": "قناة حالة",
-      "other": "قناة حالة"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "قدرة المعالجة",

@@ -3238,7 +3238,8 @@
   "rollup": {
     "term": "ரோலப்",
     "aliases": [
-      "தொகுப்பு"
+      "தொகுப்பு",
+      "பரிவர்த்தனைத் தொகுப்புகள்"
     ],
     "transliteration": "Rolap",
     "morphology": {
@@ -7175,7 +7176,8 @@
   "state channel": {
     "term": "நிலை வழித்தடம்",
     "aliases": [
-      "நிலை சேனல்"
+      "நிலை சேனல்",
+      "நிலைச் சேனல்கள்"
     ],
     "transliteration": "Nilai vaḻittaṭam",
     "morphology": {
@@ -15092,56 +15094,6 @@
     "confidence": "medium",
     "notes": "Translated literally as a network phase name, though transliterating it as 'ஃபிரான்டியர்' is also acceptable."
   },
-  "public goods": {
-    "term": "பொதுப் பொருட்கள்",
-    "aliases": [
-      "பொது நலன்கள்"
-    ],
-    "transliteration": "potup poruṭkaḷ",
-    "morphology": {
-      "noun": {
-        "singular": "பொதுப் பொருள்"
-      },
-      "verb": null,
-      "adjective": "பொதுவான",
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "funding": "பொதுப் பொருட்கள் நிதியளிப்பு"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "பொதுப் பொருட்களுக்கு",
-        "example": "இந்த மானியம் பொதுப் பொருட்களுக்கு நிதியளிக்க உதவுகிறது."
-      },
-      "heading": {
-        "term": "பொதுப் பொருட்கள்"
-      },
-      "tag": {
-        "term": "பொதுப் பொருட்கள்"
-      },
-      "ui": {
-        "term": "பொதுப் பொருட்கள்"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "பொதுப் பொருள்",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "பொதுப் பொருட்கள்"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Economic term widely used in Web3 translated literally."
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -17819,7 +17771,9 @@
     "term": "பொது நன்மை",
     "aliases": [
       "பொதுச்சொத்து",
-      "பொது நற்பயன்"
+      "பொது நற்பயன்",
+      "பொதுப் பொருட்கள்",
+      "பொது நலன்கள்"
     ],
     "transliteration": "potu naṉmai",
     "morphology": {
@@ -23648,57 +23602,6 @@
     "confidence": "medium",
     "notes": "Translated to frame the action as a user's protocol right ('by-right withdrawal') rather than an aggressive forced action."
   },
-  "rollups": {
-    "term": "ரோலப்கள்",
-    "aliases": [
-      "பரிவர்த்தனைத் தொகுப்புகள்"
-    ],
-    "transliteration": "Rōlapkaḷ",
-    "morphology": {
-      "noun": {
-        "singular": "ரோலப்"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "optimistic_rollup": "ஆப்டிமிஸ்டிக் ரோலப்",
-        "zk_rollup": "ஜிகே ரோலப்"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "ரோலப்கள்",
-        "example": "ரோலப்கள் பல பரிவர்த்தனைகளை ஒன்றிணைத்து எல்1-க்கு அனுப்புவதன் மூலம் கட்டணங்களைக் குறைக்கின்றன."
-      },
-      "heading": {
-        "term": "ரோலப்கள்"
-      },
-      "tag": {
-        "term": "ரோலப்கள்"
-      },
-      "ui": {
-        "term": "ரோலப் நெட்வொர்க்குகள்"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "ரோலப்",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "ரோலப்கள்"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Direct transliteration is preferred as 'Rollup' is widely used as a proper noun/technical term in crypto."
-  },
   "settlement": {
     "term": "இறுதித் தீர்வு",
     "aliases": [
@@ -23751,52 +23654,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Uses 'இறுதித் தீர்வு' to convey both the state resolution aspect and finality, avoiding standard payment-only connotations."
-  },
-  "state channels": {
-    "term": "நிலைச் சேனல்கள்",
-    "aliases": [],
-    "transliteration": "Nilaic cēṉalkaḷ",
-    "morphology": {
-      "noun": {
-        "singular": "நிலைச் சேனல்"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "நிலைச் சேனல்கள்",
-        "example": "பயனர்கள் ஆஃப்செயினில் பரிவர்த்தனைகளை மேற்கொள்ள நிலைச் சேனல்கள் அனுமதிக்கின்றன."
-      },
-      "heading": {
-        "term": "நிலைச் சேனல்கள்"
-      },
-      "tag": {
-        "term": "நிலை-சேனல்கள்"
-      },
-      "ui": {
-        "term": "நிலைச் சேனல்கள்"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "நிலைச் சேனல்",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "நிலைச் சேனல்கள்"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "பரிவர்த்தனை வீதம்",

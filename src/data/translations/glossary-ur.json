@@ -14807,57 +14807,6 @@
     "confidence": "high",
     "notes": "Translated phonetically as a recognized proper noun for the specific Ethereum upgrade phase."
   },
-  "public goods": {
-    "term": "عوامی اشیاء",
-    "aliases": [
-      "رفاہِ عامہ کی اشیاء",
-      "عوامی مفادات"
-    ],
-    "transliteration": "awami ashya",
-    "morphology": {
-      "noun": {
-        "singular": "عوامی شے"
-      },
-      "verb": null,
-      "adjective": "عوامی",
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "public-goods-funding": "عوامی اشیاء کی فنڈنگ"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "عوامی اشیاء",
-        "example": "گٹ کوائن نے ۵ اہم عوامی اشیاء کے منصوبوں کو فنڈ فراہم کیا ہے۔"
-      },
-      "heading": {
-        "term": "عوامی اشیاء"
-      },
-      "tag": {
-        "term": "عوامی اشیاء"
-      },
-      "ui": {
-        "term": "عوامی اشیاء دیکھیں"
-      }
-    },
-    "grammar": {
-      "gender": "feminine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "عوامی شے",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "عوامی اشیاء"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -17510,7 +17459,9 @@
     "term": "عوامی مفاد",
     "aliases": [
       "فلاح عامہ",
-      "عوامی اثاثہ"
+      "عوامی اثاثہ",
+      "عوامی اشیاء",
+      "رفاہِ عامہ کی اشیاء"
     ],
     "transliteration": "awami mufaad",
     "morphology": {
@@ -23107,46 +23058,6 @@
     "confidence": "high",
     "notes": "Translated as 'لازمی' (mandatory/compulsory) rather than strictly 'forced' to sound like a user's protocol right rather than an aggressive or hostile action."
   },
-  "rollups": {
-    "term": "رول اپس",
-    "aliases": [],
-    "transliteration": "rollups",
-    "morphology": {
-      "noun": {
-        "singular": "رول اپ"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "رول اپس",
-        "example": "رول اپس ہزاروں ٹرانزیکشنز کو ایک ہی بلاک میں اکٹھا کر کے ایتھریم کی کارکردگی کو بڑھاتے ہیں۔"
-      },
-      "heading": {
-        "term": "رول اپس"
-      },
-      "tag": {
-        "term": "رول اپس"
-      },
-      "ui": {
-        "term": "رول اپس دیکھیں"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Standard English loanword widely adopted in Urdu crypto terminology."
-  },
   "settlement": {
     "term": "تصفیہ",
     "aliases": [
@@ -23193,46 +23104,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Accurately conveys the finality and conclusive resolution of L2 transactions on the main chain."
-  },
-  "state channels": {
-    "term": "اسٹیٹ چینلز",
-    "aliases": [],
-    "transliteration": "state channels",
-    "morphology": {
-      "noun": {
-        "singular": "اسٹیٹ چینل"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "اسٹیٹ چینلز",
-        "example": "اسٹیٹ چینلز فریقین کو مین نیٹ کی فیس کے بغیر آف چین ٹرانزیکشنز کرنے کی سہولت دیتے ہیں۔"
-      },
-      "heading": {
-        "term": "اسٹیٹ چینلز"
-      },
-      "tag": {
-        "term": "اسٹیٹ چینلز"
-      },
-      "ui": {
-        "term": "اسٹیٹ چینل کھولیں"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "تھرو پٹ",

@@ -30,6 +30,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm run check
       - run: pnpm run check:uids
+      - run: pnpm test
       - run: pnpm run bundle
       # The stylesheet and font subsets are build outputs that are committed
       # so a clone renders. Rebuild them and fail if the commit is stale or

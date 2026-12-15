@@ -3210,7 +3210,9 @@
   },
   "rollup": {
     "term": "rollup",
-    "aliases": [],
+    "aliases": [
+      "agrupamentos"
+    ],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -14946,56 +14948,6 @@
     "confidence": "high",
     "notes": "Mesmo se traduzível textualmente para 'Fronteira', o nome da fase de desenvolvimento é quase sempre mantido no original como 'Frontier' no ecossistema brasileiro."
   },
-  "public goods": {
-    "term": "bens públicos",
-    "aliases": [
-      "bem público"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "bem público"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "public-goods-funding": "financiamento de bens públicos"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "bens públicos",
-        "example": "O financiamento de bens públicos é fundamental para o crescimento do ecossistema de código aberto."
-      },
-      "heading": {
-        "term": "Bens Públicos"
-      },
-      "tag": {
-        "term": "bens-públicos"
-      },
-      "ui": {
-        "term": "Bens Públicos"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "bem público",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "bens públicos"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -23315,54 +23267,6 @@
     "confidence": "high",
     "notes": "Translated as 'saque forçado' to denote a protocol guarantee rather than an act of aggression, aligning with standard pt-BR crypto terminology."
   },
-  "rollups": {
-    "term": "rollups",
-    "aliases": [
-      "agrupamentos"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "rollup"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "rollups",
-        "example": "Os rollups executam transações offchain e enviam os dados comprimidos para a rede Ethereum."
-      },
-      "heading": {
-        "term": "Rollups"
-      },
-      "tag": {
-        "term": "Rollup"
-      },
-      "ui": {
-        "term": "Rollups"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "rollup",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "rollups"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Widely adopted as a loanword in Brazilian Portuguese."
-  },
   "settlement": {
     "term": "liquidação",
     "aliases": [
@@ -23410,52 +23314,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Accurately conveys transaction finality, identical to traditional financial contexts."
-  },
-  "state channels": {
-    "term": "canais de estado",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "canal de estado"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "canais de estado",
-        "example": "As duas partes utilizaram canais de estado para trocar milhares de transações instantaneamente."
-      },
-      "heading": {
-        "term": "Canais de Estado"
-      },
-      "tag": {
-        "term": "Canal de Estado"
-      },
-      "ui": {
-        "term": "Canais de Estado"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "canal de estado",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "canais de estado"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "vazão",

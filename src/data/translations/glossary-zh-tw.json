@@ -2879,38 +2879,38 @@
     "notes": "Per-term keep_latin override (policy 6.5): Taiwanese crypto writing and wallets use Gas, and so do the compounds (Gas 費, Gas 價格, Gas 限制). 燃料 is an alias."
   },
   "rollup": {
-    "term": "匯總",
+    "term": "Rollup",
     "aliases": [
-      "Rollup",
+      "匯總",
       "卷疊"
     ],
-    "transliteration": "huìzǒng",
+    "transliteration": null,
     "morphology": {
       "noun": {
-        "singular": "匯總"
+        "singular": "Rollup"
       },
       "verb": null,
       "adjective": null,
       "agent": null,
       "negation": null,
       "compounds": {
-        "optimistic-rollup": "樂觀匯總",
-        "zk-rollup": "零知識匯總"
+        "optimistic-rollup": "樂觀 Rollup",
+        "zk-rollup": "零知識 Rollup"
       }
     },
     "contexts": {
       "prose": {
-        "term": "匯總",
-        "example": "匯總技術透過在鏈下處理交易來大幅提升以太坊的擴容能力。"
+        "term": "Rollup",
+        "example": "Rollup 透過在鏈下處理交易來大幅提升以太坊的擴容能力。"
       },
       "heading": {
-        "term": "匯總"
+        "term": "Rollup"
       },
       "tag": {
-        "term": "匯總"
+        "term": "Rollup"
       },
       "ui": {
-        "term": "匯總網路"
+        "term": "Rollup"
       }
     },
     "grammar": {
@@ -2921,8 +2921,8 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "medium",
-    "notes": "Translated as 匯總 per traditional localized documentation, though 'Rollup' is frequently retained in Latin script."
+    "confidence": "high",
+    "notes": "Keep Latin 'Rollup' (keep_latin override) for singular, plural and compounds. 匯總 and 卷疊 are accepted aliases, but prefer Rollup."
   },
   "ethereum improvement proposal (eip)": {
     "term": "以太坊改進提案",
@@ -4079,7 +4079,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "zk-rollup": "ZK 卷積"
+        "zk-rollup": "ZK Rollup"
       }
     },
     "contexts": {
@@ -4554,9 +4554,9 @@
   "optimistic rollup": {
     "term": "樂觀 Rollup",
     "aliases": [
-      "樂觀卷積",
       "樂觀卷疊",
-      "Optimistic Rollup"
+      "Optimistic Rollup",
+      "樂觀匯總"
     ],
     "transliteration": "le guan Rollup",
     "morphology": {
@@ -4595,7 +4595,7 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "Hybrid term standard for Traditional Chinese crypto usage."
+    "notes": "Keep 'Rollup' in Latin, one space after the Han characters: 樂觀 Rollup."
   },
   "ethereum request for comments (erc)": {
     "term": "以太坊意見徵求稿 (ERC)",
@@ -4839,7 +4839,7 @@
       "agent": null,
       "negation": null,
       "compounds": {
-        "zk-rollup": "零知識卷積"
+        "zk-rollup": "零知識 Rollup"
       }
     },
     "contexts": {
@@ -5547,7 +5547,7 @@
       "negation": null,
       "compounds": {
         "zero-knowledge-proof": "零知識證明",
-        "zk-rollup": "零知識卷疊"
+        "zk-rollup": "零知識 Rollup"
       }
     },
     "contexts": {
@@ -6644,7 +6644,7 @@
     "contexts": {
       "prose": {
         "term": "有效性證明",
-        "example": "ZK Rollup 依賴有效性證明來確保批量交易的正確性。"
+        "example": "零知識 Rollup 依賴有效性證明來確保批量交易的正確性。"
       },
       "heading": {
         "term": "有效性證明"
@@ -8248,7 +8248,7 @@
     "contexts": {
       "prose": {
         "term": "欺詐證明",
-        "example": "樂觀卷疊依賴欺詐證明來確保鏈下交易的有效性。"
+        "example": "樂觀 Rollup 依賴欺詐證明來確保鏈下交易的有效性。"
       },
       "heading": {
         "term": "欺詐證明"
@@ -8421,7 +8421,7 @@
     "contexts": {
       "prose": {
         "term": "丹克分片",
-        "example": "丹克分片是以太坊擴容路線圖中的重要里程碑，旨在大幅降低卷疊網路的數據可用性成本。"
+        "example": "丹克分片是以太坊擴容路線圖中的重要里程碑，旨在大幅降低 Rollup 網路的數據可用性成本。"
       },
       "heading": {
         "term": "丹克分片"
@@ -11789,14 +11789,16 @@
     "notes": null
   },
   "zero-knowledge rollup": {
-    "term": "零知識卷疊",
+    "term": "零知識 Rollup",
     "aliases": [
-      "ZK rollup"
+      "ZK Rollup",
+      "零知識卷疊",
+      "零知識匯總"
     ],
-    "transliteration": "líng zhī shì juǎn dié",
+    "transliteration": "líng zhī shì Rollup",
     "morphology": {
       "noun": {
-        "singular": "零知識卷疊"
+        "singular": "零知識 Rollup"
       },
       "verb": null,
       "adjective": null,
@@ -11806,17 +11808,17 @@
     },
     "contexts": {
       "prose": {
-        "term": "零知識卷疊",
-        "example": "零知識卷疊透過在鏈下處理交易來大幅提升網路的擴展性。"
+        "term": "零知識 Rollup",
+        "example": "零知識 Rollup 透過在鏈下處理交易來大幅提升網路的擴展性。"
       },
       "heading": {
-        "term": "零知識卷疊"
+        "term": "零知識 Rollup"
       },
       "tag": {
-        "term": "零知識卷疊"
+        "term": "零知識 Rollup"
       },
       "ui": {
-        "term": "零知識卷疊"
+        "term": "零知識 Rollup"
       }
     },
     "grammar": {
@@ -11827,8 +11829,8 @@
     },
     "plurals": null,
     "source": "llm",
-    "confidence": "medium",
-    "notes": "Rollup is commonly transliterated as 卷疊 or left as Rollup in the local community."
+    "confidence": "high",
+    "notes": "Keep 'Rollup' in Latin: 零知識 Rollup, one space before Rollup. ZK Rollup is an accepted alias."
   },
   "chainlink": {
     "term": "切林克",
@@ -13710,48 +13712,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Proper noun referring to the first Ethereum release."
-  },
-  "public goods": {
-    "term": "公共財",
-    "aliases": [
-      "公共物品"
-    ],
-    "transliteration": "gōng gòng cái",
-    "morphology": {
-      "noun": {
-        "singular": "公共財"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "公共財",
-        "example": "資助公共財對以太坊生態系來說至關重要。"
-      },
-      "heading": {
-        "term": "公共財"
-      },
-      "tag": {
-        "term": "公共財"
-      },
-      "ui": {
-        "term": "公共財"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "In economics terms for Traditional Chinese (Taiwan), '公共財' is the standard translation."
   },
   "tx": {
     "term": "TX",
@@ -21274,7 +21234,7 @@
     "contexts": {
       "prose": {
         "term": "錯誤證明",
-        "example": "樂觀匯總依賴錯誤證明來挑戰無效的狀態轉換。"
+        "example": "樂觀 Rollup 依賴錯誤證明來挑戰無效的狀態轉換。"
       },
       "heading": {
         "term": "錯誤證明"
@@ -21340,50 +21300,6 @@
     "confidence": "high",
     "notes": "Uses standard financial terminology for withdrawal ('提款') to convey a routine protocol right rather than a hostile action."
   },
-  "rollups": {
-    "term": "匯總",
-    "aliases": [
-      "Rollups",
-      "Rollup",
-      "卷積"
-    ],
-    "transliteration": "huizong",
-    "morphology": {
-      "noun": {
-        "singular": "匯總"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "匯總",
-        "example": "匯總將多筆交易打包在一起處理，從而大幅提高網路吞吐量。"
-      },
-      "heading": {
-        "term": "匯總"
-      },
-      "tag": {
-        "term": "匯總"
-      },
-      "ui": {
-        "term": "匯總"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "While 'Rollup' is frequently used untranslated in everyday discourse, '匯總' is the accepted standard Traditional Chinese translation."
-  },
   "settlement": {
     "term": "結算",
     "aliases": [
@@ -21425,46 +21341,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Appropriately captures the finality of transaction clearing in L1/L2 contexts, unlike simple payment terms."
-  },
-  "state channels": {
-    "term": "狀態通道",
-    "aliases": [],
-    "transliteration": "zhuangtai tongdao",
-    "morphology": {
-      "noun": {
-        "singular": "狀態通道"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "狀態通道",
-        "example": "狀態通道允許參與者在鏈下進行多次交易，僅將最終結果提交至主網。"
-      },
-      "heading": {
-        "term": "狀態通道"
-      },
-      "tag": {
-        "term": "狀態通道"
-      },
-      "ui": {
-        "term": "狀態通道"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "吞吐量",

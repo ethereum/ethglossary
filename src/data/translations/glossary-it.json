@@ -15106,54 +15106,6 @@
     "confidence": "high",
     "notes": "Proper noun referring to the first Ethereum network release; typically left untranslated."
   },
-  "public goods": {
-    "term": "beni pubblici",
-    "aliases": [
-      "bene pubblico"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "bene pubblico"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "beni pubblici",
-        "example": "Ethereum supporta il finanziamento dei beni pubblici, come il software open source e l'infrastruttura condivisa."
-      },
-      "heading": {
-        "term": "Beni Pubblici"
-      },
-      "tag": {
-        "term": "Beni Pubblici"
-      },
-      "ui": {
-        "term": "Beni pubblici"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "bene pubblico",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "beni pubblici"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -23517,52 +23469,6 @@
     "confidence": "high",
     "notes": "Sostituisce il termine letterale 'forzato' per enfatizzare il diritto dell'utente a recuperare i fondi come garanzia del protocollo."
   },
-  "rollups": {
-    "term": "rollup",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "rollup"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "rollup",
-        "example": "I rollup elaborano le transazioni offchain per poi pubblicare i dati sulla rete principale."
-      },
-      "heading": {
-        "term": "Rollup"
-      },
-      "tag": {
-        "term": "rollup"
-      },
-      "ui": {
-        "term": "Rollup"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "rollup",
-      "two": "rollup",
-      "few": "rollup",
-      "many": "rollup",
-      "other": "rollup"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Rimane invariabile al plurale in italiano."
-  },
   "settlement": {
     "term": "regolamento",
     "aliases": [
@@ -23613,52 +23519,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Termine standard nel settore finanziario italiano che trasmette accuratamente il concetto di finalità di un'operazione."
-  },
-  "state channels": {
-    "term": "canale di stato",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "canale di stato"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "canali di stato",
-        "example": "I canali di stato consentono a due parti di eseguire scambi multipli e istantanei senza intasare la blockchain principale."
-      },
-      "heading": {
-        "term": "Canali di Stato"
-      },
-      "tag": {
-        "term": "canali-di-stato"
-      },
-      "ui": {
-        "term": "Canali di Stato"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "canale di stato",
-      "two": "canali di stato",
-      "few": "canali di stato",
-      "many": "canali di stato",
-      "other": "canali di stato"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Definito al singolare come 'canale di stato' sebbene la chiave sia al plurale."
   },
   "throughput": {
     "term": "capacità transazionale",

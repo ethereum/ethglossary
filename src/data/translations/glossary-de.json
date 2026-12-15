@@ -7438,7 +7438,9 @@
     "term": "Zustandskanal",
     "aliases": [
       "Statuskanal",
-      "State Channel"
+      "State Channel",
+      "Statuskanäle",
+      "State-Channels"
     ],
     "transliteration": null,
     "morphology": {
@@ -15432,56 +15434,6 @@
     "confidence": "high",
     "notes": "Kept in English as it refers to a specific Ethereum network upgrade/era."
   },
-  "public goods": {
-    "term": "Öffentliche Güter",
-    "aliases": [
-      "Gemeingüter"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Öffentliches Gut"
-      },
-      "verb": null,
-      "adjective": "öffentlich",
-      "agent": null,
-      "negation": "Private Güter",
-      "compounds": {
-        "public-goods-funding": "Finanzierung öffentlicher Güter"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "öffentliche Güter",
-        "example": "Das Netzwerk fördert die Entwicklung von Software als öffentliche Güter."
-      },
-      "heading": {
-        "term": "Öffentliche Güter"
-      },
-      "tag": {
-        "term": "Öffentliche Güter"
-      },
-      "ui": {
-        "term": "Öffentliche Güter"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "Öffentliches Gut",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "Öffentliche Güter"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -18220,7 +18172,8 @@
   "public good": {
     "term": "öffentliches Gut",
     "aliases": [
-      "Gemeingut"
+      "Gemeingut",
+      "Gemeingüter"
     ],
     "transliteration": null,
     "morphology": {
@@ -24100,54 +24053,6 @@
     "confidence": "high",
     "notes": "Translated to sound like a secure protocol right rather than an aggressive act (avoiding 'erzwungene')."
   },
-  "rollups": {
-    "term": "Rollups",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Rollup"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "rollup-technology": "Rollup-Technologie"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "Rollups",
-        "example": "Rollups bündeln Hunderte von Transaktionen Offchain, bevor sie diese als ein Paket an das Mainnet senden."
-      },
-      "heading": {
-        "term": "Rollups"
-      },
-      "tag": {
-        "term": "Rollups"
-      },
-      "ui": {
-        "term": "Rollups"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "Rollup",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "Rollups"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "settlement": {
     "term": "Abwicklung",
     "aliases": [
@@ -24200,57 +24105,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Used 'Abwicklung' to capture the financial and state-finalizing nature of settlement, distinguishing it from mere payment."
-  },
-  "state channels": {
-    "term": "Zustandskanäle",
-    "aliases": [
-      "Statuskanäle",
-      "State-Channels"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "Zustandskanal"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "state-channel-network": "Zustandskanal-Netzwerk"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "Zustandskanäle",
-        "example": "Zustandskanäle ermöglichen direkte, gebührenfreie Transaktionen zwischen zwei Parteien Offchain."
-      },
-      "heading": {
-        "term": "Zustandskanäle"
-      },
-      "tag": {
-        "term": "Zustandskanäle"
-      },
-      "ui": {
-        "term": "Zustandskanäle"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "Zustandskanal",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "Zustandskanäle"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "Transaktionsdurchsatz",

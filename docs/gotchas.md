@@ -144,3 +144,7 @@ Wrangler is gone from the repo; do not add it back. The app is a plain Node serv
 ## 16. The public host is `glossary.ethereum.org`, behind a TLS-terminating proxy
 
 The container is reached over plain http, so the request URL says `http://`. Build every absolute URL through `requestOrigin()` (see item 8). Consumers should call the URL, not the GitHub repo path; the repo is `github.com/ethereum/ethglossary`.
+
+## 17. Every new concept term gets a plural it was not given
+
+`src/lib/glossary-data.ts` derives a regular plural for each `concept` and `cryptographic-primitive` surface form and adds it to the surface-form index, so `/filter` and `/style-guide/{termId}` both resolve it. Adding a term or alias can therefore add a match you did not write: `claim` would have brought in `claims`, which in prose is mostly "false claims". After a data change, check the plural of anything new. Fix a wrong one with `forms.plural`, which replaces the derived plural of the term and base (irregular) or an `EXCLUDED_PLURALS` entry (dominated by another meaning); an acronym plural is opt-in through `ACRONYM_PLURALS`. Look up a lowercase key with a `Map` or `Object.hasOwn`, never a bare object literal: during development the "constructor" entry read `Object.prototype.constructor` out of one and crashed the module at load.

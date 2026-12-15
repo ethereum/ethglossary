@@ -44,7 +44,7 @@ Auto-generated OpenAPI from the same Zod schemas used for runtime validation is 
 ├── migrations/                      # Postgres schema, append-only .sql; see "Database"
 ├── .github/workflows/docker.yml     # builds and publishes the image on push to main, and preview images for labeled PRs
 ├── .github/workflows/preview-cleanup.yml # deletes a closed PR's preview images from GHCR
-├── .github/workflows/ci.yml         # type check, uid check, bundle -- on every pull request
+├── .github/workflows/ci.yml         # type check, uid check, unit tests, bundle -- on every pull request
 ├── docs/
 │   ├── api-spec.md                  # internal planning spec
 │   ├── data-shape.md                # GlossaryTerm / TranslationEntry shapes; script_rule reconciliation
@@ -56,6 +56,7 @@ Auto-generated OpenAPI from the same Zod schemas used for runtime validation is 
 │   ├── audit-glossary.mjs           # audit data vs v1 policy; outputs Markdown
 │   ├── build-server.mjs             # esbuild: src/server.ts -> dist/server.js; the ?island loader
 │   ├── term-uid.mjs                 # mint / backfill / check the stable term uid
+│   ├── test.mjs                     # pnpm test: bundles src/**/*.test.ts with esbuild, runs node --test
 │   ├── export-feedback.mjs          # maintainers: feedback as JSONL for review
 │   ├── resolve-feedback.mjs         # maintainers: mark suggestions/proposals accepted or declined
 │   ├── remove-user.mjs              # maintainers: tombstone, ban, optionally purge an account
@@ -152,7 +153,8 @@ For exact request/response shapes use `/openapi.json` as the source of truth.
 2. `forms.base`
 3. Aliases (string or object form)
 4. Avoid-list entries (so `on-chain` resolves to `onchain`)
-5. On a miss, the `id` of an entry merged into another (`RETIRED_IDS` in `src/lib/glossary-data.ts`: `web-3-0` -> `web3`). Not part of the surface-form index, so `/filter` never matches it
+5. Derived plurals (`validators` -> `validator`), added only where no other surface form (including `forms.plural`, `forms.adjective` and the `id` slug) already claims the key; an acronym plural that collides fails the load instead. `/filter` matches them too; see "Plural fallback" in `docs/design-decisions.md`
+6. On a miss, the `id` of an entry merged into another (`RETIRED_IDS` in `src/lib/glossary-data.ts`: `web-3-0` -> `web3`). Not part of the surface-form index, so `/filter` never matches it
 
 Misses return 404 with a `suggestions` array.
 
@@ -318,8 +320,9 @@ Rules that are easy to get wrong:
   Pass `hideArrow` for icon-only links, and always give those an `aria-label`.
 - **Term URLs are built from `id`, and `id` is indexed separately.**
   `resolveTerm()` indexes the canonical key, `forms.base`, aliases and avoid
-  forms -- plus the `id` slug in a final pass. That last pass is what makes
-  the 200-of-532 terms whose id differs from their key reachable at all.
+  forms -- plus the `id` slug in a later pass, which wins those collisions.
+  That pass is what makes the 200-of-532 terms whose id differs from their
+  key reachable at all. Derived plurals come after it and never displace a key.
 - **Icons are Lucide imports at the call site.** `import thumbsUp from
   "lucide-static/icons/thumbs-up.svg"`, then `<Icon svg={thumbsUp} />`. The
   esbuild text loader resolves the import to source text, so there is no
@@ -471,8 +474,8 @@ API serves.
   records one; the Versions rail should collapse inverse snapshots minutes
   apart.
 - **A missing or duplicated `uid` fails the image build and the CI check**,
-  because the data module refuses to load without one. Run `pnpm run check`
-  and `pnpm run check:uids` before opening a PR. CI also rebuilds the
+  because the data module refuses to load without one. Run `pnpm run check`,
+  `pnpm run check:uids` and `pnpm test` before opening a PR. CI also rebuilds the
   stylesheet and font subsets and fails if the committed copies are stale.
 - **Look at the data** locally with `pnpm run db:psql`, or `pnpm run db:ui`
   for pgweb at `http://127.0.0.1:8081` (read-only; tunnel the port over SSH
@@ -699,6 +702,13 @@ ssh -L 8787:127.0.0.1:8787 host
 ```bash
 pnpm run check     # tsc --noEmit
 ```
+
+### Unit tests
+```bash
+pnpm test          # src/**/*.test.ts, bundled by esbuild and run with node --test
+```
+
+Tests sit beside the module they cover (`src/lib/glossary-data.test.ts`, `src/lib/content-filter.test.ts`) and import the real code; esbuild bundles them because the data modules import JSON without import attributes, which Node cannot load directly.
 
 ### Build the viewer assets
 ```bash

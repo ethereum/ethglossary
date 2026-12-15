@@ -3181,7 +3181,9 @@
   "rollup": {
     "term": "Rollup",
     "aliases": [
-      "Toplama"
+      "Toplama",
+      "toplamalar",
+      "rollup'lar"
     ],
     "transliteration": null,
     "morphology": {
@@ -14938,56 +14940,6 @@
     "confidence": "high",
     "notes": "As an Ethereum milestone name, 'Frontier' is heavily treated as a proper noun and rarely translated to 'Sınır'."
   },
-  "public goods": {
-    "term": "kamusal mallar",
-    "aliases": [
-      "kamu malları"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "kamusal mal"
-      },
-      "verb": null,
-      "adjective": "kamusal",
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "public-goods-funding": "kamusal mal fonlaması"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "kamusal malları",
-        "example": "Ethereum ekosistemi, kamusal malları desteklemek için çeşitli bağış ve fonlama mekanizmaları kullanır."
-      },
-      "heading": {
-        "term": "Kamusal Mallar"
-      },
-      "tag": {
-        "term": "kamusal mallar"
-      },
-      "ui": {
-        "term": "Kamusal Mallar"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "kamusal mal",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "kamusal mallar"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -17705,7 +17657,8 @@
     "aliases": [
       "kamusal fayda",
       "kamu yararı",
-      "kamusal mal"
+      "kamusal mal",
+      "kamusal mallar"
     ],
     "transliteration": null,
     "morphology": {
@@ -23491,59 +23444,6 @@
     "confidence": "high",
     "notes": "Avoids 'zorunlu' (mandatory) to ensure it conveys a user-initiated action enforcing a protocol rule, not an obligation forced upon the user."
   },
-  "rollups": {
-    "term": "toplamalar",
-    "aliases": [
-      "rollup'lar"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "toplama"
-      },
-      "verb": {
-        "infinitive": "toplamak",
-        "participle": "toplayan"
-      },
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "rollup-contract": "toplama sözleşmesi"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "toplamalar",
-        "example": "İşlemleri zincir dışında işleyen ve L1 üzerinde güvence altına alan toplamalar, Ethereum'un temel ölçeklendirme çözümüdür."
-      },
-      "heading": {
-        "term": "Toplamalar"
-      },
-      "tag": {
-        "term": "toplamalar"
-      },
-      "ui": {
-        "term": "Toplamalar"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "toplama",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "toplamalar"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "settlement": {
     "term": "uzlaşma",
     "aliases": [
@@ -23596,56 +23496,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Used in the context of reaching finality and protocol truth on L1, commonly referred to as 'uzlaşma katmanı' (settlement layer)."
-  },
-  "state channels": {
-    "term": "durum kanalları",
-    "aliases": [
-      "durum kanalı"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "durum kanalı"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "state-channel-network": "durum kanalı ağı"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "durum kanalları",
-        "example": "Kullanıcılar, durum kanalları aracılığıyla ana zincire yük bindirmeden anında ve ücretsiz işlem yapabilirler."
-      },
-      "heading": {
-        "term": "Durum Kanalları"
-      },
-      "tag": {
-        "term": "durum-kanallari"
-      },
-      "ui": {
-        "term": "Durum Kanalları"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "durum kanalı",
-      "two": null,
-      "few": null,
-      "many": null,
-      "other": "durum kanalları"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "işlem kapasitesi",

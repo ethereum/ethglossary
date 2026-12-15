@@ -15250,52 +15250,6 @@
     "confidence": "high",
     "notes": "Proper noun referring to a milestone; left untranslated in Polish Ethereum discourse."
   },
-  "public goods": {
-    "term": "dobra publiczne",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "dobro publiczne"
-      },
-      "verb": null,
-      "adjective": "publiczny",
-      "agent": null,
-      "negation": null,
-      "compounds": null
-    },
-    "contexts": {
-      "prose": {
-        "term": "dobra publiczne",
-        "example": "Finansowanie dóbr publicznych jest kluczowe dla zrównoważonego rozwoju ekosystemu."
-      },
-      "heading": {
-        "term": "Dobra publiczne"
-      },
-      "tag": {
-        "term": "Dobra publiczne"
-      },
-      "ui": {
-        "term": "Dobra publiczne"
-      }
-    },
-    "grammar": {
-      "gender": "neuter",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "formal"
-    },
-    "plurals": {
-      "one": "dobro publiczne",
-      "two": "dobra publiczne",
-      "few": "dobra publiczne",
-      "many": "dóbr publicznych",
-      "other": "dobra publicznego"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -23761,54 +23715,6 @@
     "confidence": "high",
     "notes": "Sounds like a standard protocol procedure rather than a hostile action."
   },
-  "rollups": {
-    "term": "rollupy",
-    "aliases": [
-      "rollup"
-    ],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "rollup"
-      },
-      "verb": null,
-      "adjective": "rollupowy",
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "rollupy",
-        "example": "Optymistyczne rollupy zakładają poprawność transakcji, chyba że zostanie udowodnione coś przeciwnego."
-      },
-      "heading": {
-        "term": "Rollupy"
-      },
-      "tag": {
-        "term": "Rollup"
-      },
-      "ui": {
-        "term": "Wybierz rollup"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "rollup",
-      "two": "rollupy",
-      "few": "rollupy",
-      "many": "rollupów",
-      "other": "rollupa"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Maintained as a phonetic loanword since literally translating to 'zwijki' is not practiced in the Polish community."
-  },
   "settlement": {
     "term": "rozrachunek",
     "aliases": [
@@ -23861,52 +23767,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Better captures cryptographic/financial finality than general 'rozliczenie' (clearing)."
-  },
-  "state channels": {
-    "term": "kanały stanu",
-    "aliases": [],
-    "transliteration": null,
-    "morphology": {
-      "noun": {
-        "singular": "kanał stanu"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "kanały stanu",
-        "example": "Kanały stanu umożliwiają uczestnikom przeprowadzanie wielu transakcji bez natychmiastowego zapisywania każdej z nich na blockchainie."
-      },
-      "heading": {
-        "term": "Kanały Stanu"
-      },
-      "tag": {
-        "term": "Kanały stanu"
-      },
-      "ui": {
-        "term": "Otwórz kanał stanu"
-      }
-    },
-    "grammar": {
-      "gender": "masculine",
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": {
-      "one": "kanał stanu",
-      "two": "kanały stanu",
-      "few": "kanały stanu",
-      "many": "kanałów stanu",
-      "other": "kanału stanu"
-    },
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
   },
   "throughput": {
     "term": "przepustowość",

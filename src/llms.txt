@@ -44,7 +44,7 @@ Identifier casing -- camelCase, snake_case, PascalCase, kebab-case, SCREAMING_SN
 
 ### Content filtering
 
-POST /api/v1/filter accepts source text (markdown or JSON) and a target language. It strips non-translatable content (code blocks, URLs, inline code), matches glossary terms, and returns translations sorted by occurrence count.
+POST /api/v1/filter accepts source text (markdown or JSON) and a target language. It strips non-translatable content (code blocks, URLs, inline code), matches glossary terms, and returns translations sorted by occurrence count. Regular English plurals of countable terms match too (validators, full nodes, NFTs) and are reported under the singular entry.
 
 ## Languages
 

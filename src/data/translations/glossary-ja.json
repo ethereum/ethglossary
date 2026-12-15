@@ -13562,48 +13562,6 @@
     "confidence": "high",
     "notes": "Transliterated as a proper noun referring to the specific Ethereum network upgrade."
   },
-  "public goods": {
-    "term": "公共財",
-    "aliases": [
-      "パブリック・グッズ"
-    ],
-    "transliteration": "kōkyōzai",
-    "morphology": {
-      "noun": {
-        "singular": "公共財"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "公共財",
-        "example": "イーサリアムのエコシステムは公共財への資金提供を積極的に支援しています。"
-      },
-      "heading": {
-        "term": "公共財"
-      },
-      "tag": {
-        "term": "公共財"
-      },
-      "ui": {
-        "term": "公共財"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": null,
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": null
-  },
   "tx": {
     "term": "TX",
     "aliases": [
@@ -15945,7 +15903,8 @@
   "public good": {
     "term": "公共財",
     "aliases": [
-      "パブリックグッド"
+      "パブリックグッド",
+      "パブリック・グッズ"
     ],
     "transliteration": "koukyouzai",
     "morphology": {
@@ -21078,49 +21037,6 @@
     "confidence": "high",
     "notes": "'強制' properly conveys a protocol-level override right (forceful execution) rather than a malicious act."
   },
-  "rollups": {
-    "term": "ロールアップ",
-    "aliases": [],
-    "transliteration": "rōruappu",
-    "morphology": {
-      "noun": {
-        "singular": "ロールアップ"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {
-        "optimistic-rollup": "オプティミスティック・ロールアップ",
-        "zk-rollup": "ZKロールアップ"
-      }
-    },
-    "contexts": {
-      "prose": {
-        "term": "ロールアップ",
-        "example": "ロールアップはトランザクションをオフチェーンで処理し、イーサリアムのスケーラビリティを向上させます。"
-      },
-      "heading": {
-        "term": "ロールアップ"
-      },
-      "tag": {
-        "term": "ロールアップ"
-      },
-      "ui": {
-        "term": "ロールアップ"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Always singular in Japanese, despite English plural form."
-  },
   "settlement": {
     "term": "セトルメント",
     "aliases": [
@@ -21164,46 +21080,6 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Using transliterated katakana 'セトルメント' avoids 'payment' confusion and properly captures cryptographic finality in L2 architecture."
-  },
-  "state channels": {
-    "term": "ステート・チャネル",
-    "aliases": [],
-    "transliteration": "sutēto chaneru",
-    "morphology": {
-      "noun": {
-        "singular": "ステート・チャネル"
-      },
-      "verb": null,
-      "adjective": null,
-      "agent": null,
-      "negation": null,
-      "compounds": {}
-    },
-    "contexts": {
-      "prose": {
-        "term": "ステート・チャネル",
-        "example": "ステート・チャネルを使用することで、参加者は即座にオフチェーンで状態の更新を行うことができます。"
-      },
-      "heading": {
-        "term": "ステート・チャネル"
-      },
-      "tag": {
-        "term": "ステート・チャネル"
-      },
-      "ui": {
-        "term": "ステート・チャネル"
-      }
-    },
-    "grammar": {
-      "gender": null,
-      "animacy": "inanimate",
-      "part_of_speech": "noun",
-      "formality": "neutral"
-    },
-    "plurals": null,
-    "source": "llm",
-    "confidence": "high",
-    "notes": "Multi-word compound explicitly separated by a middle dot as requested."
   },
   "throughput": {
     "term": "スループット",
