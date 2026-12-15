@@ -2,7 +2,8 @@
   "attestation": {
     "term": "uthibitisho",
     "aliases": [
-      "ushuhuda"
+      "ushuhuda",
+      "kura ya mhakikishaji"
     ],
     "transliteration": null,
     "morphology": {
@@ -14,7 +15,7 @@
         "participle": "inayothibitisha"
       },
       "adjective": null,
-      "agent": "mthibitishaji",
+      "agent": "mtoa uthibitisho",
       "negation": "kutothibitisha",
       "compounds": {
         "attestation-reward": "tuzo ya uthibitisho"
@@ -49,6 +50,52 @@
       "other": "mathibitisho"
     },
     "source": "llm",
+    "confidence": "high",
+    "notes": "Use kura ya mhakikishaji for attestation if proof/uthibitisho is in the same passage; otherwise use uthibitisho. Attester is mtoa uthibitisho."
+  },
+  "attester": {
+    "term": "mtoa uthibitisho",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "mtoa uthibitisho"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "mtoa uthibitisho",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "mtoa uthibitisho",
+        "example": "Katika mfumo wa uthibitisho wa hisa, mtoa uthibitisho husaini na kusambaza kura yake kwa kila epoki."
+      },
+      "heading": {
+        "term": "Mtoa uthibitisho"
+      },
+      "tag": {
+        "term": "Mtoa uthibitisho"
+      },
+      "ui": {
+        "term": "Mtoa uthibitisho"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "mtoa uthibitisho",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "watoa uthibitisho"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
     "confidence": "high",
     "notes": null
   },

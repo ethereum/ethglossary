@@ -9,7 +9,10 @@
       "noun": {
         "singular": "साक्षांकन"
       },
-      "verb": null,
+      "verb": {
+        "infinitive": "साक्षांकन करणे",
+        "participle": null
+      },
       "adjective": null,
       "agent": "साक्षांकनकर्ता",
       "negation": "विना-साक्षांकन",
@@ -46,6 +49,54 @@
       "other": "साक्षांकने"
     },
     "source": "llm",
+    "confidence": "high",
+    "notes": null
+  },
+  "attester": {
+    "term": "साक्षांकनकर्ता",
+    "aliases": [
+      "अटेस्टर"
+    ],
+    "transliteration": "sākṣāṅkankartā",
+    "morphology": {
+      "noun": {
+        "singular": "साक्षांकनकर्ता"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "साक्षांकनकर्ता",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "साक्षांकनकर्ता",
+        "example": "प्रूफ-ऑफ-स्टेक इथेरियममध्ये, साक्षांकनकर्ता चेनच्या हेडवर मतदान करतो."
+      },
+      "heading": {
+        "term": "साक्षांकनकर्ता"
+      },
+      "tag": {
+        "term": "साक्षांकनकर्ता"
+      },
+      "ui": {
+        "term": "साक्षांकनकर्ता"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "साक्षांकनकर्ता",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "साक्षांकनकर्ते"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
     "confidence": "high",
     "notes": null
   },

@@ -2,16 +2,19 @@
   "attestation": {
     "term": "證明",
     "aliases": [
-      "見證"
+      "驗證者投票"
     ],
     "transliteration": "zhèng míng",
     "morphology": {
       "noun": {
         "singular": "證明"
       },
-      "verb": null,
+      "verb": {
+        "infinitive": "證明",
+        "participle": null
+      },
       "adjective": null,
-      "agent": "證明者",
+      "agent": "證明人",
       "negation": null,
       "compounds": {
         "attestation_committee": "證明委員會"
@@ -41,7 +44,47 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "In Ethereum PoS context, attestation is typically translated as 證明."
+    "notes": "Use 驗證者投票 for attestation if proof/證明 is in the same passage; otherwise use 證明. Attester is 證明人 (never 證明者, prover)."
+  },
+  "attester": {
+    "term": "證明人",
+    "aliases": [],
+    "transliteration": "zhèng míng rén",
+    "morphology": {
+      "noun": {
+        "singular": "證明人"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "證明人",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "證明人",
+        "example": "在以太坊權益證明機制中，驗證者會輪流擔任證明人，對區塊鏈的最新狀態進行投票。"
+      },
+      "heading": {
+        "term": "證明人"
+      },
+      "tag": {
+        "term": "證明人"
+      },
+      "ui": {
+        "term": "證明人"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": "Always use 證明人 for attester; never use 證明者 (which means prover)."
   },
   "bridge": {
     "term": "跨鏈橋",
@@ -11623,7 +11666,6 @@
   "justified": {
     "term": "已證明",
     "aliases": [
-      "證明",
       "已確認"
     ],
     "transliteration": "yǐ zhèng míng",

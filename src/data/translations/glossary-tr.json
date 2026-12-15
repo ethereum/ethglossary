@@ -15,7 +15,7 @@
         "participle": "onaylayan"
       },
       "adjective": "onaylı",
-      "agent": "onaylayıcı",
+      "agent": "onaylayan",
       "negation": "onaysız",
       "compounds": {
         "attestation-reward": "onay ödülü"
@@ -52,6 +52,52 @@
     "source": "llm",
     "confidence": "high",
     "notes": "In Ethereum consensus, 'attestation' is widely translated as 'onay' or 'tasdik' to represent a validator's vote."
+  },
+  "attester": {
+    "term": "onaylayan",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "onaylayan"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "onaylayan",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "onaylayan",
+        "example": "Her bir slotta, seçilen onaylayanlar zincirin başı ve kontrol noktaları hakkında oylarını yayınlarlar."
+      },
+      "heading": {
+        "term": "Onaylayan"
+      },
+      "tag": {
+        "term": "onaylayan"
+      },
+      "ui": {
+        "term": "Onaylayan"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "onaylayan",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "onaylayanlar"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "köprü",

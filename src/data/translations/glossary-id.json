@@ -15,7 +15,7 @@
         "participle": "diatestasi"
       },
       "adjective": null,
-      "agent": null,
+      "agent": "pemberi atestasi",
       "negation": "bukan atestasi",
       "compounds": {}
     },
@@ -44,6 +44,49 @@
     "source": "llm",
     "confidence": "high",
     "notes": "A loanword widely used in technical documentation to mean the specific PoS attestation."
+  },
+  "attester": {
+    "term": "pemberi atestasi",
+    "aliases": [
+      "pembuat atestasi",
+      "pengesah"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "pemberi atestasi"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "pemberi atestasi",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "pemberi atestasi",
+        "example": "Setiap epoch, pemberi atestasi menandatangani dan menyiarkan suaranya pada head rantai."
+      },
+      "heading": {
+        "term": "Pemberi Atestasi"
+      },
+      "tag": {
+        "term": "Pemberi atestasi"
+      },
+      "ui": {
+        "term": "Pemberi Atestasi"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "jembatan",

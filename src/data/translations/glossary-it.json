@@ -50,6 +50,52 @@
     "confidence": "high",
     "notes": null
   },
+  "attester": {
+    "term": "attestatore",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "attestatore"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "attestatore",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "attestatore",
+        "example": "Un validatore agisce come attestatore quando firma e trasmette il proprio voto sulla testa della catena."
+      },
+      "heading": {
+        "term": "Attestatore"
+      },
+      "tag": {
+        "term": "attestatore"
+      },
+      "ui": {
+        "term": "Attestatore"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "attestatore",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "attestatori"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
+  },
   "bridge": {
     "term": "ponte",
     "aliases": [

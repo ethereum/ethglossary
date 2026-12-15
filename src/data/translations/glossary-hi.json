@@ -10,7 +10,10 @@
       "noun": {
         "singular": "अनुप्रमाणन"
       },
-      "verb": null,
+      "verb": {
+        "infinitive": "अनुप्रमाणित करना",
+        "participle": null
+      },
       "adjective": "अनुप्रमाणित",
       "agent": "अनुप्रमाणक",
       "negation": "गैर-अनुप्रमाणन",
@@ -45,6 +48,54 @@
       "other": "अनुप्रमाणन"
     },
     "source": "llm",
+    "confidence": "high",
+    "notes": null
+  },
+  "attester": {
+    "term": "अनुप्रमाणक",
+    "aliases": [
+      "अनुप्रमाणनकर्ता"
+    ],
+    "transliteration": "anupramāṇak",
+    "morphology": {
+      "noun": {
+        "singular": "अनुप्रमाणक"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "अनुप्रमाणक",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "अनुप्रमाणक",
+        "example": "प्रूफ-ऑफ़-स्टेक एथेरियम में, एक अनुप्रमाणक ब्लॉक की वैधता की पुष्टि करने के लिए अपना वोट प्रसारित करता है।"
+      },
+      "heading": {
+        "term": "अनुप्रमाणक"
+      },
+      "tag": {
+        "term": "अनुप्रमाणक"
+      },
+      "ui": {
+        "term": "अनुप्रमाणक"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "अनुप्रमाणक",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "अनुप्रमाणक"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
     "confidence": "high",
     "notes": null
   },

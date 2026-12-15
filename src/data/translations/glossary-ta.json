@@ -52,6 +52,52 @@
     "confidence": "high",
     "notes": null
   },
+  "attester": {
+    "term": "சான்றளிப்பவர்",
+    "aliases": [],
+    "transliteration": "Sāṉṟaḷippavar",
+    "morphology": {
+      "noun": {
+        "singular": "சான்றளிப்பவர்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "சான்றளிப்பவர்",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "சான்றளிப்பவர்",
+        "example": "ஒவ்வொரு நேரப்பகுதியிலும், ஒரு சரிபார்ப்பான் சான்றளிப்பவராகச் செயல்பட்டு தனது வாக்கைச் சமர்ப்பிக்கிறார்."
+      },
+      "heading": {
+        "term": "சான்றளிப்பவர்"
+      },
+      "tag": {
+        "term": "சான்றளிப்பவர்"
+      },
+      "ui": {
+        "term": "சான்றளிப்பவர்"
+      }
+    },
+    "grammar": {
+      "gender": "epicene",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "சான்றளிப்பவர்",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "சான்றளிப்பவர்கள்"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
+  },
   "bridge": {
     "term": "பாலம்",
     "aliases": [

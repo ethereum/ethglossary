@@ -9,7 +9,10 @@
       "noun": {
         "singular": "atestación"
       },
-      "verb": null,
+      "verb": {
+        "infinitive": "atestar",
+        "participle": null
+      },
       "adjective": null,
       "agent": "atestador",
       "negation": null,
@@ -48,6 +51,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Ampliamente utilizado en la documentación oficial de Ethereum para referirse al voto de un validador."
+  },
+  "attester": {
+    "term": "atestador",
+    "aliases": [
+      "atestiguador"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "atestador"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "atestador",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "atestador",
+        "example": "En cada época, el atestador firma y transmite su voto sobre la cabeza de la cadena y los puntos de control."
+      },
+      "heading": {
+        "term": "Atestador"
+      },
+      "tag": {
+        "term": "atestador"
+      },
+      "ui": {
+        "term": "Atestador"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "atestador",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "atestadores"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "puente",

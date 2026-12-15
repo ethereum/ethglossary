@@ -1,7 +1,7 @@
 {
   "metadata": {
     "generated": "2026-03-26",
-    "total_confirmed": 547,
+    "total_confirmed": 548,
     "total_with_script_rule": 34,
     "total_with_morph_family": 36,
     "total_with_translation_note": 38,
@@ -836,15 +836,49 @@
       ],
       "forms": {
         "base": "attestation",
-        "nominalization": "attestation"
+        "nominalization": "attestation",
+        "plural": "attestations"
       },
       "term_family": "attest",
       "morph_family": "attest",
       "morph_note": "Ethereum 'attestation' is a specific object; general verb confuses with legal witnessing",
-      "translation_note": "A validator's vote on the state of the chain. Specific PoS consensus term.",
+      "translation_note": "Follow language-specific notes if attestation and proof share the same word. An attestation is a validator's signed consensus vote, not a cryptographic proof.",
       "script_rule": "translate",
       "casing": "standard",
       "aliases": [],
+      "term_role": "concept"
+    },
+    "attester": {
+      "id": "attester",
+      "uid": "6dtvghxdk7",
+      "term": "attester",
+      "category": "consensus",
+      "definition": "A validator in its role of producing attestations: each epoch it signs and broadcasts its vote on the head of the chain and on checkpoints. Every attester is a validator; the word names the duty, not a separate kind of node.",
+      "references": [
+        {
+          "label": "Attestations",
+          "url": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/attestations/"
+        }
+      ],
+      "has_tooltip": false,
+      "in_glossary": false,
+      "content_occurrences": 28,
+      "content_files": 7,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "attester",
+        "plural": "attesters"
+      },
+      "term_family": "attest",
+      "morph_family": "attest",
+      "script_rule": "translate",
+      "casing": "standard",
+      "aliases": [],
+      "note": "Not a prover: an attester signs consensus votes (attestations); a prover generates cryptographic proofs.",
+      "translation_note": "Agent noun of 'attestation'. Build it on the language's word for attestation, and keep it distinct from the words for prover, validator and verifier.",
       "term_role": "concept"
     },
     "beacon chain": {

@@ -2,7 +2,6 @@
   "attestation": {
     "term": "تصديق",
     "aliases": [
-      "إثبات",
       "شهادة"
     ],
     "transliteration": "Taṣdīq",
@@ -10,9 +9,12 @@
       "noun": {
         "singular": "تصديق"
       },
-      "verb": null,
+      "verb": {
+        "infinitive": "صَدَّقَ",
+        "participle": null
+      },
       "adjective": null,
-      "agent": "مُصدِّق",
+      "agent": "مُصَدِّق",
       "negation": null,
       "compounds": null
     },
@@ -47,7 +49,54 @@
     },
     "source": "llm",
     "confidence": "high",
-    "notes": "Used specifically for PoS validator attestations rather than general proofs."
+    "notes": "Always use تصديق for attestation; never إثبات (cryptographic proof). Attester is مُصَدِّق (never مُثبِت, prover)."
+  },
+  "attester": {
+    "term": "مُصَدِّق",
+    "aliases": [],
+    "transliteration": "musaddiq",
+    "morphology": {
+      "noun": {
+        "singular": "مُصَدِّق"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "مُصَدِّق",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "المُصَدِّق",
+        "example": "في إيثيريوم، يقوم المُصَدِّق بالتصويت على صحة الكتل المقترحة في كل حقبة."
+      },
+      "heading": {
+        "term": "مُصَدِّق"
+      },
+      "tag": {
+        "term": "مُصَدِّق"
+      },
+      "ui": {
+        "term": "مُصَدِّق"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "zero": "0 مُصَدِّق",
+      "one": "مُصَدِّق واحد",
+      "two": "مُصَدِّقَان",
+      "few": "3 مُصَدِّقِينَ",
+      "many": "11 مُصَدِّقًا",
+      "other": "100 مُصَدِّق"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "جسر",

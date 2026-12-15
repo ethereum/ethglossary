@@ -1,9 +1,7 @@
 {
   "attestation": {
     "term": "atestace",
-    "aliases": [
-      "potvrzení"
-    ],
+    "aliases": [],
     "transliteration": null,
     "morphology": {
       "noun": {
@@ -49,6 +47,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Standard term for consensus votes in Ethereum PoS."
+  },
+  "attester": {
+    "term": "atestátor",
+    "aliases": [
+      "atestující"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "atestátor"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "atestátor",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "atestátor",
+        "example": "Každý atestátor musí v dané epoše podepsat a odeslat svou atestaci."
+      },
+      "heading": {
+        "term": "Atestátor"
+      },
+      "tag": {
+        "term": "atestátor"
+      },
+      "ui": {
+        "term": "Atestátor"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "atestátor",
+      "two": "atestátoři",
+      "few": "atestátoři",
+      "many": "atestátorů",
+      "other": "atestátorů"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "most",

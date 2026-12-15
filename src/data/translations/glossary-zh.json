@@ -2,14 +2,17 @@
   "attestation": {
     "term": "证明",
     "aliases": [
-      "见证"
+      "验证者投票"
     ],
     "transliteration": "zhèng míng",
     "morphology": {
       "noun": {
         "singular": "证明"
       },
-      "verb": null,
+      "verb": {
+        "infinitive": "证明",
+        "participle": null
+      },
       "adjective": null,
       "agent": "证明人",
       "negation": null,
@@ -41,7 +44,47 @@
     "plurals": null,
     "source": "llm",
     "confidence": "high",
-    "notes": "In Ethereum PoS consensus, 'attestation' is standardized as '证明'."
+    "notes": "Use 验证者投票 for attestation if proof/证明 is in the same passage; otherwise use 证明. Attester is 证明人 (never 证明者, prover)."
+  },
+  "attester": {
+    "term": "证明人",
+    "aliases": [],
+    "transliteration": "zhèng míng rén",
+    "morphology": {
+      "noun": {
+        "singular": "证明人"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "证明人",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "证明人",
+        "example": "在以太坊权益证明机制中，证明人在每个时段对其所认为的链头进行投票。"
+      },
+      "heading": {
+        "term": "证明人"
+      },
+      "tag": {
+        "term": "证明人"
+      },
+      "ui": {
+        "term": "证明人"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": "Always use 证明人 for attester; never use 证明者 (which means prover)."
   },
   "bridge": {
     "term": "跨链桥",
@@ -22683,31 +22726,31 @@
     "updated": "2026-05-14T00:00:00Z"
   },
   "telegram": {
-    "term": "电报",
+    "term": "Telegram",
     "aliases": [
-      "Telegram"
+      "电报"
     ],
     "transliteration": null,
     "contexts": {
       "prose": {
-        "term": "电报"
+        "term": "Telegram"
       },
       "heading": {
-        "term": "电报"
+        "term": "Telegram"
       },
       "tag": {
-        "term": "电报"
+        "term": "Telegram"
       },
       "ui": {
-        "term": "电报"
+        "term": "Telegram"
       }
     },
     "plurals": null,
     "grammar": null,
-    "source": "gemini-3.1-pro-2026-05-14",
+    "source": "gemini-3.1-pro-2026-12-14",
     "confidence": "high",
-    "notes": null,
-    "updated": "2026-05-14T00:00:00Z"
+    "notes": "电报 is a common colloquial name; use Telegram to match the app, especially in security contexts.",
+    "updated": "2026-12-14T00:00:00Z"
   },
   "twitter": {
     "term": "推特",

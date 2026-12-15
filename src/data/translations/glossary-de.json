@@ -53,6 +53,54 @@
     "confidence": "high",
     "notes": "In an Ethereum PoS context, Attestierung is the most accurate translation for a validator's attestation."
   },
+  "attester": {
+    "term": "Attestierer",
+    "aliases": [
+      "Attester"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Attestierer"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "Attestierer",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Attestierer",
+        "example": "In jeder Epoche signiert und sendet der Attestierer seine Stimme für den aktuellen Head der Blockchain."
+      },
+      "heading": {
+        "term": "Attestierer"
+      },
+      "tag": {
+        "term": "Attestierer"
+      },
+      "ui": {
+        "term": "Attestierer"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "Attestierer",
+      "two": null,
+      "few": null,
+      "many": null,
+      "other": "Attestierer"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
+  },
   "bridge": {
     "term": "Brücke",
     "aliases": [

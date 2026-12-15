@@ -2,8 +2,7 @@
   "attestation": {
     "term": "аттестация",
     "aliases": [
-      "подтверждение",
-      "свидетельство"
+      "подтверждение"
     ],
     "transliteration": "attestatsiya",
     "morphology": {
@@ -50,6 +49,54 @@
     "source": "llm",
     "confidence": "high",
     "notes": "Specific PoS consensus term."
+  },
+  "attester": {
+    "term": "аттестующий",
+    "aliases": [
+      "аттестатор"
+    ],
+    "transliteration": "attestuyushchiy",
+    "morphology": {
+      "noun": {
+        "singular": "аттестующий"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": "аттестующий",
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "аттестующий",
+        "example": "В сети Ethereum каждый валидатор периодически выступает в роли аттестующего, подтверждая свое видение головы цепи."
+      },
+      "heading": {
+        "term": "Аттестующий"
+      },
+      "tag": {
+        "term": "аттестующий"
+      },
+      "ui": {
+        "term": "Аттестующий"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "animate",
+      "part_of_speech": "noun",
+      "formality": "neutral"
+    },
+    "plurals": {
+      "one": "аттестующий",
+      "two": null,
+      "few": "аттестующих",
+      "many": "аттестующих",
+      "other": "аттестующие"
+    },
+    "source": "gemini-3.1-pro-2026-12-14",
+    "confidence": "high",
+    "notes": null
   },
   "bridge": {
     "term": "мост",
