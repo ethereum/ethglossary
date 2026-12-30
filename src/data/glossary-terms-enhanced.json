@@ -1,7 +1,7 @@
 {
   "metadata": {
     "generated": "2026-03-26",
-    "total_confirmed": 545,
+    "total_confirmed": 552,
     "total_with_script_rule": 34,
     "total_with_morph_family": 36,
     "total_with_translation_note": 38,
@@ -9471,7 +9471,7 @@
       "uid": "jba82y22ea",
       "term": "Hegotá",
       "category": "protocol-upgrades",
-      "definition": "A planned Ethereum upgrade following Glamsterdam, combining Bogotá on the execution layer with Heze on the consensus layer. Its contents are still being settled through the specification process.",
+      "definition": "The original plan for a single Ethereum upgrade combining Bogotá on the execution layer with Heze on the consensus layer. On December 29, 2026, core developers split it into Heze (with an execution-layer companion), Izar and Bogotá, so the name now describes that plan rather than an upcoming activation.",
       "has_tooltip": false,
       "in_glossary": false,
       "content_occurrences": 36,
@@ -9503,12 +9503,214 @@
         }
       ],
       "script_rule": "transliterate",
-      "note": "Planned Ethereum upgrade combining Bogotá (execution) and Heze (consensus). Portmanteau name.",
+      "note": "Original plan combining Bogotá (execution) and Heze (consensus), split on 2026-12-29 into Heze, Izar and Bogotá. Portmanteau name.",
       "avoid": [
         "hegotá",
         "HEGOTÁ"
       ],
       "casing": "proper",
+      "term_role": "network-name"
+    },
+    "osaka": {
+      "id": "osaka",
+      "uid": "l3u0cxtrlx",
+      "term": "Osaka",
+      "category": "protocol-upgrades",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "definition": "The execution-layer half of the Fusaka upgrade, activated in December 2025 together with Fulu on the consensus layer. It capped the gas a single transaction can use and added a precompile for the secp256r1 curve used by passkeys.",
+      "content_occurrences": 6,
+      "content_files": 3,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "osaka"
+      },
+      "script_rule": "transliterate",
+      "casing": "proper",
+      "aliases": [],
+      "avoid": [
+        "osaka",
+        "OSAKA"
+      ],
+      "note": "Execution-layer upgrade named after Osaka, host of Devcon V. Paired with Fulu as Fusaka.",
+      "translation_note": "Named after a Devcon or Devconnect host city. Render it as the language's established name for the city, the same word used for the city itself and for event names such as Devcon or Devconnect held there; do not coin a separate phonetic form for the upgrade.",
+      "term_role": "network-name"
+    },
+    "fulu": {
+      "id": "fulu",
+      "uid": "4yflwp5f4s",
+      "term": "Fulu",
+      "category": "protocol-upgrades",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "definition": "The consensus-layer half of the Fusaka upgrade, activated in December 2025 together with Osaka on the execution layer. Its headline change is PeerDAS, which lets nodes sample blob data instead of downloading all of it.",
+      "content_occurrences": 6,
+      "content_files": 2,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "fulu"
+      },
+      "script_rule": "transliterate",
+      "casing": "proper",
+      "aliases": [],
+      "avoid": [
+        "fulu",
+        "FULU"
+      ],
+      "note": "Consensus-layer upgrade named after a star. Paired with Osaka as Fusaka.",
+      "translation_note": "Named after a star. Transliterate the Latin name phonetically, or keep it in Latin where the language keeps upgrade names such as Hegotá in Latin; never substitute the language's traditional astronomical name for the star.",
+      "term_role": "network-name"
+    },
+    "amsterdam": {
+      "id": "amsterdam",
+      "uid": "r2scewxw5u",
+      "term": "Amsterdam",
+      "category": "protocol-upgrades",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "definition": "The execution-layer half of the Glamsterdam upgrade, paired with Gloas on the consensus layer and scheduled for Mainnet in January 2027. Its headline execution-layer change is block-level access lists, which let clients process transactions in parallel.",
+      "content_occurrences": 3,
+      "content_files": 2,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "amsterdam"
+      },
+      "script_rule": "transliterate",
+      "casing": "proper",
+      "aliases": [],
+      "avoid": [
+        "amsterdam",
+        "AMSTERDAM"
+      ],
+      "note": "Execution-layer upgrade named after Amsterdam, host of Devconnect 2022. Paired with Gloas as Glamsterdam.",
+      "translation_note": "Named after a Devcon or Devconnect host city. Render it as the language's established name for the city, the same word used for the city itself and for event names such as Devcon or Devconnect held there; do not coin a separate phonetic form for the upgrade.",
+      "term_role": "network-name"
+    },
+    "gloas": {
+      "id": "gloas",
+      "uid": "490x890zou",
+      "term": "Gloas",
+      "category": "protocol-upgrades",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "definition": "The consensus-layer half of the Glamsterdam upgrade, paired with Amsterdam on the execution layer and scheduled for Mainnet in January 2027. Its headline change is enshrined proposer-builder separation (ePBS), which separates proposing a block from building its execution payload within the protocol.",
+      "content_occurrences": 3,
+      "content_files": 2,
+      "intl_keys": 0,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "gloas"
+      },
+      "script_rule": "transliterate",
+      "casing": "proper",
+      "aliases": [],
+      "avoid": [
+        "gloas",
+        "GLOAS"
+      ],
+      "note": "Consensus-layer upgrade named after a star (WASP-13). Paired with Amsterdam as Glamsterdam.",
+      "translation_note": "Named after a star. Transliterate the Latin name phonetically, or keep it in Latin where the language keeps upgrade names such as Hegotá in Latin; never substitute the language's traditional astronomical name for the star.",
+      "term_role": "network-name"
+    },
+    "heze": {
+      "id": "heze",
+      "uid": "fzui4bndih",
+      "term": "Heze",
+      "category": "protocol-upgrades",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "definition": "A planned consensus-layer upgrade that lets validators and block builders register post-quantum keys before they are needed. It is planned together with an execution-layer companion that has no name yet, and was originally the consensus-layer half of Hegotá.",
+      "content_occurrences": 23,
+      "content_files": 5,
+      "intl_keys": 2,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "heze"
+      },
+      "script_rule": "transliterate",
+      "casing": "proper",
+      "aliases": [],
+      "avoid": [
+        "heze",
+        "HEZE"
+      ],
+      "note": "Consensus-layer upgrade named after a star (Zeta Virginis). Separated from Bogotá on 2026-12-29; followed by Izar.",
+      "translation_note": "Named after a star. Transliterate the Latin name phonetically, or keep it in Latin where the language keeps upgrade names such as Hegotá in Latin; never substitute the language's traditional astronomical name for the star.",
+      "term_role": "network-name"
+    },
+    "izar": {
+      "id": "izar",
+      "uid": "jbcpmcwf5j",
+      "term": "Izar",
+      "category": "protocol-upgrades",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "definition": "A planned consensus-layer upgrade, following Heze, that moves validators to post-quantum signatures. It is expected to change only the consensus layer.",
+      "content_occurrences": 20,
+      "content_files": 6,
+      "intl_keys": 4,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "izar"
+      },
+      "script_rule": "transliterate",
+      "casing": "proper",
+      "aliases": [],
+      "avoid": [
+        "izar",
+        "IZAR"
+      ],
+      "note": "Consensus-layer upgrade named after a star (Epsilon Boötis).",
+      "translation_note": "Named after a star. Transliterate the Latin name phonetically, or keep it in Latin where the language keeps upgrade names such as Hegotá in Latin; never substitute the language's traditional astronomical name for the star.",
+      "term_role": "network-name"
+    },
+    "bogotá": {
+      "id": "bogota",
+      "uid": "a5vy1d30wt",
+      "term": "Bogotá",
+      "category": "protocol-upgrades",
+      "has_tooltip": false,
+      "in_glossary": false,
+      "definition": "A planned execution-layer upgrade that brings frame transactions, which let accounts define how their transactions are approved and how fees are paid. It was originally the execution-layer half of Hegotá and is now planned after Heze and Izar.",
+      "content_occurrences": 35,
+      "content_files": 11,
+      "intl_keys": 4,
+      "sources": [
+        "manual"
+      ],
+      "forms": {
+        "base": "bogotá"
+      },
+      "script_rule": "transliterate",
+      "casing": "proper",
+      "aliases": [
+        {
+          "term": "Bogota",
+          "status": "accepted",
+          "note": "Unaccented spelling, common in English-language press."
+        }
+      ],
+      "avoid": [
+        "bogotá",
+        "BOGOTÁ"
+      ],
+      "note": "Execution-layer upgrade named after Bogotá, host of Devcon VI. Separated from Heze on 2026-12-29.",
+      "translation_note": "Named after a Devcon or Devconnect host city. Render it as the language's established name for the city, the same word used for the city itself and for event names such as Devcon or Devconnect held there; do not coin a separate phonetic form for the upgrade.",
       "term_role": "network-name"
     },
     "homestead": {

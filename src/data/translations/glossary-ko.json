@@ -8166,7 +8166,7 @@
     "contexts": {
       "prose": {
         "term": "헤고타",
-        "example": "헤고타 업그레이드의 구체적인 내용은 아직 사양 논의를 통해 확정되는 중입니다."
+        "example": "헤고타는 원래 보고타와 헤제를 결합한 단일 이더리움 업그레이드 계획이었으나, 이후 별도의 업그레이드로 분리되었습니다."
       },
       "heading": {
         "term": "헤고타 업그레이드"
@@ -8188,6 +8188,301 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau of Heze and Bogotá."
+  },
+  "osaka": {
+    "term": "오사카",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "osaka",
+    "morphology": {
+      "noun": {
+        "singular": "오사카"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "오사카",
+        "example": "오사카 업그레이드는 단일 트랜잭션이 사용할 수 있는 가스를 제한하고 패스키에 사용되는 secp256r1 곡선에 대한 프리컴파일을 추가했습니다."
+      },
+      "heading": {
+        "term": "오사카"
+      },
+      "tag": {
+        "term": "오사카"
+      },
+      "ui": {
+        "term": "오사카"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Korean exonym for the city of Osaka."
+  },
+  "fulu": {
+    "term": "풀루",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "pullu",
+    "morphology": {
+      "noun": {
+        "singular": "풀루"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "풀루",
+        "example": "풀루 업그레이드의 주요 변경 사항은 노드가 블롭 데이터를 모두 다운로드하는 대신 샘플링할 수 있게 해주는 PeerDAS입니다."
+      },
+      "heading": {
+        "term": "풀루"
+      },
+      "tag": {
+        "term": "풀루"
+      },
+      "ui": {
+        "term": "풀루"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Fulu into Hangul."
+  },
+  "amsterdam": {
+    "term": "암스테르담",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "amseutereudam",
+    "morphology": {
+      "noun": {
+        "singular": "암스테르담"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "암스테르담",
+        "example": "암스테르담 업그레이드의 주요 실행 계층 변경 사항은 클라이언트가 트랜잭션을 병렬로 처리할 수 있게 해주는 블록 수준의 접근 목록입니다."
+      },
+      "heading": {
+        "term": "암스테르담"
+      },
+      "tag": {
+        "term": "암스테르담"
+      },
+      "ui": {
+        "term": "암스테르담"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Korean exonym for the city of Amsterdam."
+  },
+  "gloas": {
+    "term": "글로아스",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "geulloaseu",
+    "morphology": {
+      "noun": {
+        "singular": "글로아스"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "글로아스",
+        "example": "글로아스 업그레이드의 주요 변경 사항은 프로토콜 내에서 블록을 제안하는 것과 실행 페이로드를 구축하는 것을 분리하는 제안자-빌더 분리 (PBS)의 도입입니다."
+      },
+      "heading": {
+        "term": "글로아스"
+      },
+      "tag": {
+        "term": "글로아스"
+      },
+      "ui": {
+        "term": "글로아스"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Gloas into Hangul."
+  },
+  "heze": {
+    "term": "헤제",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "heje",
+    "morphology": {
+      "noun": {
+        "singular": "헤제"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "헤제",
+        "example": "헤제는 검증자와 블록 빌더가 필요하기 전에 포스트 양자 키를 등록할 수 있게 해주는 계획된 합의 레이어 업그레이드입니다."
+      },
+      "heading": {
+        "term": "헤제"
+      },
+      "tag": {
+        "term": "헤제"
+      },
+      "ui": {
+        "term": "헤제"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Heze into Hangul."
+  },
+  "izar": {
+    "term": "이자르",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "ijareu",
+    "morphology": {
+      "noun": {
+        "singular": "이자르"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "이자르",
+        "example": "이자르는 검증자를 포스트 양자 서명으로 전환하는 계획된 합의 레이어 업그레이드입니다."
+      },
+      "heading": {
+        "term": "이자르"
+      },
+      "tag": {
+        "term": "이자르"
+      },
+      "ui": {
+        "term": "이자르"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Izar into Hangul."
+  },
+  "bogotá": {
+    "term": "보고타",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "bogota",
+    "morphology": {
+      "noun": {
+        "singular": "보고타"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "보고타",
+        "example": "보고타는 계정이 트랜잭션 승인 방식과 수수료 지불 방식을 정의할 수 있게 해주는 프레임 트랜잭션을 도입하는 계획된 실행 계층 업그레이드입니다."
+      },
+      "heading": {
+        "term": "보고타"
+      },
+      "tag": {
+        "term": "보고타"
+      },
+      "ui": {
+        "term": "보고타"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Korean exonym for the city of Bogotá."
   },
   "nethermind": {
     "term": "네더마인드",

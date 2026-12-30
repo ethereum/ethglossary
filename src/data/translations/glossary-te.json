@@ -8777,7 +8777,7 @@
     "contexts": {
       "prose": {
         "term": "హెగోటా",
-        "example": "హెగోటా అనేది ఎథీరియం కోసం ప్రణాళిక చేయబడిన తదుపరి అప్‌గ్రేడ్."
+        "example": "హెగోటా అనేది వాస్తవానికి అమలు పొరపై బొగోటా మరియు ఏకాభిప్రాయ పొరపై హెజె అప్‌గ్రేడ్‌లను కలిపి ఒకే అప్‌గ్రేడ్‌గా చేయాలనే అసలు ప్రణాళిక."
       },
       "heading": {
         "term": "హెగోటా"
@@ -8805,6 +8805,301 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau of Bogotá and Heze."
+  },
+  "osaka": {
+    "term": "ఒసాకా",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "osākā",
+    "morphology": {
+      "noun": {
+        "singular": "ఒసాకా"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ఒసాకా",
+        "example": "ఒసాకా అనేది ఫుసాకా అప్‌గ్రేడ్‌లో అమలు పొర సగం, ఇది ఒకే లావాదేవీ ఉపయోగించగల గ్యాస్ పరిమితిని క్యాప్ చేస్తుంది."
+      },
+      "heading": {
+        "term": "ఒసాకా"
+      },
+      "tag": {
+        "term": "ఒసాకా"
+      },
+      "ui": {
+        "term": "ఒసాకా"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name exonym in Telugu script, matching ethereum.org usage."
+  },
+  "fulu": {
+    "term": "ఫులు",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "fulu",
+    "morphology": {
+      "noun": {
+        "singular": "ఫులు"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ఫులు",
+        "example": "ఫులు అనేది ఫుసాకా అప్‌గ్రేడ్‌లో ఏకాభిప్రాయ పొర సగం, ఇది PeerDASను పరిచయం చేస్తుంది."
+      },
+      "heading": {
+        "term": "ఫులు"
+      },
+      "tag": {
+        "term": "ఫులు"
+      },
+      "ui": {
+        "term": "ఫులు"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name into Telugu script, consistent with the 'ఫుసాకా'."
+  },
+  "amsterdam": {
+    "term": "ఆమ్‌స్టర్‌డామ్",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "āmstarḍām",
+    "morphology": {
+      "noun": {
+        "singular": "ఆమ్‌స్టర్‌డామ్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ఆమ్‌స్టర్‌డామ్",
+        "example": "ఆమ్‌స్టర్‌డామ్ అనేది గ్లామ్‌స్టర్‌డామ్ అప్‌గ్రేడ్‌లో అమలు పొర సగం, ఇది బ్లాక్-స్థాయి యాక్సెస్ జాబితాలను తీసుకువస్తుంది."
+      },
+      "heading": {
+        "term": "ఆమ్‌స్టర్‌డామ్"
+      },
+      "tag": {
+        "term": "ఆమ్‌స్టర్‌డామ్"
+      },
+      "ui": {
+        "term": "ఆమ్‌స్టర్‌డామ్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name exonym in Telugu script, matching ethereum.org usage and 'గ్లామ్‌స్టర్‌డామ్'."
+  },
+  "gloas": {
+    "term": "గ్లోవాస్",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "glōvās",
+    "morphology": {
+      "noun": {
+        "singular": "గ్లోవాస్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "గ్లోవాస్",
+        "example": "గ్లోవాస్ అనేది గ్లామ్‌స్టర్‌డామ్ అప్‌గ్రేడ్‌లో ఏకాభిప్రాయ పొర సగం, ఇది ప్రతిపాదకుడు-నిర్మాత విభజన (PBS)ను అమలు చేస్తుంది."
+      },
+      "heading": {
+        "term": "గ్లోవాస్"
+      },
+      "tag": {
+        "term": "గ్లోవాస్"
+      },
+      "ui": {
+        "term": "గ్లోవాస్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name into Telugu script, consistent with the 'గ్లామ్‌స్టర్‌డామ్'."
+  },
+  "heze": {
+    "term": "హెజె",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "heje",
+    "morphology": {
+      "noun": {
+        "singular": "హెజె"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "హెజె",
+        "example": "హెజె అనేది ధృవీకర్తలు మరియు బ్లాక్ నిర్మాతలు పోస్ట్-క్వాంటమ్ కీలను నమోదు చేసుకోవడానికి అనుమతించే ప్రణాళిక చేయబడిన ఏకాభిప్రాయ పొర అప్‌గ్రేడ్."
+      },
+      "heading": {
+        "term": "హెజె"
+      },
+      "tag": {
+        "term": "హెజె"
+      },
+      "ui": {
+        "term": "హెజె"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name into Telugu script, consistent with the 'హెగోటా'."
+  },
+  "izar": {
+    "term": "ఇజార్",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "ijār",
+    "morphology": {
+      "noun": {
+        "singular": "ఇజార్"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ఇజార్",
+        "example": "ఇజార్ అనేది ధృవీకర్తలను పోస్ట్-క్వాంటమ్ సంతకాలకు తరలించే ప్రణాళిక చేయబడిన ఏకాభిప్రాయ పొర అప్‌గ్రేడ్."
+      },
+      "heading": {
+        "term": "ఇజార్"
+      },
+      "tag": {
+        "term": "ఇజార్"
+      },
+      "ui": {
+        "term": "ఇజార్"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name into Telugu script, matching ethereum.org usage."
+  },
+  "bogotá": {
+    "term": "బొగోటా",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "bogōṭā",
+    "morphology": {
+      "noun": {
+        "singular": "బొగోటా"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "బొగోటా",
+        "example": "బొగోటా అనేది ఖాతాలు తమ లావాదేవీలను ఎలా ఆమోదించాలో నిర్వచించడానికి అనుమతించే ప్రణాళిక చేయబడిన అమలు పొర అప్‌గ్రేడ్."
+      },
+      "heading": {
+        "term": "బొగోటా"
+      },
+      "tag": {
+        "term": "బొగోటా"
+      },
+      "ui": {
+        "term": "బొగోటా"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name exonym in Telugu script, matching ethereum.org usage and 'హెగోటా'."
   },
   "nethermind": {
     "term": "నెథర్‌మైండ్",

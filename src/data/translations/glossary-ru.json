@@ -9211,7 +9211,7 @@
     "contexts": {
       "prose": {
         "term": "Хегота",
-        "example": "Ожидается, что обновление Хегота принесет важные изменения на уровнях консенсуса и исполнения."
+        "example": "Хегота — это первоначальный план единого обновления, объединявшего обновления Богота на уровне исполнения и Хезе на уровне консенсуса."
       },
       "heading": {
         "term": "Хегота"
@@ -9233,6 +9233,301 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau of Heze and Bogotá. Transliterated following the pattern of other network upgrades."
+  },
+  "osaka": {
+    "term": "Осака",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "Osaka",
+    "morphology": {
+      "noun": {
+        "singular": "Осака"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Осака",
+        "example": "Обновление Осака ограничило объем газа для одной транзакции и добавило прекомпилированный контракт для кривой secp256r1, используемой ключами доступа."
+      },
+      "heading": {
+        "term": "Осака"
+      },
+      "tag": {
+        "term": "Осака"
+      },
+      "ui": {
+        "term": "Осака"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Russian exonym for the city of Osaka."
+  },
+  "fulu": {
+    "term": "Фулу",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "Fulu",
+    "morphology": {
+      "noun": {
+        "singular": "Фулу"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Фулу",
+        "example": "Главным изменением обновления Фулу является PeerDAS, который позволяет узлам осуществлять выборку данных блобов вместо их полного скачивания."
+      },
+      "heading": {
+        "term": "Фулу"
+      },
+      "tag": {
+        "term": "Фулу"
+      },
+      "ui": {
+        "term": "Фулу"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Transliterated phonetically into Cyrillic, consistent with Хегота."
+  },
+  "amsterdam": {
+    "term": "Амстердам",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "Amsterdam",
+    "morphology": {
+      "noun": {
+        "singular": "Амстердам"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Амстердам",
+        "example": "Обновление Амстердам внедряет списки доступа на уровне блоков, что позволяет клиентам обрабатывать транзакции параллельно."
+      },
+      "heading": {
+        "term": "Амстердам"
+      },
+      "tag": {
+        "term": "Амстердам"
+      },
+      "ui": {
+        "term": "Амстердам"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Russian exonym for the city of Amsterdam."
+  },
+  "gloas": {
+    "term": "Глоас",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "Gloas",
+    "morphology": {
+      "noun": {
+        "singular": "Глоас"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Глоас",
+        "example": "Обновление Глоас внедряет закрепленное разделение предлагающего и создающего (PBS), отделяя предложение блока от сборки его полезной нагрузки."
+      },
+      "heading": {
+        "term": "Глоас"
+      },
+      "tag": {
+        "term": "Глоас"
+      },
+      "ui": {
+        "term": "Глоас"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Transliterated phonetically into Cyrillic, consistent with Хегота."
+  },
+  "heze": {
+    "term": "Хезе",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "Heze",
+    "morphology": {
+      "noun": {
+        "singular": "Хезе"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Хезе",
+        "example": "Обновление Хезе позволяет валидаторам и сборщикам блоков регистрировать постквантовые ключи до того, как они потребуются."
+      },
+      "heading": {
+        "term": "Хезе"
+      },
+      "tag": {
+        "term": "Хезе"
+      },
+      "ui": {
+        "term": "Хезе"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Transliterated phonetically into Cyrillic, consistent with Хегота."
+  },
+  "izar": {
+    "term": "Изар",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "Izar",
+    "morphology": {
+      "noun": {
+        "singular": "Изар"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Изар",
+        "example": "Обновление Изар переведет валидаторов на постквантовые подписи."
+      },
+      "heading": {
+        "term": "Изар"
+      },
+      "tag": {
+        "term": "Изар"
+      },
+      "ui": {
+        "term": "Изар"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Transliterated phonetically as Изар, avoiding the traditional Russian astronomical name Ицар."
+  },
+  "bogotá": {
+    "term": "Богота",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "Bogota",
+    "morphology": {
+      "noun": {
+        "singular": "Богота"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Богота",
+        "example": "Обновление Богота принесет фрейм-транзакции, которые позволяют аккаунтам определять, как одобряются их транзакции и оплачиваются комиссии."
+      },
+      "heading": {
+        "term": "Богота"
+      },
+      "tag": {
+        "term": "Богота"
+      },
+      "ui": {
+        "term": "Богота"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Russian exonym for the city of Bogotá."
   },
   "nethermind": {
     "term": "Незермайнд",

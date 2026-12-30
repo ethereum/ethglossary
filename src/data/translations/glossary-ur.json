@@ -8851,7 +8851,7 @@
     "contexts": {
       "prose": {
         "term": "ہیگوٹا",
-        "example": "ہیگوٹا اپ گریڈ ایتھیریم نیٹ ورک میں اہم تبدیلیاں لائے گا۔"
+        "example": "ہیگوٹا ابتدائی منصوبہ تھا جس میں بوگوٹا اور ہیزے اپ گریڈز کو ایک ساتھ ملایا گیا تھا۔"
       },
       "heading": {
         "term": "ہیگوٹا"
@@ -8873,6 +8873,301 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau name for Bogotá and Heze upgrade, transliterated."
+  },
+  "osaka": {
+    "term": "اوساکا",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "Osaka",
+    "morphology": {
+      "noun": {
+        "singular": "اوساکا"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "اوساکا",
+        "example": "اوساکا اپ گریڈ نے ایک ٹرانزیکشن کے لیے گیس کی حد مقرر کی ہے۔"
+      },
+      "heading": {
+        "term": "اوساکا"
+      },
+      "tag": {
+        "term": "اوساکا"
+      },
+      "ui": {
+        "term": "اوساکا"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Urdu exonym for the city of Osaka."
+  },
+  "fulu": {
+    "term": "فولو",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "Fulu",
+    "morphology": {
+      "noun": {
+        "singular": "فولو"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "فولو",
+        "example": "فولو اپ گریڈ کا اہم فیچر PeerDAS ہے، جو نوڈز کو بلاب ڈیٹا کا نمونہ لینے کی سہولت دیتا ہے۔"
+      },
+      "heading": {
+        "term": "فولو"
+      },
+      "tag": {
+        "term": "فولو"
+      },
+      "ui": {
+        "term": "فولو"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Fulu into Urdu script."
+  },
+  "amsterdam": {
+    "term": "ایمسٹرڈیم",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "Amsterdam",
+    "morphology": {
+      "noun": {
+        "singular": "ایمسٹرڈیم"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ایمسٹرڈیم",
+        "example": "ایمسٹرڈیم اپ گریڈ بلاک کی سطح پر رسائی کی فہرستیں لاتا ہے تاکہ ٹرانزیکشنز کو متوازی طور پر پروسیس کیا جا سکے۔"
+      },
+      "heading": {
+        "term": "ایمسٹرڈیم"
+      },
+      "tag": {
+        "term": "ایمسٹرڈیم"
+      },
+      "ui": {
+        "term": "ایمسٹرڈیم"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Urdu exonym for the city of Amsterdam."
+  },
+  "gloas": {
+    "term": "گلواس",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "Gloas",
+    "morphology": {
+      "noun": {
+        "singular": "گلواس"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "گلواس",
+        "example": "گلواس اپ گریڈ پروٹوکول کے اندر تجویز کنندہ-تعمیر کنندہ علیحدگی (پی بی ایس) کو نافذ کرتا ہے۔"
+      },
+      "heading": {
+        "term": "گلواس"
+      },
+      "tag": {
+        "term": "گلواس"
+      },
+      "ui": {
+        "term": "گلواس"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Gloas into Urdu script."
+  },
+  "heze": {
+    "term": "ہیزے",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "Heze",
+    "morphology": {
+      "noun": {
+        "singular": "ہیزے"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ہیزے",
+        "example": "ہیزے اپ گریڈ توثیق کاروں اور بلاک بلڈرز کو پوسٹ کوانٹم کلیدیں رجسٹر کرنے کی اجازت دیتا ہے۔"
+      },
+      "heading": {
+        "term": "ہیزے"
+      },
+      "tag": {
+        "term": "ہیزے"
+      },
+      "ui": {
+        "term": "ہیزے"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Heze into Urdu script."
+  },
+  "izar": {
+    "term": "ایزار",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "Izar",
+    "morphology": {
+      "noun": {
+        "singular": "ایزار"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ایزار",
+        "example": "ایزار اپ گریڈ توثیق کاروں کو پوسٹ کوانٹم دستخطوں پر منتقل کرنے کا ارادہ رکھتا ہے۔"
+      },
+      "heading": {
+        "term": "ایزار"
+      },
+      "tag": {
+        "term": "ایزار"
+      },
+      "ui": {
+        "term": "ایزار"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Izar into Urdu script."
+  },
+  "bogotá": {
+    "term": "بوگوٹا",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "Bogota",
+    "morphology": {
+      "noun": {
+        "singular": "بوگوٹا"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "بوگوٹا",
+        "example": "بوگوٹا اپ گریڈ فریم ٹرانزیکشنز متعارف کرائے گا، جس سے اکاؤنٹس اپنی فیس کی ادائیگی کا طریقہ طے کر سکیں گے۔"
+      },
+      "heading": {
+        "term": "بوگوٹا"
+      },
+      "tag": {
+        "term": "بوگوٹا"
+      },
+      "ui": {
+        "term": "بوگوٹا"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Urdu exonym for the city of Bogotá."
   },
   "nethermind": {
     "term": "نیدر مائنڈ",

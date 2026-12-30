@@ -8556,7 +8556,7 @@
     "contexts": {
       "prose": {
         "term": "হেগোটা",
-        "example": "হেগোটা হলো ইথেরিয়ামের একটি পরিকল্পিত প্রোটোকল আপগ্রেড।"
+        "example": "হেগোটা হলো বোগোটা এবং হেজে আপগ্রেডকে একত্রিত করার একটি মূল পরিকল্পনা, যা পরে আলাদা করা হয়েছে।"
       },
       "heading": {
         "term": "হেগোটা"
@@ -8578,6 +8578,301 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau of Bogotá and Heze, transliterated to Bengali."
+  },
+  "osaka": {
+    "term": "ওসাকা",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "osaka",
+    "morphology": {
+      "noun": {
+        "singular": "ওসাকা"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ওসাকা",
+        "example": "ওসাকা আপগ্রেড একটি ট্রানজ্যাকশনে ব্যবহৃত গ্যাসের পরিমাণ সীমিত করে।"
+      },
+      "heading": {
+        "term": "ওসাকা"
+      },
+      "tag": {
+        "term": "ওসাকা"
+      },
+      "ui": {
+        "term": "ওসাকা"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Bengali exonym for the city of Osaka."
+  },
+  "fulu": {
+    "term": "ফুলু",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "fulu",
+    "morphology": {
+      "noun": {
+        "singular": "ফুলু"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ফুলু",
+        "example": "ফুলু আপগ্রেডের প্রধান পরিবর্তন হলো PeerDAS, যা নোডগুলোকে ব্লব ডেটা স্যাম্পল করতে দেয়।"
+      },
+      "heading": {
+        "term": "ফুলু"
+      },
+      "tag": {
+        "term": "ফুলু"
+      },
+      "ui": {
+        "term": "ফুলু"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Fulu into Bengali script."
+  },
+  "amsterdam": {
+    "term": "আমস্টারডাম",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "amstardam",
+    "morphology": {
+      "noun": {
+        "singular": "আমস্টারডাম"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "আমস্টারডাম",
+        "example": "আমস্টারডাম আপগ্রেড ব্লক-লেভেল অ্যাক্সেস লিস্ট যুক্ত করে, যা ক্লায়েন্টদের সমান্তরালভাবে ট্রানজ্যাকশন প্রসেস করতে সাহায্য করে।"
+      },
+      "heading": {
+        "term": "আমস্টারডাম"
+      },
+      "tag": {
+        "term": "আমস্টারডাম"
+      },
+      "ui": {
+        "term": "আমস্টারডাম"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Bengali exonym for the city of Amsterdam."
+  },
+  "gloas": {
+    "term": "গ্লোয়াস",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "gloyas",
+    "morphology": {
+      "noun": {
+        "singular": "গ্লোয়াস"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "গ্লোয়াস",
+        "example": "গ্লোয়াস আপগ্রেডের প্রধান পরিবর্তন হলো প্রপোজার-বিল্ডার সেপারেশন (PBS)।"
+      },
+      "heading": {
+        "term": "গ্লোয়াস"
+      },
+      "tag": {
+        "term": "গ্লোয়াস"
+      },
+      "ui": {
+        "term": "গ্লোয়াস"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Gloas into Bengali script."
+  },
+  "heze": {
+    "term": "হেজে",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "heje",
+    "morphology": {
+      "noun": {
+        "singular": "হেজে"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "হেজে",
+        "example": "হেজে হলো একটি পরিকল্পিত কনসেনসাস লেয়ার আপগ্রেড যা ভ্যালিডেটর এবং ব্লক নির্মাতাদের পোস্ট-কোয়ান্টাম কী নিবন্ধন করতে দেয়।"
+      },
+      "heading": {
+        "term": "হেজে"
+      },
+      "tag": {
+        "term": "হেজে"
+      },
+      "ui": {
+        "term": "হেজে"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Heze into Bengali script."
+  },
+  "izar": {
+    "term": "ইজার",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "ijar",
+    "morphology": {
+      "noun": {
+        "singular": "ইজার"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ইজার",
+        "example": "ইজার আপগ্রেড ভ্যালিডেটরদের পোস্ট-কোয়ান্টাম স্বাক্ষরে স্থানান্তরিত করবে।"
+      },
+      "heading": {
+        "term": "ইজার"
+      },
+      "tag": {
+        "term": "ইজার"
+      },
+      "ui": {
+        "term": "ইজার"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Izar into Bengali script."
+  },
+  "bogotá": {
+    "term": "বোগোটা",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "bogota",
+    "morphology": {
+      "noun": {
+        "singular": "বোগোটা"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "বোগোটা",
+        "example": "বোগোটা আপগ্রেড ফ্রেম ট্রানজ্যাকশন নিয়ে আসবে, যা অ্যাকাউন্টগুলোকে তাদের ফি প্রদানের পদ্ধতি নির্ধারণ করতে দেয়।"
+      },
+      "heading": {
+        "term": "বোগোটা"
+      },
+      "tag": {
+        "term": "বোগোটা"
+      },
+      "ui": {
+        "term": "বোগোটা"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Bengali exonym for the city of Bogotá."
   },
   "nethermind": {
     "term": "নেদারমাইন্ড",

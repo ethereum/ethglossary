@@ -9108,7 +9108,7 @@
     "contexts": {
       "prose": {
         "term": "هيغوتا",
-        "example": "تجمع ترقية هيغوتا بين ترقيتي بوغوتا وهيزي في تحديث واحد."
+        "example": "كانت هيغوتا هي الخطة الأصلية التي تجمع بين ترقيتي بوغوتا وهيزي قبل أن يتم فصلهما."
       },
       "heading": {
         "term": "هيغوتا"
@@ -9130,6 +9130,301 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau of Heze and Bogotá. Upgrades are treated as feminine in Arabic due to the implied word 'ترقية'."
+  },
+  "osaka": {
+    "term": "أوساكا",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "Ūsākā",
+    "morphology": {
+      "noun": {
+        "singular": "أوساكا"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "أوساكا",
+        "example": "حددت ترقية أوساكا كمية الغاز التي يمكن أن تستخدمها معاملة واحدة."
+      },
+      "heading": {
+        "term": "أوساكا"
+      },
+      "tag": {
+        "term": "أوساكا"
+      },
+      "ui": {
+        "term": "أوساكا"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Arabic exonym for the city of Osaka, used for the execution-layer upgrade."
+  },
+  "fulu": {
+    "term": "فولو",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "Fūlū",
+    "morphology": {
+      "noun": {
+        "singular": "فولو"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "فولو",
+        "example": "تعد ترقية فولو النصف الخاص بطبقة الإجماع من ترقية فوساكا."
+      },
+      "heading": {
+        "term": "فولو"
+      },
+      "tag": {
+        "term": "فولو"
+      },
+      "ui": {
+        "term": "فولو"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Fulu into Arabic script."
+  },
+  "amsterdam": {
+    "term": "أمستردام",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "Amstardām",
+    "morphology": {
+      "noun": {
+        "singular": "أمستردام"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "أمستردام",
+        "example": "تعد ترقية أمستردام النصف الخاص بطبقة التنفيذ من ترقية غلامستردام."
+      },
+      "heading": {
+        "term": "أمستردام"
+      },
+      "tag": {
+        "term": "أمستردام"
+      },
+      "ui": {
+        "term": "أمستردام"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Arabic exonym for the city of Amsterdam, used for the execution-layer upgrade."
+  },
+  "gloas": {
+    "term": "غلواس",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "Ghlwās",
+    "morphology": {
+      "noun": {
+        "singular": "غلواس"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "غلواس",
+        "example": "تقدم ترقية غلواس ميزة فصل المقترح عن الباني (PBS) ضمن البروتوكول."
+      },
+      "heading": {
+        "term": "غلواس"
+      },
+      "tag": {
+        "term": "غلواس"
+      },
+      "ui": {
+        "term": "غلواس"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Gloas into Arabic script."
+  },
+  "heze": {
+    "term": "هيزي",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "Hīzī",
+    "morphology": {
+      "noun": {
+        "singular": "هيزي"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "هيزي",
+        "example": "تسمح ترقية هيزي للمدققين بتسجيل مفاتيح علم التشفير ما بعد الكم."
+      },
+      "heading": {
+        "term": "هيزي"
+      },
+      "tag": {
+        "term": "هيزي"
+      },
+      "ui": {
+        "term": "هيزي"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Heze into Arabic script."
+  },
+  "izar": {
+    "term": "إيزار",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "Īzār",
+    "morphology": {
+      "noun": {
+        "singular": "إيزار"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "إيزار",
+        "example": "تنقل ترقية إيزار المدققين إلى استخدام توقيعات علم التشفير ما بعد الكم."
+      },
+      "heading": {
+        "term": "إيزار"
+      },
+      "tag": {
+        "term": "إيزار"
+      },
+      "ui": {
+        "term": "إيزار"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Izar into Arabic script. Avoided traditional Arabic star name."
+  },
+  "bogotá": {
+    "term": "بوغوتا",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "Būghūtā",
+    "morphology": {
+      "noun": {
+        "singular": "بوغوتا"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "بوغوتا",
+        "example": "تجلب ترقية بوغوتا معاملات الإطار إلى طبقة التنفيذ."
+      },
+      "heading": {
+        "term": "بوغوتا"
+      },
+      "tag": {
+        "term": "بوغوتا"
+      },
+      "ui": {
+        "term": "بوغوتا"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Arabic exonym for the city of Bogotá, used for the execution-layer upgrade."
   },
   "nethermind": {
     "term": "نيذرميند",
