@@ -1,7 +1,7 @@
 import assert from "node:assert/strict"
 import { describe, it } from "node:test"
 import { filterForContent } from "./content-filter"
-import { getSurfaceFormIndex, getTerms } from "./glossary-data"
+import { getSurfaceFormIndex, getTerms, wholeWordPattern } from "./glossary-data"
 
 async function rows(content: string, lang = "zh") {
   const out = await filterForContent(content, "markdown", lang, false)
@@ -82,5 +82,68 @@ describe("filterForContent with plurals", () => {
     assert.equal(r[getTerms()["zkevm"].term]?.occurrences, 1)
     assert.equal(r[getTerms()["zk-snark"].term]?.occurrences, 1)
     assert.equal(r["TEE"]?.occurrences, 1)
+  })
+})
+
+describe("filterForContent word boundaries", () => {
+  it("matches terms that end in an accented letter", async () => {
+    const r = await rows("Devcon Bogotá was Devcon VI. Then Bogotá. Hegotá was the original plan.", "ja")
+    assert.equal(r["Bogotá"]?.occurrences, 2)
+    assert.equal(r["Bogotá"]?.translation, "ボゴタ")
+    assert.equal(r["Hegotá"]?.occurrences, 1)
+  })
+
+  it("matches Heze-Bogotá as Hegotá, not as Heze", async () => {
+    const r = await rows("Heze-Bogotá was the long name.")
+    assert.equal(r["Hegotá"]?.occurrences, 1)
+    assert.equal(r["Heze"], undefined)
+    assert.equal(r["Bogotá"], undefined)
+  })
+
+  it("does not match an ASCII term inside a longer accented word", async () => {
+    const r = await rows("An évalidator, a validatoré, ETHé and éETH; then a validator and ETH.")
+    assert.equal(r["validator"]?.occurrences, 1)
+    assert.equal(r["ETH"]?.occurrences, 1)
+  })
+
+  it("matches a Latin term touching non-Latin script", async () => {
+    for (const text of ["以太坊ETH支付", "イーサリアムのETHを使う", "이더리움ETH는", "إيثريومETH", "ETH٣"]) {
+      assert.equal((await rows(text))["ETH"]?.occurrences, 1, text)
+    }
+  })
+
+  it("still ends a word at a footnote mark", async () => {
+    const r = await rows("Ethereum² is cited.")
+    assert.equal(r[getTerms()["ethereum"].term]?.occurrences, 1)
+  })
+
+  it("keeps the old rule at punctuation edges", async () => {
+    // A leading "." or trailing "+" / ")" is a boundary only next to a word character, as with \b.
+    let r = await rows("ASP.NET and C++11.")
+    assert.equal(r[".NET"]?.occurrences, 1)
+    assert.equal(r["C++"]?.occurrences, 1)
+    r = await rows("Use .NET or C++ here.")
+    assert.equal(r[".NET"], undefined)
+    assert.equal(r["C++"], undefined)
+    const pos = getTerms()["proof-of-stake (pos)"].term
+    assert.equal((await rows("Proof-of-stake (PoS) secures it."))[pos]?.occurrences, 2, "proof-of-stake and PoS")
+    assert.equal((await rows("Proof-of-stake (PoS)x."))[pos]?.occurrences, 1, "the whole form")
+  })
+
+  it("agrees with \\b on ASCII text for every form with a punctuation edge", () => {
+    const ascii = /[A-Za-z0-9_]/
+    const forms = [...getSurfaceFormIndex().keys(), ".NET", "C++"].filter(
+      (f) => /^[\x20-\x7e]+$/.test(f) && (!ascii.test(f[0]) || !ascii.test(f[f.length - 1]))
+    )
+    assert.ok(forms.length > 40, "the punctuation-edge forms were found")
+    for (const form of forms) {
+      const escaped = form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+      const old = new RegExp(`\\b(${escaped})\\b`, "i")
+      const now = wholeWordPattern([form])
+      for (const text of [form, ` ${form} `, `a${form}`, `${form}a`, `a${form}a`, `(${form})`, `${form}.`, `1${form}1`]) {
+        now.lastIndex = 0
+        assert.equal(now.test(text), old.test(text), `${JSON.stringify(form)} in ${JSON.stringify(text)}`)
+      }
+    }
   })
 })
