@@ -8093,6 +8093,302 @@
     "confidence": "high",
     "notes": "Portmanteau mapped to katakana."
   },
+  "osaka": {
+    "term": "大阪",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "ōsaka",
+    "morphology": {
+      "noun": {
+        "singular": "大阪"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "大阪",
+        "example": "大阪は、コンセンサス・レイヤーのフルーとともに2025年12月にアクティベートされた実行レイヤーのアップグレードです。"
+      },
+      "heading": {
+        "term": "大阪"
+      },
+      "tag": {
+        "term": "大阪"
+      },
+      "ui": {
+        "term": "大阪"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name. Used the established Japanese Kanji name for the city. The existing Fusaka example uses Katakana 'オオサカ'; that form is not used for the upgrade."
+  },
+  "fulu": {
+    "term": "フルー",
+    "aliases": [
+      "Fulu",
+      "フル"
+    ],
+    "transliteration": "furū",
+    "morphology": {
+      "noun": {
+        "singular": "フルー"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "フルー",
+        "example": "フルーの主な変更点は、ノードがすべてのブロブ・データをダウンロードする代わりにサンプリングできるようにするPeerDASです。"
+      },
+      "heading": {
+        "term": "フルー"
+      },
+      "tag": {
+        "term": "フルー"
+      },
+      "ui": {
+        "term": "フルー"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name. Transliterated phonetically into Katakana. 'フル' (used in the Fusaka example) is an alias."
+  },
+  "amsterdam": {
+    "term": "アムステルダム",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "amusuterudamu",
+    "morphology": {
+      "noun": {
+        "singular": "アムステルダム"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "アムステルダム",
+        "example": "アムステルダムは、コンセンサス・レイヤーのグロアスとペアになる実行レイヤーのアップグレードです。"
+      },
+      "heading": {
+        "term": "アムステルダム"
+      },
+      "tag": {
+        "term": "アムステルダム"
+      },
+      "ui": {
+        "term": "アムステルダム"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name. Used the established Japanese Katakana exonym for the city."
+  },
+  "gloas": {
+    "term": "グロアス",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "guroasu",
+    "morphology": {
+      "noun": {
+        "singular": "グロアス"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "グロアス",
+        "example": "グロアスは、プロポーザー・ビルダー分離（PBS）をプロトコルに組み込むコンセンサス・レイヤーのアップグレードです。"
+      },
+      "heading": {
+        "term": "グロアス"
+      },
+      "tag": {
+        "term": "グロアス"
+      },
+      "ui": {
+        "term": "グロアス"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name. Transliterated phonetically into Katakana."
+  },
+  "heze": {
+    "term": "ヘゼ",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "heze",
+    "morphology": {
+      "noun": {
+        "singular": "ヘゼ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ヘゼ",
+        "example": "ヘゼは、バリデーターとブロック・ビルダーがポスト量子鍵を登録できるようにするコンセンサス・レイヤーのアップグレードです。"
+      },
+      "heading": {
+        "term": "ヘゼ"
+      },
+      "tag": {
+        "term": "ヘゼ"
+      },
+      "ui": {
+        "term": "ヘゼ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name. Transliterated phonetically into Katakana, consistent with Hegotá."
+  },
+  "izar": {
+    "term": "イザール",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "izāru",
+    "morphology": {
+      "noun": {
+        "singular": "イザール"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "イザール",
+        "example": "イザールは、バリデーターをポスト量子署名に移行させるコンセンサス・レイヤーのアップグレードです。"
+      },
+      "heading": {
+        "term": "イザール"
+      },
+      "tag": {
+        "term": "イザール"
+      },
+      "ui": {
+        "term": "イザール"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name. Transliterated phonetically into Katakana."
+  },
+  "bogotá": {
+    "term": "ボゴタ",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "bogota",
+    "morphology": {
+      "noun": {
+        "singular": "ボゴタ"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ボゴタ",
+        "example": "ボゴタは、アカウントがトランザクションの承認方法や手数料の支払い方法を定義できるフレーム・トランザクションを導入する実行レイヤーのアップグレードです。"
+      },
+      "heading": {
+        "term": "ボゴタ"
+      },
+      "tag": {
+        "term": "ボゴタ"
+      },
+      "ui": {
+        "term": "ボゴタ"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name. Used the established Japanese Katakana exonym for the city, consistent with Hegotá."
+  },
   "nethermind": {
     "term": "ネザーマインド",
     "aliases": [

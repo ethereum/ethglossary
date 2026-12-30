@@ -8896,7 +8896,7 @@
     "contexts": {
       "prose": {
         "term": "ஹெகோடா",
-        "example": "எத்திரியத்தின் ஹெகோடா மேம்பாடு பல புதிய அம்சங்களைக் கொண்டுவரும்."
+        "example": "ஹெகோடா என்பது செயலாக்க அடுக்கில் பொகோட்டா மற்றும் கருத்தொருமிப்பு அடுக்கில் ஹெஸே ஆகியவற்றை இணைக்கும் அசல் திட்டமாகும்."
       },
       "heading": {
         "term": "ஹெகோடா"
@@ -8924,6 +8924,301 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau transliterated phonetically using Grantha consonant 'ஹ'."
+  },
+  "osaka": {
+    "term": "ஒசாகா",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "Osākā",
+    "morphology": {
+      "noun": {
+        "singular": "ஒசாகா"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஒசாகா",
+        "example": "ஒசாகா மேம்பாடு ஒரு பரிவர்த்தனை பயன்படுத்தக்கூடிய எரிவாயுவைக் கட்டுப்படுத்துகிறது மற்றும் நுழைவுவிசைகளுக்கான முன்தொகுப்பைச் சேர்க்கிறது."
+      },
+      "heading": {
+        "term": "ஒசாகா"
+      },
+      "tag": {
+        "term": "ஒசாகா"
+      },
+      "ui": {
+        "term": "ஒசாகா"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Tamil exonym for the Japanese city of Osaka."
+  },
+  "fulu": {
+    "term": "ஃபுலு",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "Fulu",
+    "morphology": {
+      "noun": {
+        "singular": "ஃபுலு"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஃபுலு",
+        "example": "ஃபுலு மேம்பாட்டின் முக்கிய மாற்றமான PeerDAS, தரவுத் திரளைகளை முழுமையாகப் பதிவிறக்காமல் மாதிரி செய்ய முனைகளை அனுமதிக்கிறது."
+      },
+      "heading": {
+        "term": "ஃபுலு"
+      },
+      "tag": {
+        "term": "ஃபுலு"
+      },
+      "ui": {
+        "term": "ஃபுலு"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Fulu, using the Aytham (ஃ) for the 'f' sound, as in the Fusaka entry."
+  },
+  "amsterdam": {
+    "term": "ஆம்ஸ்டர்டாம்",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "Āmsṭarṭām",
+    "morphology": {
+      "noun": {
+        "singular": "ஆம்ஸ்டர்டாம்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஆம்ஸ்டர்டாம்",
+        "example": "ஆம்ஸ்டர்டாம் மேம்பாடு தொகுதி அளவிலான அணுகல் பட்டியல்களைக் கொண்டுவருகிறது, இது பரிவர்த்தனைகளை இணையாகச் செயலாக்க வாடிக்கையாளர்களை அனுமதிக்கிறது."
+      },
+      "heading": {
+        "term": "ஆம்ஸ்டர்டாம்"
+      },
+      "tag": {
+        "term": "ஆம்ஸ்டர்டாம்"
+      },
+      "ui": {
+        "term": "ஆம்ஸ்டர்டாம்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Tamil exonym for the Dutch city of Amsterdam."
+  },
+  "gloas": {
+    "term": "குளோவாஸ்",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "Kuḷōvās",
+    "morphology": {
+      "noun": {
+        "singular": "குளோவாஸ்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "குளோவாஸ்",
+        "example": "குளோவாஸ் மேம்பாடு முன்மொழிபவர்-உருவாக்குபவர் பிரிப்பை (PBS) நெறிமுறைக்குள் கொண்டுவருகிறது."
+      },
+      "heading": {
+        "term": "குளோவாஸ்"
+      },
+      "tag": {
+        "term": "குளோவாஸ்"
+      },
+      "ui": {
+        "term": "குளோவாஸ்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Gloas, matching ethereum.org usage."
+  },
+  "heze": {
+    "term": "ஹெஸே",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "Hezē",
+    "morphology": {
+      "noun": {
+        "singular": "ஹெஸே"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ஹெஸே",
+        "example": "ஹெஸே மேம்பாடு சரிபார்ப்பான்கள் மற்றும் தொகுதி உருவாக்குபவர்கள் குவாண்டம்-பிந்தைய திறவுகோல்களைப் பதிவு செய்ய அனுமதிக்கிறது."
+      },
+      "heading": {
+        "term": "ஹெஸே"
+      },
+      "tag": {
+        "term": "ஹெஸே"
+      },
+      "ui": {
+        "term": "ஹெஸே"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Heze, using Grantha consonants (ஹ, ஸ) as per Tamil transliteration rules for non-native sounds."
+  },
+  "izar": {
+    "term": "இஸார்",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "Izār",
+    "morphology": {
+      "noun": {
+        "singular": "இஸார்"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "இஸார்",
+        "example": "இஸார் மேம்பாடு சரிபார்ப்பான்களை குவாண்டம்-பிந்தைய கையொப்பங்களுக்கு மாற்றுகிறது."
+      },
+      "heading": {
+        "term": "இஸார்"
+      },
+      "tag": {
+        "term": "இஸார்"
+      },
+      "ui": {
+        "term": "இஸார்"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Izar, using the Grantha consonant (ஸ) for the 'z' sound."
+  },
+  "bogotá": {
+    "term": "பொகோட்டா",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "Pokōṭṭā",
+    "morphology": {
+      "noun": {
+        "singular": "பொகோட்டா"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "பொகோட்டா",
+        "example": "பொகோட்டா மேம்பாடு சட்டகப் பரிவர்த்தனைகளைக் கொண்டுவருகிறது, இது கணக்குகள் எவ்வாறு கட்டணம் செலுத்துகின்றன என்பதை வரையறுக்க அனுமதிக்கிறது."
+      },
+      "heading": {
+        "term": "பொகோட்டா"
+      },
+      "tag": {
+        "term": "பொகோட்டா"
+      },
+      "ui": {
+        "term": "பொகோட்டா"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Tamil exonym for the Colombian city of Bogotá."
   },
   "nethermind": {
     "term": "நெதர்மைண்ட்",

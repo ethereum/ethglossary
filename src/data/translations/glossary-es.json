@@ -8959,7 +8959,7 @@
     "contexts": {
       "prose": {
         "term": "Hegotá",
-        "example": "La actualización Hegotá combinará características de Bogotá y Heze."
+        "example": "Hegotá fue el plan original para una única actualización que combinaba Bogotá en la capa de ejecución con Heze en la capa de consenso."
       },
       "heading": {
         "term": "Actualización Hegotá"
@@ -8981,6 +8981,290 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Feminine by default (la actualización). Kept in Latin script as it is an upgrade name."
+  },
+  "osaka": {
+    "term": "Osaka",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Osaka"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Osaka",
+        "example": "La actualización Osaka limitó el gas que puede usar una sola transacción y añadió un precompilado para la curva secp256r1 utilizada por las claves de acceso."
+      },
+      "heading": {
+        "term": "Osaka"
+      },
+      "tag": {
+        "term": "Osaka"
+      },
+      "ui": {
+        "term": "Osaka"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name kept as established Spanish exonym (Osaka)."
+  },
+  "fulu": {
+    "term": "Fulu",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Fulu"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Fulu",
+        "example": "El cambio principal de la actualización Fulu es PeerDAS, que permite a los nodos muestrear datos de blobs en lugar de descargarlos por completo."
+      },
+      "heading": {
+        "term": "Fulu"
+      },
+      "tag": {
+        "term": "Fulu"
+      },
+      "ui": {
+        "term": "Fulu"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script."
+  },
+  "amsterdam": {
+    "term": "Ámsterdam",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Ámsterdam"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Ámsterdam",
+        "example": "El cambio principal de la actualización Ámsterdam en la capa de ejecución son las listas de acceso a nivel de bloque, que permiten a los clientes procesar transacciones en paralelo."
+      },
+      "heading": {
+        "term": "Ámsterdam"
+      },
+      "tag": {
+        "term": "Ámsterdam"
+      },
+      "ui": {
+        "term": "Ámsterdam"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name uses the established Spanish exonym with an accent mark (Ámsterdam)."
+  },
+  "gloas": {
+    "term": "Gloas",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Gloas"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Gloas",
+        "example": "El cambio principal de la actualización Gloas es la separación proponente-constructor (PBS) consagrada, que separa la propuesta de un bloque de la construcción de su carga útil de ejecución dentro del protocolo."
+      },
+      "heading": {
+        "term": "Gloas"
+      },
+      "tag": {
+        "term": "Gloas"
+      },
+      "ui": {
+        "term": "Gloas"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script."
+  },
+  "heze": {
+    "term": "Heze",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Heze"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Heze",
+        "example": "La actualización Heze permitirá a los validadores y constructores de bloques registrar claves poscuánticas antes de que sean necesarias."
+      },
+      "heading": {
+        "term": "Heze"
+      },
+      "tag": {
+        "term": "Heze"
+      },
+      "ui": {
+        "term": "Heze"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script."
+  },
+  "izar": {
+    "term": "Izar",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Izar"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Izar",
+        "example": "La actualización Izar trasladará a los validadores a firmas poscuánticas y se espera que cambie solo la capa de consenso."
+      },
+      "heading": {
+        "term": "Izar"
+      },
+      "tag": {
+        "term": "Izar"
+      },
+      "ui": {
+        "term": "Izar"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script."
+  },
+  "bogotá": {
+    "term": "Bogotá",
+    "aliases": [
+      "Bogota"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Bogotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Bogotá",
+        "example": "La actualización Bogotá introducirá transacciones de marco, que permiten a las cuentas definir cómo se aprueban sus transacciones y cómo se pagan las tarifas."
+      },
+      "heading": {
+        "term": "Bogotá"
+      },
+      "tag": {
+        "term": "Bogotá"
+      },
+      "ui": {
+        "term": "Bogotá"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name uses the established Spanish exonym with an accent mark (Bogotá)."
   },
   "nethermind": {
     "term": "Nethermind",

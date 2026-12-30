@@ -9027,7 +9027,7 @@
     "contexts": {
       "prose": {
         "term": "हेगोटा",
-        "example": "हेगोटा एथेरियम नेटवर्क के लिए एक प्रस्तावित अपग्रेड है।"
+        "example": "हेगोटा एक मूल योजना थी जिसमें निष्पादन परत पर बोगोटा और सर्वसम्मति परत पर हेज़ को एक साथ मिलाने का प्रस्ताव था।"
       },
       "heading": {
         "term": "हेगोटा"
@@ -9055,6 +9055,301 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau of Bogotá and Heze, transliterated."
+  },
+  "osaka": {
+    "term": "ओसाका",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "osākā",
+    "morphology": {
+      "noun": {
+        "singular": "ओसाका"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ओसाका",
+        "example": "ओसाका फुसाका अपग्रेड का निष्पादन परत वाला हिस्सा है, जिसने गैस की सीमा तय की और पासकी के लिए प्रीकंपाइल जोड़ा।"
+      },
+      "heading": {
+        "term": "ओसाका"
+      },
+      "tag": {
+        "term": "ओसाका"
+      },
+      "ui": {
+        "term": "ओसाका"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Hindi exonym for the city of Osaka, matching the Devcon host city name."
+  },
+  "fulu": {
+    "term": "फुलु",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "phulu",
+    "morphology": {
+      "noun": {
+        "singular": "फुलु"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "फुलु",
+        "example": "फुलु फुसाका अपग्रेड का सर्वसम्मति परत वाला हिस्सा है, जिसका मुख्य बदलाव PeerDAS है।"
+      },
+      "heading": {
+        "term": "फुलु"
+      },
+      "tag": {
+        "term": "फुलु"
+      },
+      "ui": {
+        "term": "फुलु"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Fulu into Devanagari."
+  },
+  "amsterdam": {
+    "term": "एम्स्टर्डम",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "emsṭarḍam",
+    "morphology": {
+      "noun": {
+        "singular": "एम्स्टर्डम"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "एम्स्टर्डम",
+        "example": "एम्स्टर्डम ग्लैमस्टर्डम अपग्रेड का निष्पादन परत वाला हिस्सा है, जो ब्लॉक-स्तरीय एक्सेस सूचियों के माध्यम से लेन-देन को समानांतर में संसाधित करने की अनुमति देता है।"
+      },
+      "heading": {
+        "term": "एम्स्टर्डम"
+      },
+      "tag": {
+        "term": "एम्स्टर्डम"
+      },
+      "ui": {
+        "term": "एम्स्टर्डम"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Hindi exonym for the city of Amsterdam, matching the Devconnect host city name."
+  },
+  "gloas": {
+    "term": "ग्लोआस",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "gloās",
+    "morphology": {
+      "noun": {
+        "singular": "ग्लोआस"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ग्लोआस",
+        "example": "ग्लोआस ग्लैमस्टर्डम अपग्रेड का सर्वसम्मति परत वाला हिस्सा है, जो प्रस्तावक-निर्माता पृथक्करण (PBS) को प्रोटोकॉल के भीतर लागू करता है।"
+      },
+      "heading": {
+        "term": "ग्लोआस"
+      },
+      "tag": {
+        "term": "ग्लोआस"
+      },
+      "ui": {
+        "term": "ग्लोआस"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Gloas into Devanagari."
+  },
+  "heze": {
+    "term": "हेज़",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "hez",
+    "morphology": {
+      "noun": {
+        "singular": "हेज़"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "हेज़",
+        "example": "हेज़ एक नियोजित सर्वसम्मति परत अपग्रेड है जो सत्यापकों और ब्लॉक निर्माताओं को पोस्ट-क्वांटम कुंजियों को पंजीकृत करने की अनुमति देता है।"
+      },
+      "heading": {
+        "term": "हेज़"
+      },
+      "tag": {
+        "term": "हेज़"
+      },
+      "ui": {
+        "term": "हेज़"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Heze into Devanagari."
+  },
+  "izar": {
+    "term": "इज़ार",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "izār",
+    "morphology": {
+      "noun": {
+        "singular": "इज़ार"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "इज़ार",
+        "example": "इज़ार एक नियोजित सर्वसम्मति परत अपग्रेड है जो सत्यापकों को पोस्ट-क्वांटम हस्ताक्षरों पर ले जाता है।"
+      },
+      "heading": {
+        "term": "इज़ार"
+      },
+      "tag": {
+        "term": "इज़ार"
+      },
+      "ui": {
+        "term": "इज़ार"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Izar into Devanagari."
+  },
+  "bogotá": {
+    "term": "बोगोटा",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "bogoṭā",
+    "morphology": {
+      "noun": {
+        "singular": "बोगोटा"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "बोगोटा",
+        "example": "बोगोटा एक नियोजित निष्पादन परत अपग्रेड है जो फ्रेम लेन-देन लाता है, जिससे खाते यह परिभाषित कर सकते हैं कि उनके लेन-देन कैसे स्वीकृत होते हैं।"
+      },
+      "heading": {
+        "term": "बोगोटा"
+      },
+      "tag": {
+        "term": "बोगोटा"
+      },
+      "ui": {
+        "term": "बोगोटा"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Hindi exonym for the city of Bogotá, matching the Devcon host city name."
   },
   "nethermind": {
     "term": "नेदरमाइंड",

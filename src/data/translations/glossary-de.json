@@ -9262,6 +9262,302 @@
     "confidence": "high",
     "notes": "Portmanteau proper noun representing an upgrade, treated as neuter in German."
   },
+  "osaka": {
+    "term": "Osaka",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Osaka"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "osaka-upgrade": "Osaka-Upgrade"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Osaka",
+        "example": "Das Osaka-Upgrade begrenzte das Gas, das eine einzelne Transaktion verbrauchen kann, und fügte eine Vorkompilierung für die von Passkeys genutzte secp256r1-Kurve hinzu."
+      },
+      "heading": {
+        "term": "Osaka"
+      },
+      "tag": {
+        "term": "Osaka"
+      },
+      "ui": {
+        "term": "Osaka"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name, established German exonym. Kept in Latin script."
+  },
+  "fulu": {
+    "term": "Fulu",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Fulu"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "fulu-upgrade": "Fulu-Upgrade"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Fulu",
+        "example": "Die wichtigste Änderung des Fulu-Upgrades ist PeerDAS, wodurch Knotenpunkte Blob-Daten stichprobenartig prüfen können, anstatt sie vollständig herunterzuladen."
+      },
+      "heading": {
+        "term": "Fulu"
+      },
+      "tag": {
+        "term": "Fulu"
+      },
+      "ui": {
+        "term": "Fulu"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name, kept in Latin script per policy for German."
+  },
+  "amsterdam": {
+    "term": "Amsterdam",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Amsterdam"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "amsterdam-upgrade": "Amsterdam-Upgrade"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Amsterdam",
+        "example": "Die wichtigste Änderung des Amsterdam-Upgrades auf der Ausführungsschicht sind Zugriffslisten auf Blockebene, die es Clients ermöglichen, Transaktionen parallel zu verarbeiten."
+      },
+      "heading": {
+        "term": "Amsterdam"
+      },
+      "tag": {
+        "term": "Amsterdam"
+      },
+      "ui": {
+        "term": "Amsterdam"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name, established German exonym. Kept in Latin script."
+  },
+  "gloas": {
+    "term": "Gloas",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Gloas"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "gloas-upgrade": "Gloas-Upgrade"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Gloas",
+        "example": "Die wichtigste Änderung des Gloas-Upgrades ist die verankerte Proposer-Builder-Trennung (PBS), die das Vorschlagen eines Blocks vom Erstellen seiner Ausführungs-Payload trennt."
+      },
+      "heading": {
+        "term": "Gloas"
+      },
+      "tag": {
+        "term": "Gloas"
+      },
+      "ui": {
+        "term": "Gloas"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name, kept in Latin script per policy for German."
+  },
+  "heze": {
+    "term": "Heze",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Heze"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "heze-upgrade": "Heze-Upgrade"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Heze",
+        "example": "Das geplante Heze-Upgrade auf der Konsensschicht ermöglicht es Validatoren und Block-Buildern, Post-Quanten-Schlüssel zu registrieren, bevor sie benötigt werden."
+      },
+      "heading": {
+        "term": "Heze"
+      },
+      "tag": {
+        "term": "Heze"
+      },
+      "ui": {
+        "term": "Heze"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name, kept in Latin script per policy for German."
+  },
+  "izar": {
+    "term": "Izar",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Izar"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "izar-upgrade": "Izar-Upgrade"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Izar",
+        "example": "Das geplante Izar-Upgrade auf der Konsensschicht stellt Validatoren auf Post-Quanten-Signaturen um."
+      },
+      "heading": {
+        "term": "Izar"
+      },
+      "tag": {
+        "term": "Izar"
+      },
+      "ui": {
+        "term": "Izar"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name, kept in Latin script per policy for German."
+  },
+  "bogotá": {
+    "term": "Bogotá",
+    "aliases": [
+      "Bogota"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Bogotá"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": {
+        "bogotá-upgrade": "Bogotá-Upgrade"
+      }
+    },
+    "contexts": {
+      "prose": {
+        "term": "Bogotá",
+        "example": "Das geplante Bogotá-Upgrade bringt Frame-Transaktionen, mit denen Konten definieren können, wie ihre Transaktionen genehmigt und Gebühren bezahlt werden."
+      },
+      "heading": {
+        "term": "Bogotá"
+      },
+      "tag": {
+        "term": "Bogotá"
+      },
+      "ui": {
+        "term": "Bogotá"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name, established German exonym including diacritic. Kept in Latin script."
+  },
   "nethermind": {
     "term": "Nethermind",
     "aliases": [],

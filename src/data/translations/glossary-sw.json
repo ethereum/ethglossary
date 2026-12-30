@@ -8896,7 +8896,7 @@
     "contexts": {
       "prose": {
         "term": "Hegotá",
-        "example": "Hegotá ni uboreshaji wa mtandao wa Ethereum unaounganisha Bogotá na Heze."
+        "example": "Hegotá ulikuwa mpango wa awali wa uboreshaji wa mtandao wa Ethereum uliounganisha Bogota na Heze."
       },
       "heading": {
         "term": "Hegotá"
@@ -8924,6 +8924,288 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau name kept in Latin script per Swahili writing conventions."
+  },
+  "osaka": {
+    "term": "Osaka",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Osaka"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Osaka",
+        "example": "Osaka ni nusu ya tabaka la utekelezaji la uboreshaji wa Fusaka."
+      },
+      "heading": {
+        "term": "Osaka"
+      },
+      "tag": {
+        "term": "Osaka"
+      },
+      "ui": {
+        "term": "Osaka"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name kept in Latin script as per Swahili conventions."
+  },
+  "fulu": {
+    "term": "Fulu",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Fulu"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Fulu",
+        "example": "Fulu ni nusu ya tabaka la mwafaka la uboreshaji wa Fusaka unaoleta PeerDAS."
+      },
+      "heading": {
+        "term": "Fulu"
+      },
+      "tag": {
+        "term": "Fulu"
+      },
+      "ui": {
+        "term": "Fulu"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script as per Swahili conventions."
+  },
+  "amsterdam": {
+    "term": "Amsterdam",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Amsterdam"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Amsterdam",
+        "example": "Amsterdam ni nusu ya tabaka la utekelezaji la uboreshaji wa Glamsterdam."
+      },
+      "heading": {
+        "term": "Amsterdam"
+      },
+      "tag": {
+        "term": "Amsterdam"
+      },
+      "ui": {
+        "term": "Amsterdam"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City name kept in Latin script as per Swahili conventions."
+  },
+  "gloas": {
+    "term": "Gloas",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Gloas"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Gloas",
+        "example": "Gloas ni nusu ya tabaka la mwafaka la uboreshaji wa Glamsterdam."
+      },
+      "heading": {
+        "term": "Gloas"
+      },
+      "tag": {
+        "term": "Gloas"
+      },
+      "ui": {
+        "term": "Gloas"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script as per Swahili conventions."
+  },
+  "heze": {
+    "term": "Heze",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Heze"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Heze",
+        "example": "Heze ni uboreshaji uliopangwa wa tabaka la mwafaka unaoruhusu wathibitishaji kusajili funguo za baada ya kwanta."
+      },
+      "heading": {
+        "term": "Heze"
+      },
+      "tag": {
+        "term": "Heze"
+      },
+      "ui": {
+        "term": "Heze"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script as per Swahili conventions."
+  },
+  "izar": {
+    "term": "Izar",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Izar"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Izar",
+        "example": "Izar ni uboreshaji uliopangwa wa tabaka la mwafaka unaohamisha wathibitishaji kwenye sahihi za baada ya kwanta."
+      },
+      "heading": {
+        "term": "Izar"
+      },
+      "tag": {
+        "term": "Izar"
+      },
+      "ui": {
+        "term": "Izar"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script as per Swahili conventions."
+  },
+  "bogotá": {
+    "term": "Bogota",
+    "aliases": [
+      "Bogotá"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Bogota"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Bogota",
+        "example": "Bogota ni uboreshaji uliopangwa wa tabaka la utekelezaji unaoleta miamala ya fremu."
+      },
+      "heading": {
+        "term": "Bogota"
+      },
+      "tag": {
+        "term": "Bogota"
+      },
+      "ui": {
+        "term": "Bogota"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Swahili exonym for the city is Bogota, without the accent (Swahili Wikipedia, East African press); Bogotá is accepted."
   },
   "nethermind": {
     "term": "Nethermind",

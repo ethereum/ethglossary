@@ -9068,7 +9068,7 @@
     "contexts": {
       "prose": {
         "term": "Геготи",
-        "example": "Очікується, що оновлення Геготи принесе важливі зміни на рівні консенсусу та виконання."
+        "example": "Спочатку оновлення Геготи планувалося як єдине оновлення, що мало поєднати оновлення Богота на рівні виконання та Гезе на рівні консенсусу."
       },
       "heading": {
         "term": "Оновлення Гегота"
@@ -9090,6 +9090,302 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau of Heze and Bogotá. 'H' is standardly transliterated as 'Г' in Ukrainian."
+  },
+  "osaka": {
+    "term": "Осака",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "Osaka",
+    "morphology": {
+      "noun": {
+        "singular": "Осака"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Осака",
+        "example": "Оновлення Осака обмежило обсяг газу, який може використати одна транзакція."
+      },
+      "heading": {
+        "term": "Осака"
+      },
+      "tag": {
+        "term": "Осака"
+      },
+      "ui": {
+        "term": "Осака"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Ukrainian exonym for the city of Osaka."
+  },
+  "fulu": {
+    "term": "Фулу",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "Fulu",
+    "morphology": {
+      "noun": {
+        "singular": "Фулу"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Фулу",
+        "example": "Разом з Осакою на рівні виконання, оновлення Фулу впровадило PeerDAS на рівні консенсусу."
+      },
+      "heading": {
+        "term": "Фулу"
+      },
+      "tag": {
+        "term": "Фулу"
+      },
+      "ui": {
+        "term": "Фулу"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Fulu into Cyrillic."
+  },
+  "amsterdam": {
+    "term": "Амстердам",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "Amsterdam",
+    "morphology": {
+      "noun": {
+        "singular": "Амстердам"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Амстердам",
+        "example": "Очікується, що оновлення Амстердам дозволить клієнтам обробляти транзакції паралельно."
+      },
+      "heading": {
+        "term": "Амстердам"
+      },
+      "tag": {
+        "term": "Амстердам"
+      },
+      "ui": {
+        "term": "Амстердам"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Ukrainian exonym for the city of Amsterdam."
+  },
+  "gloas": {
+    "term": "Глоас",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "Hloas",
+    "morphology": {
+      "noun": {
+        "singular": "Глоас"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Глоас",
+        "example": "Головною зміною оновлення Глоас є вбудоване розділення пропоузера та білдера (PBS)."
+      },
+      "heading": {
+        "term": "Глоас"
+      },
+      "tag": {
+        "term": "Глоас"
+      },
+      "ui": {
+        "term": "Глоас"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Gloas into Cyrillic."
+  },
+  "heze": {
+    "term": "Гезе",
+    "aliases": [
+      "Heze",
+      "Хезе"
+    ],
+    "transliteration": "Heze",
+    "morphology": {
+      "noun": {
+        "singular": "Гезе"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Гезе",
+        "example": "Заплановане оновлення Гезе дозволить валідаторам реєструвати постквантові ключі."
+      },
+      "heading": {
+        "term": "Гезе"
+      },
+      "tag": {
+        "term": "Гезе"
+      },
+      "ui": {
+        "term": "Гезе"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Heze into Cyrillic. 'H' is transliterated as 'Г' to match 'Гегота' (Hegotá)."
+  },
+  "izar": {
+    "term": "Ізар",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "Izar",
+    "morphology": {
+      "noun": {
+        "singular": "Ізар"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Ізар",
+        "example": "Очікується, що оновлення Ізар переведе валідаторів на постквантові підписи."
+      },
+      "heading": {
+        "term": "Ізар"
+      },
+      "tag": {
+        "term": "Ізар"
+      },
+      "ui": {
+        "term": "Ізар"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Phonetic transliteration of the star name Izar into Cyrillic."
+  },
+  "bogotá": {
+    "term": "Богота",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "Bohota",
+    "morphology": {
+      "noun": {
+        "singular": "Богота"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Богота",
+        "example": "Заплановане оновлення Богота запровадить фреймові транзакції, які дозволять акаунтам визначати, як схвалюються їхні транзакції та сплачуються комісії."
+      },
+      "heading": {
+        "term": "Богота"
+      },
+      "tag": {
+        "term": "Богота"
+      },
+      "ui": {
+        "term": "Богота"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Ukrainian exonym for the city of Bogotá."
   },
   "nethermind": {
     "term": "Незермайнд",

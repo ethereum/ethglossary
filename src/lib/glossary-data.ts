@@ -311,11 +311,24 @@ for (const [singular, plurals] of Object.entries(ACRONYM_PLURALS)) {
   }
 }
 
-// Build regex pattern for content matching (longest first)
-const allForms = Array.from(surfaceFormIndex.keys())
-allForms.sort((a, b) => b.length - a.length)
-const escaped = allForms.map((f) => f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
-const matchPattern = new RegExp(`\\b(${escaped.join("|")})\\b`, "gi")
+/**
+ * A character that continues a Latin-script word: `\b` counts only [A-Za-z0-9_], so it ended "Bogotá" before the "á".
+ * Latin only, so CJK or Arabic text touching a term ("以太坊ETH支付", "ETHを") still bounds it; ASCII digits only, so
+ * a footnote mark ("Ethereum²") still ends the word.
+ */
+const WORD_CHAR = String.raw`[\p{scx=Latin}\p{M}0-9_]`
+/** `\b` over WORD_CHAR. A punctuation edge (".NET", "C++") therefore keeps what `\b` did there. */
+const BOUNDARY = `(?:(?<=${WORD_CHAR})(?!${WORD_CHAR})|(?<!${WORD_CHAR})(?=${WORD_CHAR}))`
+
+/** One regex matching any of `forms` as a whole word, case-insensitively and longest first, captured in group 1. */
+export function wholeWordPattern(forms: Iterable<string>): RegExp {
+  const escaped = Array.from(forms)
+    .sort((a, b) => b.length - a.length)
+    .map((form) => form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+  return new RegExp(`${BOUNDARY}(${escaped.join("|")})${BOUNDARY}`, "giu")
+}
+
+const matchPattern = wholeWordPattern(surfaceFormIndex.keys())
 
 // Translation cache
 const translationCache = new Map<string, Record<string, TranslationEntry>>()

@@ -8137,7 +8137,7 @@
     "contexts": {
       "prose": {
         "term": "Hegotá",
-        "example": "Hegotá 是一次计划中的以太坊网络升级，结合了执行层与共识层的改进。"
+        "example": "Hegotá 原计划是结合波哥大和 Heze 的一次以太坊升级，但后来被拆分为独立的升级。"
       },
       "heading": {
         "term": "Hegotá"
@@ -8159,6 +8159,293 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "medium",
     "notes": "Kept in Latin: no established Chinese form yet (policy 6.5 keep_latin fallback)."
+  },
+  "osaka": {
+    "term": "大阪",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "Dàbǎn",
+    "morphology": {
+      "noun": {
+        "singular": "大阪"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "大阪",
+        "example": "大阪升级限制了单笔交易可以使用的 Gas，并为通行密钥使用的 secp256r1 曲线添加了预编译合约。"
+      },
+      "heading": {
+        "term": "大阪"
+      },
+      "tag": {
+        "term": "大阪"
+      },
+      "ui": {
+        "term": "大阪"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Chinese exonym for the city of Osaka."
+  },
+  "fulu": {
+    "term": "Fulu",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Fulu"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Fulu",
+        "example": "Fulu 升级的核心变化是 PeerDAS，它允许节点对斑点数据进行采样，而无需下载全部数据。"
+      },
+      "heading": {
+        "term": "Fulu"
+      },
+      "tag": {
+        "term": "Fulu"
+      },
+      "ui": {
+        "term": "Fulu"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Kept in Latin, like Hegotá (translation policy 6.5)."
+  },
+  "amsterdam": {
+    "term": "阿姆斯特丹",
+    "aliases": [
+      "Amsterdam"
+    ],
+    "transliteration": "Āmǔsītèdān",
+    "morphology": {
+      "noun": {
+        "singular": "阿姆斯特丹"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "阿姆斯特丹",
+        "example": "阿姆斯特丹升级引入了区块级访问列表，允许客户端并行处理交易。"
+      },
+      "heading": {
+        "term": "阿姆斯特丹"
+      },
+      "tag": {
+        "term": "阿姆斯特丹"
+      },
+      "ui": {
+        "term": "阿姆斯特丹"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Chinese exonym for the city of Amsterdam."
+  },
+  "gloas": {
+    "term": "Gloas",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Gloas"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Gloas",
+        "example": "Gloas 升级的核心变化是协议内提议者-构建者分离 (PBS)，它将区块提议与执行负载构建分离开来。"
+      },
+      "heading": {
+        "term": "Gloas"
+      },
+      "tag": {
+        "term": "Gloas"
+      },
+      "ui": {
+        "term": "Gloas"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Kept in Latin, like Hegotá (translation policy 6.5)."
+  },
+  "heze": {
+    "term": "Heze",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Heze"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Heze",
+        "example": "Heze 是一次计划中的共识层升级，允许验证者和区块构建者提前注册后量子密钥。"
+      },
+      "heading": {
+        "term": "Heze"
+      },
+      "tag": {
+        "term": "Heze"
+      },
+      "ui": {
+        "term": "Heze"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Kept in Latin, like Hegotá (translation policy 6.5)."
+  },
+  "izar": {
+    "term": "Izar",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Izar"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Izar",
+        "example": "Izar 是一次计划在 Heze 之后的共识层升级，旨在将验证者迁移到后量子签名。"
+      },
+      "heading": {
+        "term": "Izar"
+      },
+      "tag": {
+        "term": "Izar"
+      },
+      "ui": {
+        "term": "Izar"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Kept in Latin, like Hegotá (translation policy 6.5)."
+  },
+  "bogotá": {
+    "term": "波哥大",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "Bōgēdà",
+    "morphology": {
+      "noun": {
+        "singular": "波哥大"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "波哥大",
+        "example": "波哥大是一次计划中的执行层升级，它引入了框架交易，允许账户定义其交易的批准和费用支付方式。"
+      },
+      "heading": {
+        "term": "波哥大"
+      },
+      "tag": {
+        "term": "波哥大"
+      },
+      "ui": {
+        "term": "波哥大"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Chinese exonym for the city of Bogotá."
   },
   "nethermind": {
     "term": "奈瑟曼德",

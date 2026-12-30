@@ -9031,7 +9031,7 @@
     "contexts": {
       "prose": {
         "term": "Hegotá",
-        "example": "Plánovaná aktualizace Hegotá kombinuje vylepšení z vrstev exekuce a konsensu."
+        "example": "Hegotá byl původní plán kombinující aktualizace Bogota a Heze, který byl později rozdělen na samostatné části."
       },
       "heading": {
         "term": "Aktualizace Hegotá"
@@ -9059,6 +9059,292 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau proper noun. Used unchanged in Czech."
+  },
+  "osaka": {
+    "term": "Ósaka",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Ósaka"
+      },
+      "verb": null,
+      "adjective": "ósacký",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Ósaka",
+        "example": "Aktualizace Ósaka omezila množství gasu pro jednu transakci a přidala předkompilovaný kontrakt pro křivku secp256r1 využívanou přístupovými klíči."
+      },
+      "heading": {
+        "term": "Ósaka"
+      },
+      "tag": {
+        "term": "Ósaka"
+      },
+      "ui": {
+        "term": "Ósaka"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Czech exonym for the city of Osaka, used for both the city and the upgrade."
+  },
+  "fulu": {
+    "term": "Fulu",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Fulu"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Fulu",
+        "example": "Hlavní změnou aktualizace Fulu je PeerDAS, což uzlům umožňuje vzorkovat data blobů místo jejich kompletního stahování."
+      },
+      "heading": {
+        "term": "Fulu"
+      },
+      "tag": {
+        "term": "Fulu"
+      },
+      "ui": {
+        "term": "Fulu"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script as per Czech translation policy."
+  },
+  "amsterdam": {
+    "term": "Amsterdam",
+    "aliases": [
+      "Amsterodam"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Amsterdam"
+      },
+      "verb": null,
+      "adjective": "amsterdamský",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Amsterdam",
+        "example": "Aktualizace Amsterdam přináší seznamy přístupů na úrovni bloku, které klientům umožňují paralelní zpracování transakcí."
+      },
+      "heading": {
+        "term": "Amsterdam"
+      },
+      "tag": {
+        "term": "Amsterdam"
+      },
+      "ui": {
+        "term": "Amsterdam"
+      }
+    },
+    "grammar": {
+      "gender": "masculine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Established Czech name for the city."
+  },
+  "gloas": {
+    "term": "Gloas",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Gloas"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Gloas",
+        "example": "Aktualizace Gloas zavádí do protokolu oddělení navrhovatele a tvůrce (PBS)."
+      },
+      "heading": {
+        "term": "Gloas"
+      },
+      "tag": {
+        "term": "Gloas"
+      },
+      "ui": {
+        "term": "Gloas"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script."
+  },
+  "heze": {
+    "term": "Heze",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Heze"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Heze",
+        "example": "Plánovaná aktualizace vrstvy konsensu Heze umožní validátorům a tvůrcům bloků s předstihem registrovat postkvantové klíče."
+      },
+      "heading": {
+        "term": "Heze"
+      },
+      "tag": {
+        "term": "Heze"
+      },
+      "ui": {
+        "term": "Heze"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script."
+  },
+  "izar": {
+    "term": "Izar",
+    "aliases": [],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Izar"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Izar",
+        "example": "Aktualizace Izar, která bude následovat po Heze, přesune validátory na postkvantové podpisy."
+      },
+      "heading": {
+        "term": "Izar"
+      },
+      "tag": {
+        "term": "Izar"
+      },
+      "ui": {
+        "term": "Izar"
+      }
+    },
+    "grammar": {
+      "gender": null,
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name kept in Latin script."
+  },
+  "bogotá": {
+    "term": "Bogota",
+    "aliases": [
+      "Bogotá"
+    ],
+    "transliteration": null,
+    "morphology": {
+      "noun": {
+        "singular": "Bogota"
+      },
+      "verb": null,
+      "adjective": "bogotský",
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "Bogota",
+        "example": "Plánovaná aktualizace exekuční vrstvy Bogota přinese rámcové transakce, které účtům umožní definovat způsob schvalování transakcí a platby poplatků."
+      },
+      "heading": {
+        "term": "Bogota"
+      },
+      "tag": {
+        "term": "Bogota"
+      },
+      "ui": {
+        "term": "Bogota"
+      }
+    },
+    "grammar": {
+      "gender": "feminine",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Czech exonym for the city is Bogota, without the accent (Internetová jazyková příručka, Czech press); Bogotá is accepted."
   },
   "nethermind": {
     "term": "Nethermind",

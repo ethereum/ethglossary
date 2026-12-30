@@ -11,6 +11,7 @@ import {
   getMatchPattern,
   getTerms,
   loadTranslations,
+  wholeWordPattern,
   type GlossaryTerm,
 } from "./glossary-data"
 import alwaysLatinTokens from "../data/always-latin-tokens.json"
@@ -115,10 +116,7 @@ const ALWAYS_LATIN_INDEX = (() => {
     if (!Array.isArray(value)) continue
     for (const t of value as string[]) tokens.push({ token: t, category })
   }
-  // Sort longest first to prevent shorter tokens shadowing longer ones.
-  tokens.sort((a, b) => b.token.length - a.token.length)
-  const escaped = tokens.map(({ token }) => token.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
-  const regex = new RegExp(`\\b(${escaped.join("|")})\\b`, "gi")
+  const regex = wholeWordPattern(tokens.map(({ token }) => token))
   const byLower = new Map<string, { canonical: string; category: string }>()
   for (const { token, category } of tokens) {
     byLower.set(token.toLowerCase(), { canonical: token, category })

@@ -8945,7 +8945,7 @@
     "contexts": {
       "prose": {
         "term": "हेगोटा",
-        "example": "हेगोटा अपग्रेडमुळे इथेरियम नेटवर्कमध्ये नवीन बदल होतील."
+        "example": "हेगोटा ही मूळतः बोगोटा आणि हेझे यांना एकत्र करणारी योजना होती, जी नंतर वेगळ्या अपग्रेड्समध्ये विभागली गेली."
       },
       "heading": {
         "term": "हेगोटा"
@@ -8973,6 +8973,302 @@
     "source": "gemini-3.1-pro-2026-11-30",
     "confidence": "high",
     "notes": "Portmanteau of Bogotá and Heze. Phonetic transliteration used."
+  },
+  "osaka": {
+    "term": "ओसाका",
+    "aliases": [
+      "Osaka"
+    ],
+    "transliteration": "osākā",
+    "morphology": {
+      "noun": {
+        "singular": "ओसाका"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ओसाका",
+        "example": "ओसाका अपग्रेडने एका व्यवहारात वापरल्या जाणाऱ्या गॅसवर मर्यादा घातली आणि पासकीसाठी वापरल्या जाणाऱ्या वक्रासाठी प्रीकंपाइल जोडले."
+      },
+      "heading": {
+        "term": "ओसाका"
+      },
+      "tag": {
+        "term": "ओसाका"
+      },
+      "ui": {
+        "term": "ओसाका"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City exonym transliterated into Devanagari as per Marathi press conventions."
+  },
+  "fulu": {
+    "term": "फुलू",
+    "aliases": [
+      "Fulu"
+    ],
+    "transliteration": "phulū",
+    "morphology": {
+      "noun": {
+        "singular": "फुलू"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "फुलू",
+        "example": "फुलू अपग्रेडमधील मुख्य बदल PeerDAS आहे, ज्यामुळे नोड्सना सर्व डेटा डाउनलोड करण्याऐवजी ब्लॉब डेटा सॅम्पल करता येतो."
+      },
+      "heading": {
+        "term": "फुलू"
+      },
+      "tag": {
+        "term": "फुलू"
+      },
+      "ui": {
+        "term": "फुलू"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name phonetically transliterated into Devanagari."
+  },
+  "amsterdam": {
+    "term": "अ‍ॅमस्टरडॅम",
+    "aliases": [
+      "Amsterdam",
+      "अॅमस्टरडॅम"
+    ],
+    "transliteration": "aimsṭarḍaim",
+    "morphology": {
+      "noun": {
+        "singular": "अ‍ॅमस्टरडॅम"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "अ‍ॅमस्टरडॅम",
+        "example": "अ‍ॅमस्टरडॅम अपग्रेडमध्ये ब्लॉक-स्तरीय अ‍ॅक्सेस लिस्ट्स समाविष्ट आहेत, ज्यामुळे क्लायंट्सना समांतरपणे व्यवहार प्रक्रिया करता येतात."
+      },
+      "heading": {
+        "term": "अ‍ॅमस्टरडॅम"
+      },
+      "tag": {
+        "term": "अ‍ॅमस्टरडॅम"
+      },
+      "ui": {
+        "term": "अ‍ॅमस्टरडॅम"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City exonym transliterated into Devanagari using standard Marathi orthography for the 'æ' sound."
+  },
+  "gloas": {
+    "term": "ग्लोआस",
+    "aliases": [
+      "Gloas"
+    ],
+    "transliteration": "glōās",
+    "morphology": {
+      "noun": {
+        "singular": "ग्लोआस"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "ग्लोआस",
+        "example": "ग्लोआस अपग्रेडचा मुख्य उद्देश प्रस्तावक-निर्माता विभाजन (PBS) प्रोटोकॉलमध्ये समाविष्ट करणे हा आहे."
+      },
+      "heading": {
+        "term": "ग्लोआस"
+      },
+      "tag": {
+        "term": "ग्लोआस"
+      },
+      "ui": {
+        "term": "ग्लोआस"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name phonetically transliterated into Devanagari."
+  },
+  "heze": {
+    "term": "हेझे",
+    "aliases": [
+      "Heze"
+    ],
+    "transliteration": "hēzhē",
+    "morphology": {
+      "noun": {
+        "singular": "हेझे"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "हेझे",
+        "example": "हेझे हे एक नियोजित सहमती स्तर अपग्रेड आहे जे प्रमाणक आणि ब्लॉक निर्मात्यांना पोस्ट-क्वांटम की नोंदणीकृत करण्याची परवानगी देते."
+      },
+      "heading": {
+        "term": "हेझे"
+      },
+      "tag": {
+        "term": "हेझे"
+      },
+      "ui": {
+        "term": "हेझे"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name phonetically transliterated into Devanagari."
+  },
+  "izar": {
+    "term": "इझार",
+    "aliases": [
+      "Izar"
+    ],
+    "transliteration": "izhār",
+    "morphology": {
+      "noun": {
+        "singular": "इझार"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "इझार",
+        "example": "इझार हे एक नियोजित सहमती स्तर अपग्रेड आहे जे प्रमाणकांना पोस्ट-क्वांटम स्वाक्षरीकडे हलवते."
+      },
+      "heading": {
+        "term": "इझार"
+      },
+      "tag": {
+        "term": "इझार"
+      },
+      "ui": {
+        "term": "इझार"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "Star name phonetically transliterated into Devanagari."
+  },
+  "bogotá": {
+    "term": "बोगोटा",
+    "aliases": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "transliteration": "bōgōṭā",
+    "morphology": {
+      "noun": {
+        "singular": "बोगोटा"
+      },
+      "verb": null,
+      "adjective": null,
+      "agent": null,
+      "negation": null,
+      "compounds": null
+    },
+    "contexts": {
+      "prose": {
+        "term": "बोगोटा",
+        "example": "बोगोटा हे एक नियोजित अंमलबजावणी स्तर अपग्रेड आहे जे फ्रेम व्यवहार आणते, ज्यामुळे खात्यांना त्यांचे व्यवहार कसे मंजूर केले जातात हे ठरवता येते."
+      },
+      "heading": {
+        "term": "बोगोटा"
+      },
+      "tag": {
+        "term": "बोगोटा"
+      },
+      "ui": {
+        "term": "बोगोटा"
+      }
+    },
+    "grammar": {
+      "gender": "neuter",
+      "animacy": "inanimate",
+      "part_of_speech": "proper_noun",
+      "formality": "neutral"
+    },
+    "plurals": null,
+    "source": "gemini-3.1-pro-2026-12-30",
+    "confidence": "high",
+    "notes": "City exonym transliterated into Devanagari as per Marathi press conventions."
   },
   "nethermind": {
     "term": "नेदरमाइंड",
